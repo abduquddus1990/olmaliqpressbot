@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 86922,
-    "ao_agmk": 50563,
+    "olmaliqhayoti": 86923,
+    "ao_agmk": 50565,
     "olmaliqshaharpressa": 13278,
-    "olmaliq": 44296
+    "olmaliq": 44298
   },
   "processed_messages": {
     "olmaliqhayoti:84438": 1787677408.390513,
@@ -4479,43 +4479,13 @@
     "olmaliq:44293": 1795890828.1645684,
     "olmaliq:44294": 1795890833.0037172,
     "olmaliq:44295": 1795890855.4377692,
-    "olmaliq:44296": 1795890861.284214
+    "olmaliq:44296": 1795890861.284214,
+    "olmaliqhayoti:86923": 1795928902.9814615,
+    "ao_agmk:50565": 1795928906.4942818,
+    "olmaliq:44297": 1795928931.204993,
+    "olmaliq:44298": 1795928939.2341511
   },
   "posted_articles": [
-    {
-      "title": "Qo'qonda voyaga yetmagan qizga nisbatan zo'ravonlik gumonlanuvchisi qamoqqa olindi",
-      "summary": "Ijtimoiy tarmoqlarda tarqalgan 13 yoshli qizga nisbatan jinsiy zo'ravonlik holati yuzasidan jinoyat ishi qo'zg'atilib, gumonlanuvchi qamoqqa olindi.",
-      "norm_title": "qoqonda voyaga yetmagan qizga nisbatan zoravonlik gumonlanuvchisi qamoqqa olindi",
-      "topic_key": "qoqon-zoravonlik-qamoq",
-      "stems": [
-        "voya",
-        "qiz",
-        "yetma",
-        "qon",
-        "gumonlanuvch",
-        "olin",
-        "nisbatan",
-        "qamoq",
-        "ravon"
-      ],
-      "posted_at": 1794331151.1739154
-    },
-    {
-      "title": "O'zbekiston va Turkiya turizm sohasida 3 yillik hamkorlik rejasini imzoladi",
-      "summary": "O'zbekiston va Turkiya mas'ullari Istanbulda 2026–2028-yillarga mo'ljallangan Qo'shma harakatlar rejasini imzoladi. Hujjat doirasida o'zaro sayyohlar oqimini ko'paytirish va yangi qo'shma turpaketlar yaratish ko'zda tutilgan.",
-      "norm_title": "ozbekiston va turkiya turizm sohasida 3 yillik hamkorlik rejasini imzoladi",
-      "topic_key": "uzbekiston-turkiya-turizm",
-      "stems": [
-        "soha",
-        "hamkor",
-        "imzol",
-        "zbekiston",
-        "reja",
-        "turizm",
-        "turkiya"
-      ],
-      "posted_at": 1794362481.13778
-    },
     {
       "title": "O'zbek kinosi va jamiyatda erkak roli tahlil qilindi",
       "summary": "Ijtimoiy tarmoqlarda tarqalgan video ortidan jurnalist Maftuna Karimova milliy kino va jamiyatdagi er-xotin munosabatlari hamda oilaviy mas'uliyatlar masalasini tahlil qildi.",
@@ -7471,6 +7441,36 @@
         "aktrisa"
       ],
       "posted_at": 1795890855.4445937
+    },
+    {
+      "title": "Olmaliq ta'lim muassasalarida hasharchilar faollik ko'rsatdi",
+      "summary": "Olmaliq shahar Ta'lim bo'limi boshchiligida barcha ta'lim muassasalarida keng ko'lamli obodonlashtirish hashari o'tkazildi. Unda hududlarni tozalash va ko'chatlarni parvarish qilish ishlari amalga oshirildi.",
+      "norm_title": "olmaliq talim muassasalarida hasharchilar faollik korsatdi",
+      "topic_key": "olmaliq-talim-hashar",
+      "stems": [
+        "lim",
+        "rsat",
+        "hasharch",
+        "muassasa",
+        "faol"
+      ],
+      "posted_at": 1795928902.9898798
+    },
+    {
+      "title": "Soliqdan ortiqcha to'langan pulni qaytarish muddati qisqartirildi",
+      "summary": "Endi ortiqcha soliq to'lovlari bank hisobiga 3 ish kunida qaytariladi, boshqa soliqlar bo'yicha qarzdorlikni qoplashga esa 1 ish kuni ajratiladi.",
+      "norm_title": "soliqdan ortiqcha tolangan pulni qaytarish muddati qisqartirildi",
+      "topic_key": "soliq-ortiqcha-tolov",
+      "stems": [
+        "soliq",
+        "muddat",
+        "pul",
+        "lan",
+        "qaytar",
+        "qisqartiril",
+        "ortiqcha"
+      ],
+      "posted_at": 1795928939.24265
     }
   ]
 }
