@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 86935,
+    "olmaliqhayoti": 86937,
     "ao_agmk": 50573,
-    "olmaliqshaharpressa": 13279,
-    "olmaliq": 44310
+    "olmaliqshaharpressa": 13280,
+    "olmaliq": 44312
   },
   "processed_messages": {
     "olmaliqhayoti:84438": 1787677408.390513,
@@ -4494,58 +4494,14 @@
     "olmaliqshaharpressa:13279": 1795961542.3182397,
     "olmaliq:44299": 1795961550.7913718,
     "olmaliq:44300": 1795961590.9496415,
-    "olmaliq:44310": 1795961601.829386
+    "olmaliq:44310": 1795961601.829386,
+    "olmaliqhayoti:86936": 1795988593.2633367,
+    "olmaliqhayoti:86937": 1795988628.703028,
+    "olmaliqshaharpressa:13280": 1795988662.639584,
+    "olmaliq:44311": 1795988698.94047,
+    "olmaliq:44312": 1795988731.036676
   },
   "posted_articles": [
-    {
-      "title": "O‘zbekistonda tug‘ilish kamaydi, ajrimlar esa ko‘paydi",
-      "summary": "Yilning 9 oyida O‘zbekistonda 638,6 ming chaqaloq tug‘ilib, 36,8 mingta ajrim qayd etildi. 1-oktabr holatiga mamlakat aholisi 39,5 million kishidan oshgan.",
-      "norm_title": "ozbekistonda tugilish kamaydi ajrimlar esa kopaydi",
-      "topic_key": "demografik-statistika",
-      "stems": [
-        "ajrim",
-        "pay",
-        "zbekiston",
-        "ilish",
-        "tug",
-        "kama"
-      ],
-      "posted_at": 1794416861.2184725
-    },
-    {
-      "title": "Olmaliqmetallurgqurilish trestida Uch avlod uchrashuvi bo'lib o'tdi",
-      "summary": "Trestda o'tkazilgan uchrashuvda 10 oylik faoliyat sarhisob qilinib, yoshlarga uy-joy sotib olish uchun 550 million so'm boshlang'ich badal to'lab berilgani ta'kidlandi.",
-      "norm_title": "olmaliqmetallurgqurilish trestida uch avlod uchrashuvi bolib otdi",
-      "topic_key": "uch-avlod-uchrashuvi",
-      "stems": [
-        "uch",
-        "olmaliqmetallurgquril",
-        "avlod",
-        "trest",
-        "tdi",
-        "uchrashuv",
-        "lib"
-      ],
-      "posted_at": 1794416889.0937002
-    },
-    {
-      "title": "OKMK Respublika tanlovida Eng faol ish beruvchi tashkilot deb topildi",
-      "summary": "Milliy malaka tizimi ishtirokchilari Respublika tanlovida Olmaliq kon-metallurgiya kombinati \"Eng faol ish beruvchi tashkilot\" nominatsiyasi g‘olibi bo‘ldi. G‘oliblarni taqdirlash marosimi 26-noyabr kuni Toshkent shahrida o‘tkaziladi.",
-      "norm_title": "okmk respublika tanlovida eng faol ish beruvchi tashkilot deb topildi",
-      "topic_key": "okmk-respublika-tanlovi-golib",
-      "stems": [
-        "ish",
-        "okmk",
-        "eng",
-        "faol",
-        "beruvch",
-        "deb",
-        "topil",
-        "tanlov",
-        "tashkilot"
-      ],
-      "posted_at": 1794416909.2515304
-    },
     {
       "title": "Olmaliq shahar hokimligining shaxsiy qabullar jadvali",
       "summary": "Olmaliq shahar hokimi va uning o'rinbosarlari fuqarolarni qabul qilishadi. Murojaat va takliflar uchun belgilangan jadval bilan tanishib chiqish mumkin.",
@@ -7490,6 +7446,48 @@
         "ayol"
       ],
       "posted_at": 1795961601.8354106
+    },
+    {
+      "title": "Olmaliq shahridagi ob-havo va namoz vaqtlari",
+      "summary": "Olmaliq shahrida kunduzi havo harorati +17°C, kechasi +10°C bo'lishi kutilmoqda. Valyuta kurslari: dollar 12017.70 so'm, rubl 146.39 so'mni tashkil etmoqda.",
+      "norm_title": "olmaliq shahridagi obhavo va namoz vaqtlari",
+      "topic_key": "olmaliq-ob-havo-namoz",
+      "stems": [
+        "shahr",
+        "namoz",
+        "havo",
+        "vaqt"
+      ],
+      "posted_at": 1795988593.2713141
+    },
+    {
+      "title": "Olmaliq shahar IIB boshlig'i sayyor qabul o'tkazdi",
+      "summary": "Olmaliq shahar IIB boshlig'i polkovnik Sh. Shermatov Abdulla Qahhor MFY fuqarolari uchun navbatdagi sayyor qabul o'tkazib, murojaatlarni tingladi. Shuningdek, «Yashil makon» loyihasi doirasida ko'chat ekish tadbirida ishtirok etdi.",
+      "norm_title": "olmaliq shahar iib boshligi sayyor qabul otkazdi",
+      "topic_key": "iib-boshligi-sayyor-qabul",
+      "stems": [
+        "iib",
+        "boshlig",
+        "sayyor",
+        "qabul",
+        "tkaz"
+      ],
+      "posted_at": 1795988662.64753
+    },
+    {
+      "title": "Soliq ilovasidagi oktyabr oyi keshbeklari kechikmoqda",
+      "summary": "Soliq qo'mitasi tizimlaridagi texnik ishlar sababli oktyabr oyi uchun keshbeklarni to'lash jarayoni kechikmoqda. Hozircha to'lovlar qachon to'liq yakunlanishi ma'lum qilinmagan.",
+      "norm_title": "soliq ilovasidagi oktyabr oyi keshbeklari kechikmoqda",
+      "topic_key": "soliq-keshbek-kechikish",
+      "stems": [
+        "keshbek",
+        "oktyabr",
+        "oyi",
+        "kechik",
+        "soliq",
+        "ilova"
+      ],
+      "posted_at": 1795988698.948399
     }
   ]
 }
