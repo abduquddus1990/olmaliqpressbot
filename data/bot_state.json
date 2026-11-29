@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 86923,
-    "ao_agmk": 50565,
-    "olmaliqshaharpressa": 13278,
-    "olmaliq": 44298
+    "olmaliqhayoti": 86935,
+    "ao_agmk": 50573,
+    "olmaliqshaharpressa": 13279,
+    "olmaliq": 44310
   },
   "processed_messages": {
     "olmaliqhayoti:84438": 1787677408.390513,
@@ -4483,53 +4483,20 @@
     "olmaliqhayoti:86923": 1795928902.9814615,
     "ao_agmk:50565": 1795928906.4942818,
     "olmaliq:44297": 1795928931.204993,
-    "olmaliq:44298": 1795928939.2341511
+    "olmaliq:44298": 1795928939.2341511,
+    "olmaliqhayoti:86933": 1795961423.9795887,
+    "olmaliqhayoti:86934": 1795961456.853293,
+    "olmaliqhayoti:86935": 1795961488.9625576,
+    "ao_agmk:50567": 1795961521.8701062,
+    "ao_agmk:50568": 1795961521.8814313,
+    "ao_agmk:50569": 1795961528.3491545,
+    "ao_agmk:50573": 1795961537.2142608,
+    "olmaliqshaharpressa:13279": 1795961542.3182397,
+    "olmaliq:44299": 1795961550.7913718,
+    "olmaliq:44300": 1795961590.9496415,
+    "olmaliq:44310": 1795961601.829386
   },
   "posted_articles": [
-    {
-      "title": "O'zbek kinosi va jamiyatda erkak roli tahlil qilindi",
-      "summary": "Ijtimoiy tarmoqlarda tarqalgan video ortidan jurnalist Maftuna Karimova milliy kino va jamiyatdagi er-xotin munosabatlari hamda oilaviy mas'uliyatlar masalasini tahlil qildi.",
-      "norm_title": "ozbek kinosi va jamiyatda erkak roli tahlil qilindi",
-      "topic_key": "jamiyatda-erkak-roli",
-      "stems": [
-        "jamiyat",
-        "tahlil",
-        "rol",
-        "kino",
-        "erkak",
-        "zbek"
-      ],
-      "posted_at": 1794388366.9923425
-    },
-    {
-      "title": "Mis boyitish fabrikasida Kasaba uyushmalari kuni nishonlandi",
-      "summary": "Mis boyitish fabrikasida 11-noyabr — Kasaba uyushmalari kuni munosabati bilan intellektual tanlov o'tkazilib, faollar taqdirlandi.",
-      "norm_title": "mis boyitish fabrikasida kasaba uyushmalari kuni nishonlandi",
-      "topic_key": "kasaba-uyushmalari-kuni-mbf",
-      "stems": [
-        "nishonlan",
-        "mis",
-        "boyit",
-        "fabr",
-        "uyushma",
-        "kasaba"
-      ],
-      "posted_at": 1794388416.5358694
-    },
-    {
-      "title": "Olmaliq ko'chalarida kavlab qo'yilgan chuqurliklar qachon ta'mirlanadi?",
-      "summary": "Shahardagi o'yib, tayyorlab qo'yilgan yo'l chuqurliklari oylardan beri asfaltlanmay qolmoqda. Aholi mas'ullardan berilgan va'dalar amalda bajarilishini so'ramoqda.",
-      "norm_title": "olmaliq kochalarida kavlab qoyilgan chuqurliklar qachon tamirlanadi",
-      "topic_key": "yol-tamiri-muammosi",
-      "stems": [
-        "chuqur",
-        "cha",
-        "mirlan",
-        "qachon",
-        "kavlab"
-      ],
-      "posted_at": 1794388466.244395
-    },
     {
       "title": "O‘zbekistonda tug‘ilish kamaydi, ajrimlar esa ko‘paydi",
       "summary": "Yilning 9 oyida O‘zbekistonda 638,6 ming chaqaloq tug‘ilib, 36,8 mingta ajrim qayd etildi. 1-oktabr holatiga mamlakat aholisi 39,5 million kishidan oshgan.",
@@ -7471,6 +7438,58 @@
         "ortiqcha"
       ],
       "posted_at": 1795928939.24265
+    },
+    {
+      "title": "Rux zavodida ekologik tizimlar va modernizatsiya jarayoni o‘rganildi",
+      "summary": "AGMK Atrof-muhitni muhofaza qilish bo‘limi hamda Rux zavodi rahbariyati korxonadagi tabiatni muhofaza qilish obyektlari va texnologik uskunalar holatini ko‘zdan kechirdi.",
+      "norm_title": "rux zavodida ekologik tizimlar va modernizatsiya jarayoni organildi",
+      "topic_key": "rux-zavodi-ekologiya",
+      "stems": [
+        "rux",
+        "zavod",
+        "rganil",
+        "tizim",
+        "modernizatsiya",
+        "jarayo",
+        "ekologik"
+      ],
+      "posted_at": 1795961528.3550951
+    },
+    {
+      "title": "Chirchiqda buyurtma asosida samosud qilgan guruh ushlandi",
+      "summary": "Chirchiq shahrida buyurtma asosida \"samosud\" o'tkazgan 6 kishi qamoqqa olindi. Guruhga 2004-yilda tug'ilgan, \"O'g'ri\" laqabli sportchi rahbarlik qilgan.",
+      "norm_title": "chirchiqda buyurtma asosida samosud qilgan guruh ushlandi",
+      "topic_key": "chirchiq-samosud-guruh",
+      "stems": [
+        "buyurtma",
+        "aso",
+        "guruh",
+        "qil",
+        "samosud",
+        "chirchiq",
+        "ushlan"
+      ],
+      "posted_at": 1795961550.7972894
+    },
+    {
+      "title": "Istanbulda o‘zbek ayollarini majburan ishlatgan guruhga 168 yilgacha qamoq jazosi so‘raldi",
+      "summary": "Istanbulda o‘zbekistonlik ayollarning pasportlarini olib qo‘yib, ularni majburiy mehnatga jalb qilgan hamda daromadining 30–50 foizini olib qolgan guruh a’zolariga 168 yilgacha qamoq jazosi so‘ralmoqda.",
+      "norm_title": "istanbulda ozbek ayollarini majburan ishlatgan guruhga 168 yilgacha qamoq jazosi soraldi",
+      "topic_key": "istanbul-majburiy-mehnat",
+      "stems": [
+        "qamoq",
+        "zbek",
+        "ishlat",
+        "168",
+        "istanbul",
+        "guruh",
+        "majburan",
+        "ral",
+        "jazo",
+        "yilgacha",
+        "ayol"
+      ],
+      "posted_at": 1795961601.8354106
     }
   ]
 }
