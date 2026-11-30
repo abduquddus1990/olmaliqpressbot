@@ -1,6 +1,6 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 86937,
+    "olmaliqhayoti": 86939,
     "ao_agmk": 50573,
     "olmaliqshaharpressa": 13280,
     "olmaliq": 44312
@@ -4499,22 +4499,11 @@
     "olmaliqhayoti:86937": 1795988628.703028,
     "olmaliqshaharpressa:13280": 1795988662.639584,
     "olmaliq:44311": 1795988698.94047,
-    "olmaliq:44312": 1795988731.036676
+    "olmaliq:44312": 1795988731.036676,
+    "olmaliqhayoti:86938": 1796007469.726349,
+    "olmaliqhayoti:86939": 1796007476.1008298
   },
   "posted_articles": [
-    {
-      "title": "Olmaliq shahar hokimligining shaxsiy qabullar jadvali",
-      "summary": "Olmaliq shahar hokimi va uning o'rinbosarlari fuqarolarni qabul qilishadi. Murojaat va takliflar uchun belgilangan jadval bilan tanishib chiqish mumkin.",
-      "norm_title": "olmaliq shahar hokimligining shaxsiy qabullar jadvali",
-      "topic_key": "hokimlik-shaxsiy-qabul",
-      "stems": [
-        "hokimlig",
-        "jadval",
-        "qabul",
-        "shaxsiy"
-      ],
-      "posted_at": 1794416923.1488788
-    },
     {
       "title": "Olmaliq shahrida 12-noyabr kunidagi namoz vaqtlari",
       "summary": "12-noyabr payshanba kuni Olmaliq shahrida Bomdod 05:42, Peshin 12:07, Asr 15:25, Shom 17:11 va Hufton vaqti 18:25 deb belgilandi.",
@@ -7488,6 +7477,24 @@
         "ilova"
       ],
       "posted_at": 1795988698.948399
+    },
+    {
+      "title": "Dunyo bo'yicha har 1000 chaqaloqning 7 nafari O'zbekistonda tug'ilmoqda",
+      "summary": "Demografik ma'lumotlarga ko'ra, butun dunyoda dunyoga kelayotgan har ming nafar bolaning 7 nafari O'zbekiston hissasiga to'g'ri kelmoqda.",
+      "norm_title": "dunyo boyicha har 1000 chaqaloqning 7 nafari ozbekistonda tugilmoqda",
+      "topic_key": "uzbekiston-tugilish-statistikasi",
+      "stems": [
+        "dunyo",
+        "har",
+        "yicha",
+        "zbekiston",
+        "nafar",
+        "ilmoq",
+        "chaqaloq",
+        "1000",
+        "tug"
+      ],
+      "posted_at": 1796007476.107687
     }
   ]
 }
