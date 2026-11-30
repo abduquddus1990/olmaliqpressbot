@@ -1,8 +1,8 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 86939,
-    "ao_agmk": 50573,
-    "olmaliqshaharpressa": 13280,
+    "olmaliqhayoti": 86966,
+    "ao_agmk": 50609,
+    "olmaliqshaharpressa": 13295,
     "olmaliq": 44312
   },
   "processed_messages": {
@@ -4501,81 +4501,32 @@
     "olmaliq:44311": 1795988698.94047,
     "olmaliq:44312": 1795988731.036676,
     "olmaliqhayoti:86938": 1796007469.726349,
-    "olmaliqhayoti:86939": 1796007476.1008298
+    "olmaliqhayoti:86939": 1796007476.1008298,
+    "olmaliqhayoti:86940": 1796043508.3972807,
+    "olmaliqhayoti:86949": 1796043508.4140465,
+    "olmaliqhayoti:86950": 1796043540.8338156,
+    "olmaliqhayoti:86951": 1796043604.9840195,
+    "olmaliqhayoti:86952": 1796043605.0005376,
+    "olmaliqhayoti:86953": 1796043622.9126863,
+    "olmaliqhayoti:86954": 1796043622.9315553,
+    "olmaliqhayoti:86955": 1796043726.6713612,
+    "olmaliqhayoti:86962": 1796043758.9664893,
+    "olmaliqhayoti:86963": 1796043791.747016,
+    "olmaliqhayoti:86964": 1796043791.763702,
+    "olmaliqhayoti:86965": 1796043803.224482,
+    "olmaliqhayoti:86966": 1796043833.037518,
+    "ao_agmk:50588": 1796043860.041069,
+    "ao_agmk:50598": 1796043902.8900661,
+    "ao_agmk:50609": 1796043939.0114446,
+    "olmaliqshaharpressa:13282": 1796043951.275298,
+    "olmaliqshaharpressa:13290": 1796043987.7437978,
+    "olmaliqshaharpressa:13291": 1796043987.7604923,
+    "olmaliqshaharpressa:13292": 1796043993.1176236,
+    "olmaliqshaharpressa:13293": 1796044025.3156943,
+    "olmaliqshaharpressa:13294": 1796044057.7815385,
+    "olmaliqshaharpressa:13295": 1796044067.383661
   },
   "posted_articles": [
-    {
-      "title": "Olmaliq shahrida 12-noyabr kunidagi namoz vaqtlari",
-      "summary": "12-noyabr payshanba kuni Olmaliq shahrida Bomdod 05:42, Peshin 12:07, Asr 15:25, Shom 17:11 va Hufton vaqti 18:25 deb belgilandi.",
-      "norm_title": "olmaliq shahrida 12noyabr kunidagi namoz vaqtlari",
-      "topic_key": "olmaliq-namoz-vaqtlari",
-      "stems": [
-        "kun",
-        "noyabr",
-        "namoz",
-        "vaqt"
-      ],
-      "posted_at": 1794416949.0137305
-    },
-    {
-      "title": "DSK gaz quyish shoxobchasida navbatlar yuzaga keldi",
-      "summary": "Sovuq ob-havo tufayli Olmaliqdagi DSK gaz quyish shoxobchasida avtomobillarning uzun navbati hosil bo'ldi.",
-      "norm_title": "dsk gaz quyish shoxobchasida navbatlar yuzaga keldi",
-      "topic_key": "dsk-gaz-navbat",
-      "stems": [
-        "yuza",
-        "quy",
-        "shoxobcha",
-        "dsk",
-        "kel",
-        "navbat",
-        "gaz"
-      ],
-      "posted_at": 1794416958.9686973
-    },
-    {
-      "title": "Shavkat Mirziyoyev COP31 sammitida nutq soʻzladi",
-      "summary": "Oʻzbekiston Prezidenti Shavkat Mirziyoyev BMTning Iqlim oʻzgarishi boʻyicha Hadli konvensiyasi 31-sessiyasi doirasidagi Jahon yetakchilari sammitida nutq soʻzladi.",
-      "norm_title": "shavkat mirziyoyev cop31 sammitida nutq soʻzladi",
-      "topic_key": "mirziyoyev-cop31-nutq",
-      "stems": [
-        "sozl",
-        "nutq",
-        "mirziyoyev",
-        "cop31",
-        "shavkat",
-        "sammit"
-      ],
-      "posted_at": 1794455982.8560014
-    },
-    {
-      "title": "Markaziy bank yangi valyuta kurslarini belgiladi",
-      "summary": "Markaziy bank 12-noyabrdan e'tiboran xorijiy valyutalarning o'zbek so'miga nisbatan yangi qiymatini belgiladi.",
-      "norm_title": "markaziy bank yangi valyuta kurslarini belgiladi",
-      "topic_key": "valyuta-kurslari-yangilandi",
-      "stems": [
-        "kurs",
-        "bank",
-        "markaziy",
-        "belg",
-        "valyuta"
-      ],
-      "posted_at": 1794456001.907392
-    },
-    {
-      "title": "O'zbekistonda mobil telefonlar arzonlashishi kutilmoqda",
-      "summary": "O'zbekiston JSTga a'zo bo'lish doirasida telefonlar importi uchun bojxona bojini bekor qilishni rejalashtirmoqda, bu esa narxlarni taxminan 5 foizga arzonlashtirishi mumkin.",
-      "norm_title": "ozbekistonda mobil telefonlar arzonlashishi kutilmoqda",
-      "topic_key": "telefon-import-boji",
-      "stems": [
-        "zbekiston",
-        "kut",
-        "mobil",
-        "arzonlash",
-        "telefon"
-      ],
-      "posted_at": 1794486188.3974435
-    },
     {
       "title": "Nurafshonda Ziyolilar kengashining hududiy yig'ilishi boshlandi",
       "summary": "Bugun Nurafshon shahrida \"Yangi O'zbekiston ziyolilari — milliy yuksalish tayanchi!\" shiori ostida O'zbekiston ziyolilari kengashining yig'ilishi o'z ishini boshladi.",
@@ -7495,6 +7446,82 @@
         "tug"
       ],
       "posted_at": 1796007476.107687
+    },
+    {
+      "title": "10-dekabrdan issiqlik va issiq suv tariflari oshiriladi",
+      "summary": "Hukumat qaroriga ko‘ra, 10-dekabrdan respublika bo‘yicha issiqlik va issiq suv tariflari oshiriladi. Kelasi yil may oyidan e'tiboran tariflar har yili inflyatsiyadan kelib chiqib 10 foizgacha indeksatsiya qilib boriladi.",
+      "norm_title": "10dekabrdan issiqlik va issiq suv tariflari oshiriladi",
+      "topic_key": "issiqlik-tarifi-oshishi",
+      "stems": [
+        "suv",
+        "oshir",
+        "tarif",
+        "dekabr",
+        "issiq"
+      ],
+      "posted_at": 1796043833.0461571
+    },
+    {
+      "title": "Prezident dendrologiya bog'ida ko'chat ekish tadbirida qatnashdi",
+      "summary": "Shavkat Mirziyoyev Markaziy Osiyo atrof-muhit va iqlim o‘zgarishini o‘rganish universiteti qoshidagi dendrologiya bog‘ida ko‘chat ekdi.",
+      "norm_title": "prezident dendrologiya bogida kochat ekish tadbirida qatnashdi",
+      "topic_key": "prezident-kochat-ekish",
+      "stems": [
+        "tadbir",
+        "dendrologiya",
+        "prezident",
+        "ida",
+        "ekish",
+        "bog",
+        "qatnash",
+        "chat"
+      ],
+      "posted_at": 1796043860.0495746
+    },
+    {
+      "title": "Toshkentda \"Parvoz\" raqs tanlovining final bosqichi bo'lib o'tdi",
+      "summary": "Toshkentda 800 nafardan ortiq yoshlar ishtirok etgan \"Parvoz\" xalqaro raqs tanlovining final bosqichi va g‘oliblarni taqdirlash marosimi bo'lib o'tdi. Unda AGMK rahbariyati ham qatnashib, g'oliblarga sovg'alar topshirdi.",
+      "norm_title": "toshkentda parvoz raqs tanlovining final bosqichi bolib otdi",
+      "topic_key": "parvoz-raqs-tanlovi",
+      "stems": [
+        "final",
+        "lib",
+        "tanlov",
+        "parvoz",
+        "bosqich",
+        "raqs",
+        "tdi"
+      ],
+      "posted_at": 1796043902.8986585
+    },
+    {
+      "title": "AGMKda konstitutsiya kuniga bag'ishlangan chellenj boshlandi",
+      "summary": "Olmaliq KMK ishchi-xodimlari uchun Konstitutsiya qabul qilingan kun munosabati bilan foto va videochellenj e'lon qilindi. Ishtirokchilar mavzuga oid ijodiy ishlarini #KONSTITUTSIYAM_FAXRIM heshtegi ostida taqdim etishlari mumkin.",
+      "norm_title": "agmkda konstitutsiya kuniga bagishlangan chellenj boshlandi",
+      "topic_key": "agmk-konstitutsiya-chellenji",
+      "stems": [
+        "konstitutsiya",
+        "kun",
+        "agmk",
+        "ishlan",
+        "chellenj",
+        "bag"
+      ],
+      "posted_at": 1796043939.0202222
+    },
+    {
+      "title": "Prezident Qibraydagi \"Taskin\" markazida bo'ldi",
+      "summary": "Prezident Shavkat Mirziyoyev Toshkent viloyatining Qibray tumanidagi \"Taskin\" palliativ yordam metodologik markazi faoliyati bilan tanishdi.",
+      "norm_title": "prezident qibraydagi taskin markazida boldi",
+      "topic_key": "prezident-taskin-markazi",
+      "stems": [
+        "prezident",
+        "taskin",
+        "ldi",
+        "markaz",
+        "qibray"
+      ],
+      "posted_at": 1796044067.3922706
     }
   ]
 }
