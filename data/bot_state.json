@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 86972,
-    "ao_agmk": 50610,
-    "olmaliqshaharpressa": 13315,
-    "olmaliq": 44350
+    "olmaliqhayoti": 86997,
+    "ao_agmk": 50629,
+    "olmaliqshaharpressa": 13379,
+    "olmaliq": 44362
   },
   "processed_messages": {
     "olmaliqhayoti:84438": 1787677408.390513,
@@ -4549,155 +4549,48 @@
     "olmaliq:44347": 1796096172.2697363,
     "olmaliq:44348": 1796096178.271375,
     "olmaliq:44349": 1796096182.029305,
-    "olmaliq:44350": 1796096186.3280244
+    "olmaliq:44350": 1796096186.3280244,
+    "olmaliqhayoti:86975": 1796162064.624035,
+    "olmaliqhayoti:86980": 1796162064.6374557,
+    "olmaliqhayoti:86981": 1796162064.6512105,
+    "olmaliqhayoti:86982": 1796162064.6641586,
+    "olmaliqhayoti:86983": 1796162064.6770947,
+    "olmaliqhayoti:86984": 1796162064.690478,
+    "olmaliqhayoti:86985": 1796162064.703343,
+    "olmaliqhayoti:86986": 1796162064.7163174,
+    "olmaliqhayoti:86987": 1796162097.2337825,
+    "olmaliqhayoti:86988": 1796162131.402611,
+    "olmaliqhayoti:86989": 1796162136.9978516,
+    "olmaliqhayoti:86990": 1796162137.0114803,
+    "olmaliqhayoti:86991": 1796162137.025369,
+    "olmaliqhayoti:86992": 1796162171.1376092,
+    "olmaliqhayoti:86994": 1796162209.1780913,
+    "olmaliqhayoti:86995": 1796162218.797322,
+    "olmaliqhayoti:86996": 1796162251.6726367,
+    "olmaliqhayoti:86997": 1796162254.6933808,
+    "ao_agmk:50613": 1796162255.135465,
+    "ao_agmk:50614": 1796162255.1491046,
+    "ao_agmk:50615": 1796162255.1622555,
+    "ao_agmk:50616": 1796162255.1753025,
+    "ao_agmk:50620": 1796162255.1881652,
+    "ao_agmk:50628": 1796162287.8678682,
+    "ao_agmk:50629": 1796162294.0962794,
+    "olmaliqshaharpressa:13355": 1796162306.332267,
+    "olmaliqshaharpressa:13365": 1796162309.4632387,
+    "olmaliqshaharpressa:13366": 1796162341.918704,
+    "olmaliqshaharpressa:13367": 1796162374.4066646,
+    "olmaliqshaharpressa:13368": 1796162410.5018878,
+    "olmaliqshaharpressa:13369": 1796162413.522631,
+    "olmaliqshaharpressa:13370": 1796162419.6149764,
+    "olmaliqshaharpressa:13377": 1796162452.348203,
+    "olmaliqshaharpressa:13378": 1796162487.599679,
+    "olmaliqshaharpressa:13379": 1796162490.1918924,
+    "olmaliq:44351": 1796162490.613084,
+    "olmaliq:44360": 1796162490.626872,
+    "olmaliq:44361": 1796162490.6404138,
+    "olmaliq:44362": 1796162493.5610456
   },
   "posted_articles": [
-    {
-      "title": "Toshkent viloyati YTHlar soni bo'yicharespublikada ikkinchi o'rinda",
-      "summary": "2026-yilning yanvar-sentyabr oylarida Toshkent viloyatida 459 ta yo'l-transport hodisasi qayd etilib, bu ko'rsatkich bo'yicha viloyat respublikada Samarqanddan keyin ikkinchi o'rinni egalladi.",
-      "norm_title": "toshkent viloyati ythlar soni boyicharespublikada ikkinchi orinda",
-      "topic_key": "toshkent-viloyati-yth-statistika",
-      "stems": [
-        "ikkinch",
-        "rin",
-        "yicharespubl",
-        "yth",
-        "son"
-      ],
-      "posted_at": 1794486542.6588283
-    },
-    {
-      "title": "Navoiy viloyati sobiq hokimi Bahriddin Ro'ziyev vafot etdi",
-      "summary": "Navoiy viloyatining sobiq hokimi, davlat va jamiyat arbobi Bahriddin Ro'ziyev 76 yoshida vafot etdi. Prezident Shavkat Mirziyoyev va davlat arboblari marhumning yaqinlariga hamdardlik bildirdi.",
-      "norm_title": "navoiy viloyati sobiq hokimi bahriddin roziyev vafot etdi",
-      "topic_key": "bahriddin-roziyev-vafot",
-      "stems": [
-        "vafot",
-        "navoiy",
-        "etd",
-        "hokim",
-        "bahriddin",
-        "sobiq",
-        "ziyev"
-      ],
-      "posted_at": 1794486550.6036568
-    },
-    {
-      "title": "\"Yaylov chiptasi\" haqida yangi qonun qabul qilinishi kutilmoqda",
-      "summary": "Endi chorva mollari uchun o't o'rishga alohida chipta sotib olish talab etilishi mumkin. Chiptasiz o't o'rganlar jarimaga tortilishi haqida ogohlantirilmoqda.",
-      "norm_title": "yaylov chiptasi haqida yangi qonun qabul qilinishi kutilmoqda",
-      "topic_key": "yaylov-chiptasi-qonun",
-      "stems": [
-        "yaylov",
-        "chipta",
-        "qilin",
-        "kut",
-        "qabul",
-        "qonun"
-      ],
-      "posted_at": 1794486560.537505
-    },
-    {
-      "title": "HUMO tizimida nosozlik yuzaga keldi",
-      "summary": "Ayni paytda HUMO kartalar tizimida texnik nosozlik yuz bergani sababli pul o‘tkazmalarini amalga oshirishda uzilishlar kuzatilmoqda.",
-      "norm_title": "humo tizimida nosozlik yuzaga keldi",
-      "topic_key": "humo-tizimida-nosozlik",
-      "stems": [
-        "kel",
-        "yuza",
-        "tizim",
-        "nosoz",
-        "humo"
-      ],
-      "posted_at": 1794486568.0586603
-    },
-    {
-      "title": "Olmaliq shahar sudiga yangi rais tayinlandi",
-      "summary": "Shomurodov Azamat Samatovich Toshkent viloyati jinoyat ishlari bo'yicha Olmaliq shahar sudi raisi etib tayinlandi.",
-      "norm_title": "olmaliq shahar sudiga yangi rais tayinlandi",
-      "topic_key": "olmaliq-shahar-sudi-rais",
-      "stems": [
-        "tayinlan",
-        "sud",
-        "rais"
-      ],
-      "posted_at": 1794514234.668349
-    },
-    {
-      "title": "Olmaliqlik yoshlar Davlat xizmatlari markazi faoliyati bilan tanishdilar",
-      "summary": "Olmaliq shahar IIB tashabbusi bilan bir guruh yoshlar Davlat xizmatlari markazida bo'lib, My.gov.uz portali, OneID tizimi hamda kiberxavfsizlik bo'yicha amaliy ko'nikmalarga ega bo'lishdi.",
-      "norm_title": "olmaliqlik yoshlar davlat xizmatlari markazi faoliyati bilan tanishdilar",
-      "topic_key": "yoshlar-davlat-xizmatlari",
-      "stems": [
-        "xizmat",
-        "faoliyat",
-        "davlat",
-        "yosh",
-        "markaz",
-        "tan"
-      ],
-      "posted_at": 1794514280.795703
-    },
-    {
-      "title": "O'zbekiston konchiligi va ma'danchiligi tarixiga bag'ishlangan yangi kitob taqdim etildi",
-      "summary": "O'zbekistondagi Islom sivilizatsiyasi markazida 4 yillik tadqiqotlar natijasi bo'lgan \"O'zbekiston konchiligi va ma'danchiligi tarixi\" nomli yangi ilmiy kitob taqdimoti bo'lib o'tdi.",
-      "norm_title": "ozbekiston konchiligi va madanchiligi tarixiga bagishlangan yangi kitob taqdim etildi",
-      "topic_key": "konchilik-tarixi-kitob",
-      "stems": [
-        "taqdim",
-        "ishlan",
-        "danch",
-        "zbekiston",
-        "kitob",
-        "bag",
-        "tarix",
-        "konch"
-      ],
-      "posted_at": 1794556060.5252206
-    },
-    {
-      "title": "BTS nomidan kelayotgan firibgarlik xabarlaridan ogoh bo'ling",
-      "summary": "Firibgarlar 'jo‘natmangiz keldi' bahonasida soxta havolalar orqali fuqarolarning bank karta ma'lumotlarini o'g'irlashga urinmoqda. Shubhali havolalarga kirmang va shaxsiy ma'lumotlarni bermang.",
-      "norm_title": "bts nomidan kelayotgan firibgarlik xabarlaridan ogoh boling",
-      "topic_key": "bts-firibgarlik-ogohlik",
-      "stems": [
-        "ling",
-        "nom",
-        "firibgar",
-        "bts",
-        "ogoh",
-        "kel"
-      ],
-      "posted_at": 1794556164.8236275
-    },
-    {
-      "title": "Shahar hokimi navbatdagi fuqarolar qabulini o'tkazdi",
-      "summary": "Olmaliq shahar hokimi Bahodir Meliyev fuqarolarning bandlik va ijtimoiy ko'mak masalalaridagi murojaatlarini tinglab, mas'ullarga ijro uchun vazifalar topshirdi.",
-      "norm_title": "shahar hokimi navbatdagi fuqarolar qabulini otkazdi",
-      "topic_key": "hokim-fuqarolar-qabuli",
-      "stems": [
-        "tkaz",
-        "qabul",
-        "hokim",
-        "navbat",
-        "fuqaro"
-      ],
-      "posted_at": 1794556172.0188224
-    },
-    {
-      "title": "10 million yosh raqamli kasblarga jalb etiladi",
-      "summary": "Prezident farmoniga ko'ra, 10 million yoshni raqamli industriyaga o'qitish va kamida 10 ta OTMni xalqaro TOP-1000 talikka kiritish rejalashtirildi.",
-      "norm_title": "10 million yosh raqamli kasblarga jalb etiladi",
-      "topic_key": "raqamli-kasblar-talim-dasturi",
-      "stems": [
-        "yosh",
-        "jalb",
-        "kasb",
-        "million",
-        "raqaml"
-      ],
-      "posted_at": 1794556205.5987215
-    },
     {
       "title": "Korrupsiyaga qarshi videoroliklar tanlovi o‘tkazilmoqda",
       "summary": "9-dekabr — Xalqaro korrupsiyaga qarshi kurashish kuni munosabati bilan o‘tkazilayotgan tanlovga 3-MBF flotatori Dilnoza Pardaboyeva o‘z videoroligini taqdim etdi.",
@@ -7545,6 +7438,159 @@
         "tkaz"
       ],
       "posted_at": 1796096168.7313743
+    },
+    {
+      "title": "Elektr poyezdi yo'lovchilariga metro va avtobusda bepul yurish imkoniyati berildi",
+      "summary": "1-dekabrdan boshlab elektr poyezdlari yo'lovchilari ATTO, Uzcard yoki Baraka kartalari orqali to'lov qilsa, 120 daqiqa davomida metro va avtobusga bir martalik bepul o'tishlari mumkin.",
+      "norm_title": "elektr poyezdi yolovchilariga metro va avtobusda bepul yurish imkoniyati berildi",
+      "topic_key": "elektr-poyezd-bepul-transfet",
+      "stems": [
+        "poyez",
+        "yur",
+        "elektr",
+        "avtobus",
+        "bepul",
+        "metro",
+        "imkoniyat",
+        "lovch"
+      ],
+      "posted_at": 1796162131.409525
+    },
+    {
+      "title": "Olmaliqlik o'quvchi kimyo fanidan viloyat olimpiadasi g'olibi bo'ldi",
+      "summary": "Olmaliq shahridagi \"Buxoro maktabi\"ning 11-sinf o'quvchisi Po'lat Ne'matullayev kimyo fanidan o'tkazilgan viloyat olimpiadasida faxrli 1-o'rinni qo'lga kiritdi.",
+      "norm_title": "olmaliqlik oquvchi kimyo fanidan viloyat olimpiadasi golibi boldi",
+      "topic_key": "kimyo-olimpiadasi-galaba",
+      "stems": [
+        "ldi",
+        "fan",
+        "kimyo",
+        "olimpia",
+        "quvch",
+        "olib"
+      ],
+      "posted_at": 1796162171.1446052
+    },
+    {
+      "title": "Ta'limdagi muammolar yuzasidan QR-kod orqali murojaat qilish imkoniyati yaratildi",
+      "summary": "Ta'lim vazirligi \"Ta'lim ovozi\" loyihasi orqali ta'lim muassasalari faoliyatiga oid taklif va e'tirozlarni QR-kod orqali qabul qilmoqda. Murojaat qiluvchilar o'z fikrlarini rasm, video va hujjatlar bilan birga yuborishlari mumkin.",
+      "norm_title": "talimdagi muammolar yuzasidan qrkod orqali murojaat qilish imkoniyati yaratildi",
+      "topic_key": "talim-ovozi-murojaat-qr",
+      "stems": [
+        "murojaat",
+        "yaratil",
+        "kod",
+        "muammo",
+        "lim",
+        "imkoniyat",
+        "yuza"
+      ],
+      "posted_at": 1796162209.1850474
+    },
+    {
+      "title": "O‘zbekiston xalq shoiri Usmon Azim vafot etdi",
+      "summary": "O‘zbekiston xalq shoiri, taniqli adib Usmon Azim 76 yoshida hayotdan ko‘z yumdi.",
+      "norm_title": "ozbekiston xalq shoiri usmon azim vafot etdi",
+      "topic_key": "usmon-azim-vafoti",
+      "stems": [
+        "shoir",
+        "usmon",
+        "azim",
+        "etd",
+        "xalq",
+        "vafot",
+        "zbekiston"
+      ],
+      "posted_at": 1796162251.6795325
+    },
+    {
+      "title": "Qalmoqqir konida temiryo'l infratuzilmasi yangilanmoqda",
+      "summary": "AGMKga qarashli 'Qalmoqqir' konida temiryo'l infratuzilmasini takomillashtirish và modernizatsiya qilish ishlari amalga oshirilmoqda.",
+      "norm_title": "qalmoqqir konida temiryol infratuzilmasi yangilanmoqda",
+      "topic_key": "qalmoqqir-kon-temir-yol",
+      "stems": [
+        "qalmoqqir",
+        "infratuzilma",
+        "kon",
+        "temiryo",
+        "yangilan"
+      ],
+      "posted_at": 1796162287.874841
+    },
+    {
+      "title": "Angrendagi oltin koni Nega Qizil olma deb nomlangan",
+      "summary": "Angren kon boshqarmasining 60 yilligi munosabati bilan hududdagi oltin konining 'Qizil olma' deb nomlanish tarixi haqida ma'lumot berildi.",
+      "norm_title": "angrendagi oltin koni nega qizil olma deb nomlangan",
+      "topic_key": "angren-qizil-olma-koni",
+      "stems": [
+        "nega",
+        "angren",
+        "qizil",
+        "olma",
+        "deb",
+        "oltin",
+        "nomlan",
+        "kon"
+      ],
+      "posted_at": 1796162294.104271
+    },
+    {
+      "title": "Yangi Toshkentga sarmoya kiritish istagidagi investorlar bilan muloqot o'tkazildi",
+      "summary": "Prezident Yangi Toshkent loyihasiga sarmoya kiritish niyatidagi yirik investorlar va xorijdagi vatandoshlar bilan muloqot qildi.",
+      "norm_title": "yangi toshkentga sarmoya kiritish istagidagi investorlar bilan muloqot otkazildi",
+      "topic_key": "yangi-toshkent-investorlar",
+      "stems": [
+        "investor",
+        "istag",
+        "tkazil",
+        "muloqot",
+        "sarmoya",
+        "kirit"
+      ],
+      "posted_at": 1796162374.4136684
+    },
+    {
+      "title": "Olmaliqda yong‘in xavfsizligi oyligi boshlandi",
+      "summary": "Respublika bo‘ylab yong‘inlar va is gazidan zaharlanishning oldini olishga qaratilgan profilaktik oylik boshlandi. Olmaliq shahar FVB fuqarolarni xavfsizlik qoidalariga qat'iy rioya qilishga chaqiradi.",
+      "norm_title": "olmaliqda yongin xavfsizligi oyligi boshlandi",
+      "topic_key": "yongin-xavfsizligi-oyligi",
+      "stems": [
+        "yong",
+        "oylig",
+        "xavfsiz"
+      ],
+      "posted_at": 1796162410.5089545
+    },
+    {
+      "title": "Yirik stadion qurilishi ko'zdan kechirildi",
+      "summary": "Davlat rahbari mamlakatimizdagi eng yirik stadion qurilish jarayonlari bilan tanishdi.",
+      "norm_title": "yirik stadion qurilishi kozdan kechirildi",
+      "topic_key": "yirik-stadion-qurilishi",
+      "stems": [
+        "yirik",
+        "stadion",
+        "qur",
+        "zdan",
+        "kechiril"
+      ],
+      "posted_at": 1796162452.3550348
+    },
+    {
+      "title": "Gaz hisoblagich batareyasi o'chishi qarzdorlikka sabab bo'lishi mumkin",
+      "summary": "Gaz hisoblagichlarining batareyasi o'chishi ma'lumotlar almashinuvini to'xtatib, kutilmagan qarzdorliklar kelib chiqishiga olib kelmoqda. Mutaxassislar ma'lumotlarni mobil ilova orqali muntazam tekshirib borishni tavsiya qilmoqda.",
+      "norm_title": "gaz hisoblagich batareyasi ochishi qarzdorlikka sabab bolishi mumkin",
+      "topic_key": "gaz-hisoblagich-batareya-qarz",
+      "stems": [
+        "qarzdor",
+        "chish",
+        "gaz",
+        "hisoblagich",
+        "lish",
+        "batareya",
+        "sabab",
+        "mumkin"
+      ],
+      "posted_at": 1796162493.5681093
     }
   ]
 }
