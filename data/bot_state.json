@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 86966,
-    "ao_agmk": 50609,
-    "olmaliqshaharpressa": 13295,
-    "olmaliq": 44312
+    "olmaliqhayoti": 86972,
+    "ao_agmk": 50610,
+    "olmaliqshaharpressa": 13315,
+    "olmaliq": 44350
   },
   "processed_messages": {
     "olmaliqhayoti:84438": 1787677408.390513,
@@ -4524,70 +4524,34 @@
     "olmaliqshaharpressa:13292": 1796043993.1176236,
     "olmaliqshaharpressa:13293": 1796044025.3156943,
     "olmaliqshaharpressa:13294": 1796044057.7815385,
-    "olmaliqshaharpressa:13295": 1796044067.383661
+    "olmaliqshaharpressa:13295": 1796044067.383661,
+    "olmaliqhayoti:86967": 1796096100.6069922,
+    "olmaliqhayoti:86968": 1796096104.9606,
+    "olmaliqhayoti:86969": 1796096107.698761,
+    "olmaliqhayoti:86970": 1796096111.9617853,
+    "olmaliqhayoti:86971": 1796096118.2003798,
+    "olmaliqhayoti:86972": 1796096126.551814,
+    "ao_agmk:50610": 1796096126.929642,
+    "olmaliqshaharpressa:13305": 1796096127.3061514,
+    "olmaliqshaharpressa:13306": 1796096127.319799,
+    "olmaliqshaharpressa:13307": 1796096130.4705634,
+    "olmaliqshaharpressa:13308": 1796096147.6380577,
+    "olmaliqshaharpressa:13314": 1796096160.8228986,
+    "olmaliqshaharpressa:13315": 1796096168.724485,
+    "olmaliq:44323": 1796096172.1629333,
+    "olmaliq:44332": 1796096172.1765702,
+    "olmaliq:44333": 1796096172.1898222,
+    "olmaliq:44334": 1796096172.2030306,
+    "olmaliq:44343": 1796096172.2161634,
+    "olmaliq:44344": 1796096172.2292545,
+    "olmaliq:44345": 1796096172.2434654,
+    "olmaliq:44346": 1796096172.2566047,
+    "olmaliq:44347": 1796096172.2697363,
+    "olmaliq:44348": 1796096178.271375,
+    "olmaliq:44349": 1796096182.029305,
+    "olmaliq:44350": 1796096186.3280244
   },
   "posted_articles": [
-    {
-      "title": "Nurafshonda Ziyolilar kengashining hududiy yig'ilishi boshlandi",
-      "summary": "Bugun Nurafshon shahrida \"Yangi O'zbekiston ziyolilari — milliy yuksalish tayanchi!\" shiori ostida O'zbekiston ziyolilari kengashining yig'ilishi o'z ishini boshladi.",
-      "norm_title": "nurafshonda ziyolilar kengashining hududiy yigilishi boshlandi",
-      "topic_key": "nurafshon-ziyolilar-kengashi",
-      "stems": [
-        "kengash",
-        "yig",
-        "ziyol",
-        "nurafshon",
-        "hududiy",
-        "ilish"
-      ],
-      "posted_at": 1794486213.7606003
-    },
-    {
-      "title": "Voyaga yetmaganlarning chet elga chiqish tartibi",
-      "summary": "Ota-onalar yoki vasiylarning notarial tasdiqlangan roziligi bilan necha yoshdagi bolalar xorijga kuzatuvchisiz chiqishi mumkinligi bo'yicha qonunchilik talablari eslatildi.",
-      "norm_title": "voyaga yetmaganlarning chet elga chiqish tartibi",
-      "topic_key": "voyaga-yetmaganlar-xorijga-chiqish",
-      "stems": [
-        "chet",
-        "yetma",
-        "chiq",
-        "elga",
-        "voya",
-        "tartib"
-      ],
-      "posted_at": 1794486377.2222075
-    },
-    {
-      "title": "OKMK Spartakiadasi: Basketbol bo'yicha g'oliblar aniqlandi",
-      "summary": "7-8-noyabr kunlari OKMK bo'linmalari o'rtasida o'tkazilgan basketbol musobaqasida Kasaba uyushmasi hamda Rux zavodi jamoalari o'z guruhlarida g'oliblikni qo'lga kiritishdi.",
-      "norm_title": "okmk spartakiadasi basketbol boyicha goliblar aniqlandi",
-      "topic_key": "okmk-spartakiada-basketbol",
-      "stems": [
-        "aniqlan",
-        "olib",
-        "spartakia",
-        "okmk",
-        "yicha",
-        "basketbol"
-      ],
-      "posted_at": 1794486446.902629
-    },
-    {
-      "title": "Angren kon boshqarmasida xodimlar murojaatlari ko‘rib chiqildi",
-      "summary": "Angren kon boshqarmasidagi yig‘ilishda ishchi-xodimlarning murojaatlari tahlil qilinib, mavjud muammolarga amaliy yechim topish masalalari muhokama qilindi.",
-      "norm_title": "angren kon boshqarmasida xodimlar murojaatlari korib chiqildi",
-      "topic_key": "angren-kon-murojaat",
-      "stems": [
-        "murojaat",
-        "rib",
-        "angren",
-        "kon",
-        "xodim",
-        "chiqil",
-        "boshqarma"
-      ],
-      "posted_at": 1794486521.5253587
-    },
     {
       "title": "Toshkent viloyati YTHlar soni bo'yicharespublikada ikkinchi o'rinda",
       "summary": "2026-yilning yanvar-sentyabr oylarida Toshkent viloyatida 459 ta yo'l-transport hodisasi qayd etilib, bu ko'rsatkich bo'yicha viloyat respublikada Samarqanddan keyin ikkinchi o'rinni egalladi.",
@@ -7522,6 +7486,65 @@
         "qibray"
       ],
       "posted_at": 1796044067.3922706
+    },
+    {
+      "title": "Javohir Sindarov Gukeshni yana mag'lub etdi",
+      "summary": "Hamyurtimiz shaxmat bo'yicha kechayotgan bahsning 6-partiyasida ham g'alaba qozonib, Gukesh ustidan umumiy hisobni 4:2 ko'rinishiga keltirdi.",
+      "norm_title": "javohir sindarov gukeshni yana maglub etdi",
+      "topic_key": "sindarov-gukesh-shaxmat",
+      "stems": [
+        "javohir",
+        "lub",
+        "mag",
+        "sindarov",
+        "gukesh",
+        "etd"
+      ],
+      "posted_at": 1796096118.207257
+    },
+    {
+      "title": "Olmaliqda ayrim ko'chalarda harakat vaqtincha cheklanadi",
+      "summary": "Oydin MFY Ehtirom ko'chasida gastronomik ko'cha tashkil etilishi munosabati bilan 1-dekabr soat 05:00 dan 3-dekabr soat 23:00 ga qadar transport vositalari harakati vaqtincha to'xtatiladi.",
+      "norm_title": "olmaliqda ayrim kochalarda harakat vaqtincha cheklanadi",
+      "topic_key": "gastronomik-kucha-harakat-cheklash",
+      "stems": [
+        "cha",
+        "ayrim",
+        "harakat",
+        "vaqtincha",
+        "cheklan"
+      ],
+      "posted_at": 1796096130.4774094
+    },
+    {
+      "title": "Olmaliqda zo'ravonlikka qarshi targ'ibot tadbiri o'tkazildi",
+      "summary": "Olmaliq shahridagi 20-sonli maktabda \"Zo'ravonlikka qarshi 16 kunlik faol harakat\" aksiyasi doirasida o'quvchilar ishtirokida targ'ibot tadbiri tashkil etildi.",
+      "norm_title": "olmaliqda zoravonlikka qarshi targibot tadbiri otkazildi",
+      "topic_key": "zoravonlikka-qarshi-tadbirlar",
+      "stems": [
+        "ibot",
+        "ravon",
+        "qarsh",
+        "tadbir",
+        "targ",
+        "tkazil"
+      ],
+      "posted_at": 1796096147.6449292
+    },
+    {
+      "title": "Olmaliqda fanlar integratsiyasiga bag‘ishlangan tadbir o‘tkaziladi",
+      "summary": "30-noyabr kuni Olmaliq shahrida barqaror rivojlanishni ta’minlashda gumanitar va texnik fanlar integratsiyasiga bag‘ishlangan tadbir bo‘lib o‘tadi.",
+      "norm_title": "olmaliqda fanlar integratsiyasiga bagishlangan tadbir otkaziladi",
+      "topic_key": "fanlar-integratsiyasi-tadbiri",
+      "stems": [
+        "bag",
+        "tadbir",
+        "integratsiya",
+        "ishlan",
+        "fan",
+        "tkaz"
+      ],
+      "posted_at": 1796096168.7313743
     }
   ]
 }
