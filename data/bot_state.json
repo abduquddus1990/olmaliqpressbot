@@ -1,8 +1,8 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 86997,
-    "ao_agmk": 50629,
-    "olmaliqshaharpressa": 13379,
+    "olmaliqhayoti": 87014,
+    "ao_agmk": 50659,
+    "olmaliqshaharpressa": 13406,
     "olmaliq": 44362
   },
   "processed_messages": {
@@ -4588,128 +4588,30 @@
     "olmaliq:44351": 1796162490.613084,
     "olmaliq:44360": 1796162490.626872,
     "olmaliq:44361": 1796162490.6404138,
-    "olmaliq:44362": 1796162493.5610456
+    "olmaliq:44362": 1796162493.5610456,
+    "olmaliqhayoti:86998": 1796231246.5110662,
+    "olmaliqhayoti:86999": 1796231246.524633,
+    "olmaliqhayoti:87001": 1796231246.5380754,
+    "olmaliqhayoti:87002": 1796231284.301352,
+    "olmaliqhayoti:87009": 1796231318.0723393,
+    "olmaliqhayoti:87010": 1796231353.3714535,
+    "olmaliqhayoti:87011": 1796231354.3980668,
+    "olmaliqhayoti:87012": 1796231388.380654,
+    "olmaliqhayoti:87013": 1796231391.4014902,
+    "olmaliqhayoti:87014": 1796231423.9435685,
+    "ao_agmk:50646": 1796231464.7258186,
+    "ao_agmk:50653": 1796231503.9538162,
+    "ao_agmk:50658": 1796231538.5975785,
+    "ao_agmk:50659": 1796231584.26724,
+    "olmaliqshaharpressa:13400": 1796231620.7689278,
+    "olmaliqshaharpressa:13401": 1796231653.259919,
+    "olmaliqshaharpressa:13402": 1796231687.446768,
+    "olmaliqshaharpressa:13403": 1796231708.77949,
+    "olmaliqshaharpressa:13404": 1796231742.8858147,
+    "olmaliqshaharpressa:13405": 1796231783.8027198,
+    "olmaliqshaharpressa:13406": 1796231821.754453
   },
   "posted_articles": [
-    {
-      "title": "Korrupsiyaga qarshi videoroliklar tanlovi o‘tkazilmoqda",
-      "summary": "9-dekabr — Xalqaro korrupsiyaga qarshi kurashish kuni munosabati bilan o‘tkazilayotgan tanlovga 3-MBF flotatori Dilnoza Pardaboyeva o‘z videoroligini taqdim etdi.",
-      "norm_title": "korrupsiyaga qarshi videoroliklar tanlovi otkazilmoqda",
-      "topic_key": "korrupsiyaga-qarshi-tanlov",
-      "stems": [
-        "videoro",
-        "korrupsiya",
-        "qarsh",
-        "tkaz",
-        "tanlov"
-      ],
-      "posted_at": 1794584570.5467606
-    },
-    {
-      "title": "Toshkentda evakuator va jarima maydonchalari bo'yicha yangi tartib joriy etilmoqda",
-      "summary": "24-dekabrdan taqiqlangan joyda qoldirilgan mashinalar jarima maydonchasiga olib ketilib, kuniga 88 ming so'mgacha to'lov undiriladi. Avtomobil 12 oy davomida olib ketilmasa, sud uni egasiz deb topishi mumkin.",
-      "norm_title": "toshkentda evakuator va jarima maydonchalari boyicha yangi tartib joriy etilmoqda",
-      "topic_key": "evakuator-jarima-maydonchasi",
-      "stems": [
-        "maydoncha",
-        "jarima",
-        "evakuator",
-        "tartib",
-        "joriy",
-        "etil",
-        "yicha"
-      ],
-      "posted_at": 1794584585.959337
-    },
-    {
-      "title": "Ta'lim, tibbiyot va mahallalarni rivojlantirishga 245,7 trln so'm ajratiladi",
-      "summary": "Davlat budjeti rejalariga ko'ra, ta'lim sohasiga 114,3 trln so'm, sog'liqni saqlashga 61,4 trln so'm hamda infratuzilma va ijtimoiy muhofazaga 70 trln so'm yo'naltiriladi.",
-      "norm_title": "talim tibbiyot va mahallalarni rivojlantirishga 2457 trln som ajratiladi",
-      "topic_key": "davlat-budjeti-ajratmalar",
-      "stems": [
-        "rivojlan",
-        "tibbiyot",
-        "mahalla",
-        "ajrat",
-        "trln",
-        "lim",
-        "245"
-      ],
-      "posted_at": 1794643420.664394
-    },
-    {
-      "title": "Is gazi xavfi va mo'ri balandligi haqida ogohlantirish",
-      "summary": "Shamol mo'riga teskari urganda is gazi xonadonga qaytib kirishi mumkin. Buni oldini olish uchun mo'ri tom qirrasidan baland o'rnatilgan bo'lishi lozim.",
-      "norm_title": "is gazi xavfi va mori balandligi haqida ogohlantirish",
-      "topic_key": "is-gazi-xavfsizlik",
-      "stems": [
-        "ogohlan",
-        "baland",
-        "gaz",
-        "xavf"
-      ],
-      "posted_at": 1794643433.0088155
-    },
-    {
-      "title": "Olmaliqda bitiruvchilar bandligi muhokama qilindi",
-      "summary": "Olmaliq shahrida ta'lim muassasalari bitiruvchilarini ish bilan ta'minlash va kasbga yo'naltirish bo'yicha yig'ilish o'tkazilib, mas'ullarga har bir bitiruvchi bilan individual ishlash topshirildi.",
-      "norm_title": "olmaliqda bitiruvchilar bandligi muhokama qilindi",
-      "topic_key": "bitiruvchilar-bandligi-muhokama",
-      "stems": [
-        "band",
-        "bitiruvch"
-      ],
-      "posted_at": 1794643490.919436
-    },
-    {
-      "title": "Oʻzbekistonda havo sifatini yaxshilash boʻyicha yangi milliy strategiya ishga tushiriladi",
-      "summary": "Oʻzbekiston havo sifatini yaxshilash va atmosferaga zararli tashlamalarni kamaytirish uchun 4 million dollar texnik koʻmak oladi hamda 2026-yil dekabrda yangi milliy strategiyani amalga oshirishni boshlaydi.",
-      "norm_title": "oʻzbekistonda havo sifatini yaxshilash boʻyicha yangi milliy strategiya ishga tushiriladi",
-      "topic_key": "havo-sifati-strategiyasi",
-      "stems": [
-        "milliy",
-        "tushir",
-        "ozbekiston",
-        "strategiya",
-        "yaxshilash",
-        "ish",
-        "sifat",
-        "havo"
-      ],
-      "posted_at": 1794668330.1845758
-    },
-    {
-      "title": "Yosh oila quruvchilarga “Oilaga tayyorlov” kursi sertifikatlari topshirildi",
-      "summary": "Bo'lajak kelin-kuyovlarni oilaviy hayot va munosabatlarga puxta tayyorlashga qaratilgan o'quv kursini muvaffaqiyatli tamomlagan yoshlarga sertifikatlar topshirildi.",
-      "norm_title": "yosh oila quruvchilarga oilaga tayyorlov kursi sertifikatlari topshirildi",
-      "topic_key": "oilaga-tayyorlov-kurslari",
-      "stems": [
-        "sertifikat",
-        "kur",
-        "yosh",
-        "oila",
-        "tayyorlov",
-        "topshiril",
-        "quruvch"
-      ],
-      "posted_at": 1794668390.3714774
-    },
-    {
-      "title": "Olmaliqda IIB boshlig'ining sayyor qabuli bo'lib o'tadi",
-      "summary": "15-noyabr kuni soat 10:00 da Do'stlik MFY binosida Olmaliq shahar IIB boshlig'i Sherzod Shermatov fuqarolar murojaatlari bo'yicha sayyor qabul o'tkazadi.",
-      "norm_title": "olmaliqda iib boshligining sayyor qabuli bolib otadi",
-      "topic_key": "olmaliq-iib-sayyor-qabul",
-      "stems": [
-        "iib",
-        "tad",
-        "sayyor",
-        "boshlig",
-        "qabul",
-        "lib",
-        "ining"
-      ],
-      "posted_at": 1794668421.91111
-    },
     {
       "title": "Qaynoq choy ichish salomatlik uchun xavfli",
       "summary": "Qaynoq choy ichilganda og'iz sezmasligi mumkin, ammo har bir xo'plam qizilo'ngachni kuydirib, salomatlikka zarar yetkazadi.",
@@ -7591,6 +7493,123 @@
         "mumkin"
       ],
       "posted_at": 1796162493.5681093
+    },
+    {
+      "title": "O'zbekistonda YTHlar keskin ko'paydi va jarimalar kuchaytirildi",
+      "summary": "Joriy yilning 9 oyida YTH oqibatida 1569 kishi halok bo'ldi. Shu munosabat bilan Senat yo'l harakati qoidabuzarliklari, jumladan tezlikni oshirganlik uchun jarimalarni keskin oshirishni ma'qulladi.",
+      "norm_title": "ozbekistonda ythlar keskin kopaydi va jarimalar kuchaytirildi",
+      "topic_key": "yth-statistika-jarima-kuchaytirish",
+      "stems": [
+        "yth",
+        "pay",
+        "jarima",
+        "kuchaytiril",
+        "zbekiston",
+        "keskin"
+      ],
+      "posted_at": 1796231318.0792704
+    },
+    {
+      "title": "24 noyabr – O'zbekiston ziyolilari kuni etib belgilanmoqda",
+      "summary": "Prezident tashabbusi bilan 24 noyabr O'zbekiston ziyolilari kuni deb e'lon qilindi va Yangi Toshkentda «Ziyochilar shaharchasi» barpo etilib, faol ziyolilarga uy-joy berilishi belgilandi.",
+      "norm_title": "24 noyabr  ozbekiston ziyolilari kuni etib belgilanmoqda",
+      "topic_key": "uzbekiston-ziyolilari-kuni",
+      "stems": [
+        "ziyol",
+        "belgilan",
+        "etib",
+        "noyabr",
+        "zbekiston"
+      ],
+      "posted_at": 1796231388.3878047
+    },
+    {
+      "title": "OKMK vakillari xalqaro tog'-kon kongressida qatnashmoqda",
+      "summary": "Toshkent shahrida o'tkazilayotgan V xalqaro \"O'zbekiston va Markaziy Osiyo tog'-kon sanoati\" kongressida Olmaliq kon-metallurgiya kombinati vakillari faol ishtirok etmoqda.",
+      "norm_title": "okmk vakillari xalqaro togkon kongressida qatnashmoqda",
+      "topic_key": "okmk-tog-kon-kongress",
+      "stems": [
+        "vakil",
+        "kon",
+        "kongres",
+        "okmk",
+        "xalqaro",
+        "tog",
+        "qatnash"
+      ],
+      "posted_at": 1796231464.732859
+    },
+    {
+      "title": "OKMKda Yangi yil bayrami munosabati bilan videoroliklar tanlovi e'lon qilindi",
+      "summary": "Kombinat mehnat jamoalari o'rtasida o'tkaziladigan tanlovga Yangi O'zbekiston davridagi islohotlar va yutuqlar aks etgan ijodiy ishlar 2026-yil 24-dekabrgacha qabul qilinadi.",
+      "norm_title": "okmkda yangi yil bayrami munosabati bilan videoroliklar tanlovi elon qilindi",
+      "topic_key": "agmk-yangi-yil-videorolik-tanlovi",
+      "stems": [
+        "munosabat",
+        "lon",
+        "okmk",
+        "videoro",
+        "tanlov",
+        "bayram"
+      ],
+      "posted_at": 1796231538.6047432
+    },
+    {
+      "title": "Prezident ziyolilar kengashi bilan uchrashdi",
+      "summary": "Prezident Shavkat Mirziyoyev Ko'ksaroy qarorgohida O'zbekiston ziyolilari kengashi a'zolari bilan muloqot o'tkazdi.",
+      "norm_title": "prezident ziyolilar kengashi bilan uchrashdi",
+      "topic_key": "prezident-ziyolilar-kengashi",
+      "stems": [
+        "prezident",
+        "kengash",
+        "uchrash",
+        "ziyol"
+      ],
+      "posted_at": 1796231584.2749062
+    },
+    {
+      "title": "“O‘z” g‘oyasining mazmuni va uning ahamiyati",
+      "summary": "Prezident “O‘z” g‘oyasining mazmun-mohiyatiga to‘xtalib, inson o‘zligini anglagan joyda mas’uliyat va fidoyilik namoyon bo‘lishini ta’kidladi. O‘zMU va Faylasuflar milliy jamiyatiga bu g‘oyaning falsafiy negizlarini asoslantirish vazifasi yuklatildi.",
+      "norm_title": "oz goyasining mazmuni va uning ahamiyati",
+      "topic_key": "oz-goyasi-prezident",
+      "stems": [
+        "mazmu",
+        "uning",
+        "oya",
+        "ahamiyat"
+      ],
+      "posted_at": 1796231687.4538047
+    },
+    {
+      "title": "Olmaliq shahar IIB boshlig'i kubogi uchun voleybol musobaqasi bo'lib o'tadi",
+      "summary": "3-dekabr kuni soat 14:00 da 17-maktabda voleybol bo'yicha Olmaliq shahar IIB boshlig'i kubogi musobaqasi o'tkaziladi. Barcha sport ixlosmandlari taklif etiladi.",
+      "norm_title": "olmaliq shahar iib boshligi kubogi uchun voleybol musobaqasi bolib otadi",
+      "topic_key": "iib-boshligi-kubogi-voleybol",
+      "stems": [
+        "boshlig",
+        "lib",
+        "iib",
+        "kubog",
+        "musoba",
+        "tad",
+        "voleybol"
+      ],
+      "posted_at": 1796231742.8928833
+    },
+    {
+      "title": "Yosh nikohlanuvchilar uchun o'quv mashg'uloti o'tkazildi",
+      "summary": "Olmaliq shahar Oila va xotin-qizlar bo'limi tomonidan yosh nikohlanuvchilar uchun \"Baxtli oila sari\" mavzusida ma'naviy-ma'rifiy o'quv mashg'uloti tashkil etilib, faol ishtirokchilarga sertifikatlar topshirildi.",
+      "norm_title": "yosh nikohlanuvchilar uchun oquv mashguloti otkazildi",
+      "topic_key": "yosh-nikohlanuvchilar-oqish",
+      "stems": [
+        "nikohlanuvch",
+        "tkazil",
+        "quv",
+        "mashg",
+        "yosh",
+        "ulot"
+      ],
+      "posted_at": 1796231821.7613928
     }
   ]
 }
