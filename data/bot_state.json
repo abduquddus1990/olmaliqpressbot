@@ -1,8 +1,8 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87014,
-    "ao_agmk": 50659,
-    "olmaliqshaharpressa": 13406,
+    "olmaliqhayoti": 87062,
+    "ao_agmk": 50704,
+    "olmaliqshaharpressa": 13474,
     "olmaliq": 44362
   },
   "processed_messages": {
@@ -4609,142 +4609,27 @@
     "olmaliqshaharpressa:13403": 1796231708.77949,
     "olmaliqshaharpressa:13404": 1796231742.8858147,
     "olmaliqshaharpressa:13405": 1796231783.8027198,
-    "olmaliqshaharpressa:13406": 1796231821.754453
+    "olmaliqshaharpressa:13406": 1796231821.754453,
+    "olmaliqhayoti:87042": 1796323601.4884412,
+    "olmaliqhayoti:87044": 1796323649.6955297,
+    "olmaliqhayoti:87053": 1796323692.6911886,
+    "olmaliqhayoti:87054": 1796323695.7166255,
+    "olmaliqhayoti:87055": 1796323695.7338417,
+    "olmaliqhayoti:87056": 1796323731.586451,
+    "olmaliqhayoti:87059": 1796323750.3846595,
+    "olmaliqhayoti:87060": 1796323750.4015212,
+    "olmaliqhayoti:87061": 1796323805.8666341,
+    "olmaliqhayoti:87062": 1796323847.0861735,
+    "ao_agmk:50692": 1796323893.7383597,
+    "ao_agmk:50696": 1796323940.7188733,
+    "ao_agmk:50704": 1796323982.472862,
+    "olmaliqshaharpressa:13456": 1796324023.7101765,
+    "olmaliqshaharpressa:13457": 1796324031.6352534,
+    "olmaliqshaharpressa:13458": 1796324076.7359443,
+    "olmaliqshaharpressa:13465": 1796324094.5835707,
+    "olmaliqshaharpressa:13474": 1796324130.7499056
   },
   "posted_articles": [
-    {
-      "title": "Qaynoq choy ichish salomatlik uchun xavfli",
-      "summary": "Qaynoq choy ichilganda og'iz sezmasligi mumkin, ammo har bir xo'plam qizilo'ngachni kuydirib, salomatlikka zarar yetkazadi.",
-      "norm_title": "qaynoq choy ichish salomatlik uchun xavfli",
-      "topic_key": "qaynoq-choy-zarari",
-      "stems": [
-        "salomat",
-        "qaynoq",
-        "choy",
-        "xavfl",
-        "ich"
-      ],
-      "posted_at": 1794668444.2868721
-    },
-    {
-      "title": "\"Oydin\" hududining yangi loyiha ko'rinishi",
-      "summary": "Olmaliq shahridagi \"Oydin\" hududida amalga oshirilishi kutilayotgan yangi loyiha ko'rinishi taqdim etildi.",
-      "norm_title": "oydin hududining yangi loyiha korinishi",
-      "topic_key": "oydin-hududi-loyiha",
-      "stems": [
-        "hudud",
-        "oydin",
-        "rin",
-        "loyiha"
-      ],
-      "posted_at": 1794668467.4529
-    },
-    {
-      "title": "Avaz Oxun YPX xodimining to‘yida xizmatda bo‘ldi",
-      "summary": "Taniqli qiziqchi Avaz Oxun YPX xodimi nikoh to‘yida ishtirok etib, o‘z hazillari bilan mehmonlar kayfiyatini ko‘tardi.",
-      "norm_title": "avaz oxun ypx xodimining toyida xizmatda boldi",
-      "topic_key": "avaz-oxun-ypx-toy",
-      "stems": [
-        "oxun",
-        "xizmat",
-        "ldi",
-        "xodim",
-        "yida",
-        "avaz",
-        "ypx"
-      ],
-      "posted_at": 1794668519.5475776
-    },
-    {
-      "title": "15-noyabr uchun ob-havo, valyuta kursi va namoz vaqtlari",
-      "summary": "Olmaliqda 15-noyabr kuni havo harorati +16°C gacha isiydi, yog'ingarchilik kutilmaydi. AQSh dollari kursi 12 014,37 so'mni tashkil etmoqda.",
-      "norm_title": "15noyabr uchun obhavo valyuta kursi va namoz vaqtlari",
-      "topic_key": "ob-havo-valyuta-namoz-vaqtlari",
-      "stems": [
-        "kur",
-        "namoz",
-        "noyabr",
-        "valyuta",
-        "vaqt",
-        "havo"
-      ],
-      "posted_at": 1794685468.239711
-    },
-    {
-      "title": "Toshkent shahrida qaysi hududdan ko'chib kelganlar ko'p?",
-      "summary": "Poytaxtda yashovchi boshqa hududda tug'ilganlar orasida Toshkent viloyatidan kelganlar 118,9 ming nafarni tashkil etib, 1-o'rinni egalladi. Keyingi o'rinlarni Qashqadaryo (81,2 ming) va Samarqand (59 ming) viloyatlari band etgan.",
-      "norm_title": "toshkent shahrida qaysi hududdan kochib kelganlar kop",
-      "topic_key": "toshkentga-kochib-kelganlar-statistika",
-      "stems": [
-        "chib",
-        "qay",
-        "hudud",
-        "kel"
-      ],
-      "posted_at": 1794711247.9850552
-    },
-    {
-      "title": "Gazlashmagan hududlarda elektr me'yori va suyultirilgan gaz narxi o'zgardi",
-      "summary": "1-noyabrdan gaz yetib bormagan hududlarda isitish mavsumi uchun elektr me'yori 350 kVt·soatga oshirildi, 15-noyabrdan esa suyultirilgan gazning 1 kg narxi 5 000 so'm etib belgilandi.",
-      "norm_title": "gazlashmagan hududlarda elektr meyori va suyultirilgan gaz narxi ozgardi",
-      "topic_key": "elektr-gaz-meyor-ozgarishi",
-      "stems": [
-        "hudud",
-        "gazlashma",
-        "suyul",
-        "yor",
-        "gaz",
-        "elektr",
-        "narx",
-        "zgar"
-      ],
-      "posted_at": 1794762077.2514358
-    },
-    {
-      "title": "\"Bir nuroniy o'n yoshga mas'ul\" tanlovida Olmaliq vakili 1-o'rinni egalladi",
-      "summary": "\"Bir nuroniy o'n yoshga mas'ul\" tanlovining Toshkent viloyati bosqichida Olmaliq shahri faol nuroniysi Saydiniso Begmatova g'oliblikni qo'lga kiritdi.",
-      "norm_title": "bir nuroniy on yoshga masul tanlovida olmaliq vakili 1orinni egalladi",
-      "topic_key": "nuroniy-yoshlar-tanlovi-olmaliq",
-      "stems": [
-        "yosh",
-        "bir",
-        "vakil",
-        "tanlov",
-        "nuroniy",
-        "mas",
-        "egall",
-        "rin"
-      ],
-      "posted_at": 1794816307.5948133
-    },
-    {
-      "title": "Olmaliqlik nuroniylar Zangiota ziyoratgohi va teatrga tashrif buyurishdi",
-      "summary": "\"Keksalar uchun turizm oyligi\" doirasida olmaliqlik bir guruh nuroniylar Zangiota ziyoratgohini ziyorat qilib, Muqumiy teatrida spektakl tomosha qilishdi.",
-      "norm_title": "olmaliqlik nuroniylar zangiota ziyoratgohi va teatrga tashrif buyurishdi",
-      "topic_key": "nuroniylar-ziyorat-sayohat",
-      "stems": [
-        "ziyoratgoh",
-        "buyur",
-        "tashrif",
-        "nuroniy",
-        "teatr",
-        "zangiota"
-      ],
-      "posted_at": 1794816324.1240592
-    },
-    {
-      "title": "Olmaliqda ayollar uchun mammografiya ko'rigi o'tkazilmoqda",
-      "summary": "16-noyabrdan 30-noyabrgacha Olmaliq shahar tibbiyot birlashmasida 45 yoshdan 95 yoshgacha bo'lgan ayollar pasport bilan mammografiya ko'rigidan o'tishlari mumkin.",
-      "norm_title": "olmaliqda ayollar uchun mammografiya korigi otkazilmoqda",
-      "topic_key": "ayollar-mammografiya-korigi",
-      "stems": [
-        "mammografiya",
-        "tkaz",
-        "ayol",
-        "rig"
-      ],
-      "posted_at": 1794816341.3962939
-    },
     {
       "title": "Madaniyatsiz yo'lovchi jazolandi",
       "summary": "Olmaliqda jamoat tartibini buzgan va madaniyatsizlik qilgan yo'lovchi javobgarlikka tortildi.",
@@ -7610,6 +7495,140 @@
         "ulot"
       ],
       "posted_at": 1796231821.7613928
+    },
+    {
+      "title": "Olmaliqda nogironligi bo'lgan shaxslar uchun bayram dasturxoni yozildi",
+      "summary": "3-dekabr — Xalqaro nogironligi bo'lgan shaxslar kuni munosabati bilan Olmaliq shahridagi «Oltin igna» tikuv cehi rahbari tashabbusi bilan bayram dasturxoni tashkil etilib, esdalik sovg'alari tarqatildi.",
+      "norm_title": "olmaliqda nogironligi bolgan shaxslar uchun bayram dasturxoni yozildi",
+      "topic_key": "nogironlar-kuni-bayram-olmaliq",
+      "stems": [
+        "shaxs",
+        "nogiron",
+        "bayram",
+        "lgan",
+        "yozil",
+        "dasturxo"
+      ],
+      "posted_at": 1796323649.7040834
+    },
+    {
+      "title": "Tibbiyot birlashmasi boshlig'idan korrupsiya bo'yicha murojaat",
+      "summary": "Olmaliq shahar tibbiyot birlashmasi boshlig'i Laziz Xojinazarov aholini tibbiyot tizimidagi korrupsiya va ortiqcha to'lovlarga qarshi kurashishga chaqirib, huquqbuzarliklar uchun 1103 va 1203 ishonch telefonlariga murojaat qilishni so'radi.",
+      "norm_title": "tibbiyot birlashmasi boshligidan korrupsiya boyicha murojaat",
+      "topic_key": "tibbiyot-korrupsiya-murojaat",
+      "stems": [
+        "yicha",
+        "murojaat",
+        "idan",
+        "birlashma",
+        "boshlig",
+        "tibbiyot",
+        "korrupsiya"
+      ],
+      "posted_at": 1796323692.6997824
+    },
+    {
+      "title": "O‘zbekistonda 11 ta yangi orden va mukofotlar ta'sis etilmoqda",
+      "summary": "Oliy Majlis Qonunchilik palatasi mamlakatda 11 ta yangi orden, Prezident nishoni va “Millat oydini” faxriy unvonini ta'sis etishga oid qonunlarni qabul qildi.",
+      "norm_title": "ozbekistonda 11 ta yangi orden va mukofotlar tasis etilmoqda",
+      "topic_key": "yangi-davlat-mukofotlari",
+      "stems": [
+        "orden",
+        "zbekiston",
+        "etil",
+        "sis",
+        "mukofot"
+      ],
+      "posted_at": 1796323731.59499
+    },
+    {
+      "title": "Olmaliq shahridagi ob-havo, namoz vaqtlari va valyuta kurslari",
+      "summary": "Olmaliq shahrida 4-dekabr kuni kunduzi havo harorati +4°C, kechasi 0°C bo'lib, yog'ingarchilik ehtimoli 94% ni tashkil etadi. 1 AQSh dollari 12057.03 so'mga teng.",
+      "norm_title": "olmaliq shahridagi obhavo namoz vaqtlari va valyuta kurslari",
+      "topic_key": "olmaliq-ob-havo-namoz",
+      "stems": [
+        "vaqt",
+        "kurs",
+        "havo",
+        "valyuta",
+        "namoz",
+        "shahr"
+      ],
+      "posted_at": 1796323847.0949936
+    },
+    {
+      "title": "Chodak kon boshqarmasida ko‘chat ekish tadbirlari o‘tkazildi",
+      "summary": "“Yashil makon” loyihasi doirasida AGMK Chodak kon boshqarmasi hududida 1000 tupdan ortiq manzarali daraxt ko‘chatlari o‘tqazildi.",
+      "norm_title": "chodak kon boshqarmasida kochat ekish tadbirlari otkazildi",
+      "topic_key": "yashil-makon-chodak-kon",
+      "stems": [
+        "tkazil",
+        "boshqarma",
+        "chodak",
+        "ekish",
+        "tadbir",
+        "kon",
+        "chat"
+      ],
+      "posted_at": 1796323893.746857
+    },
+    {
+      "title": "OKMKda yangi kon texnikalarini ta'mirlash zavodi ishga tushirildi",
+      "summary": "\"Yoshlik I\" konini o'zlashtirish loyihasi doirasida og'ir texnikalarga xizmat ko'rsatishga mo'ljallangan zamonaviy ta'mirlash zavodi foydalanishga topshirildi.",
+      "norm_title": "okmkda yangi kon texnikalarini tamirlash zavodi ishga tushirildi",
+      "topic_key": "okmk-texnika-zavodi",
+      "stems": [
+        "okmk",
+        "zavo",
+        "ish",
+        "mirlash",
+        "tushiril",
+        "kon",
+        "tex"
+      ],
+      "posted_at": 1796323982.481459
+    },
+    {
+      "title": "5-dekabr — Butunjahon raqobat kuni va Raqobat qo‘mitasining 30 yilligi",
+      "summary": "5-dekabr kuni Butunjahon raqobat kuni hamda O‘zbekiston Raqobatni rivojlantirish va iste’molchilar huquqlarini himoya qilish qo‘mitasi tashkil etilganining 30 yilligi nishonlanmoqda.",
+      "norm_title": "5dekabr  butunjahon raqobat kuni va raqobat qomitasining 30 yilligi",
+      "topic_key": "raqobat-kuni-30-yillik",
+      "stems": [
+        "butunjahon",
+        "dekabr",
+        "mita",
+        "raqobat"
+      ],
+      "posted_at": 1796324031.6458673
+    },
+    {
+      "title": "Olmaliq shahar IIB boshlig'i sayyor qabul o'tkazdi",
+      "summary": "3-dekabr kuni Abdulla Avloniy MFY binosida shahar IIB boshlig'i Sherzod Shermatov fuqarolar murojaatlarini tinglab, ularning yechimi yuzasidan ko'rsatmalar berdi.",
+      "norm_title": "olmaliq shahar iib boshligi sayyor qabul otkazdi",
+      "topic_key": "iib-boshligi-sayyor-qabul",
+      "stems": [
+        "qabul",
+        "boshlig",
+        "sayyor",
+        "iib",
+        "tkaz"
+      ],
+      "posted_at": 1796324076.7444541
+    },
+    {
+      "title": "AT va sun'iy intellekt bo'yicha ekspert guruhlari tuziladi",
+      "summary": "Vazirlik va hududlarda IT hamda sun'iy intellekt ekspert guruhlari tashkil etilib, ishlab chiqarish xarajatlarini 15-20 foizga kamaytirish va mutaxassislarni Silikon vodiysiga yuborish choralari ko'riladi.",
+      "norm_title": "at va suniy intellekt boyicha ekspert guruhlari tuziladi",
+      "topic_key": "suniy-intellekt-ekspertlar",
+      "stems": [
+        "yicha",
+        "intellekt",
+        "ekspert",
+        "tuz",
+        "sun",
+        "guruh"
+      ],
+      "posted_at": 1796324130.7585483
     }
   ]
 }
