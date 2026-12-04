@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87062,
-    "ao_agmk": 50704,
-    "olmaliqshaharpressa": 13474,
-    "olmaliq": 44362
+    "olmaliqhayoti": 87068,
+    "ao_agmk": 50732,
+    "olmaliqshaharpressa": 13482,
+    "olmaliq": 44444
   },
   "processed_messages": {
     "olmaliqhayoti:84438": 1787677408.390513,
@@ -4627,190 +4627,36 @@
     "olmaliqshaharpressa:13457": 1796324031.6352534,
     "olmaliqshaharpressa:13458": 1796324076.7359443,
     "olmaliqshaharpressa:13465": 1796324094.5835707,
-    "olmaliqshaharpressa:13474": 1796324130.7499056
+    "olmaliqshaharpressa:13474": 1796324130.7499056,
+    "olmaliqhayoti:87063": 1796377785.9421916,
+    "olmaliqhayoti:87064": 1796377796.3014224,
+    "olmaliqhayoti:87065": 1796377802.749096,
+    "olmaliqhayoti:87066": 1796377805.8950574,
+    "olmaliqhayoti:87067": 1796377811.7973824,
+    "olmaliqhayoti:87068": 1796377819.1228397,
+    "ao_agmk:50714": 1796377833.1482437,
+    "ao_agmk:50721": 1796377840.3342574,
+    "ao_agmk:50722": 1796377848.097471,
+    "ao_agmk:50726": 1796377856.869542,
+    "ao_agmk:50727": 1796377866.1773634,
+    "ao_agmk:50731": 1796377878.8259454,
+    "ao_agmk:50732": 1796377901.0562477,
+    "olmaliqshaharpressa:13475": 1796377901.6197236,
+    "olmaliqshaharpressa:13476": 1796377923.699076,
+    "olmaliqshaharpressa:13477": 1796377953.2974298,
+    "olmaliqshaharpressa:13481": 1796377962.0291052,
+    "olmaliqshaharpressa:13482": 1796377977.110803,
+    "olmaliq:44417": 1796377980.7152066,
+    "olmaliq:44426": 1796377980.7286267,
+    "olmaliq:44427": 1796377980.7417521,
+    "olmaliq:44428": 1796377984.3895032,
+    "olmaliq:44429": 1796377991.784399,
+    "olmaliq:44430": 1796377997.9818635,
+    "olmaliq:44431": 1796378007.9424908,
+    "olmaliq:44435": 1796378079.6023276,
+    "olmaliq:44444": 1796378112.8286862
   },
   "posted_articles": [
-    {
-      "title": "Madaniyatsiz yo'lovchi jazolandi",
-      "summary": "Olmaliqda jamoat tartibini buzgan va madaniyatsizlik qilgan yo'lovchi javobgarlikka tortildi.",
-      "norm_title": "madaniyatsiz yolovchi jazolandi",
-      "topic_key": "madaniyatsiz-yolovchi-jazolandi",
-      "stems": [
-        "jazolan",
-        "madaniyatsiz",
-        "lovch"
-      ],
-      "posted_at": 1794816351.673001
-    },
-    {
-      "title": "AGMK haftalik yangiliklar dayjesti e'lon qilindi",
-      "summary": "Hafta davomida AGMK tarkibiy bo'linmalari yillik ishlab chiqarish rejalarini muddatidan oldin bajardi hamda sport, ekologiya va kasbiy tanlovlarda yuqori natijalarni qayd etdi.",
-      "norm_title": "agmk haftalik yangiliklar dayjesti elon qilindi",
-      "topic_key": "agmk-haftalik-dayjest",
-      "stems": [
-        "lon",
-        "dayjest",
-        "hafta",
-        "yang",
-        "agmk"
-      ],
-      "posted_at": 1794816359.4673164
-    },
-    {
-      "title": "AGMK Davlat bayrog'i kuni munosabati bilan chellenj e'lon qildi",
-      "summary": "OKMK Davlat bayrog'i qabul qilingan kun munosabati bilan foto va video chellenj o'tkazmoqda. G'oliblar 18-noyabr kuni 'Metallurg' madaniyat saroyida taqdirlanadi.",
-      "norm_title": "agmk davlat bayrogi kuni munosabati bilan chellenj elon qildi",
-      "topic_key": "okmk-bayroq-chellenj",
-      "stems": [
-        "munosabat",
-        "bayrog",
-        "qil",
-        "lon",
-        "davlat",
-        "agmk",
-        "chellenj"
-      ],
-      "posted_at": 1794816371.298903
-    },
-    {
-      "title": "Shavkat Mirziyoyev dunyoning eng nufuzli 50 musulmoni ro'yxatiga kiritildi",
-      "summary": "Prezident Shavkat Mirziyoyev \"The Muslim 500\" xalqaro reytingida 40-o'rinni egalladi. Reytingda davlat rahbarining iqtisodiy islohotlari va islomiy merosni asrab-avaylash borasidagi xizmatlari e'tirof etilgan.",
-      "norm_title": "shavkat mirziyoyev dunyoning eng nufuzli 50 musulmoni royxatiga kiritildi",
-      "topic_key": "mirziyoyev-muslim-500",
-      "stems": [
-        "dunyo",
-        "eng",
-        "shavkat",
-        "musulmo",
-        "kiritil",
-        "yxat",
-        "mirziyoyev",
-        "nufuzl"
-      ],
-      "posted_at": 1794816379.130968
-    },
-    {
-      "title": "Ohak zavodida stol tennisi bo‘yicha musobaqa o‘tkazildi",
-      "summary": "Ohak zavodi ishchi-xodimlari o‘rtasida o‘tkazilgan stol tennisi musobaqasida navbatchi elektrchilangar M. Mahmudov g‘oliblikni qo‘lga kiritdi.",
-      "norm_title": "ohak zavodida stol tennisi boyicha musobaqa otkazildi",
-      "topic_key": "ohak-zavodi-stol-tennisi",
-      "stems": [
-        "stol",
-        "ten",
-        "musoba",
-        "ohak",
-        "zavod",
-        "yicha",
-        "tkazil"
-      ],
-      "posted_at": 1794816404.6212056
-    },
-    {
-      "title": "Radarlar faoliyati ustidan nazorat kuchaytirildi",
-      "summary": "Radarlarning noqonuniy faoliyati va tezlikni oshirib yozayotgani haqidagi xabarlar ortidan, YHXX mamlakat bo'ylab barcha foto-video qayd etish moslamalarini tekshirishni boshladi.",
-      "norm_title": "radarlar faoliyati ustidan nazorat kuchaytirildi",
-      "topic_key": "radar-tekshiruvi-yhxx",
-      "stems": [
-        "nazorat",
-        "radar",
-        "faoliyat",
-        "kuchaytiril",
-        "ust"
-      ],
-      "posted_at": 1794816424.1680386
-    },
-    {
-      "title": "Investorlar va ishlab chiqaruvchilar uchun yagona elektron platforma ishga tushirildi",
-      "summary": "O'zbekistonda investorlar hamda mahalliy ishlab chiqaruvchilar o'rtasida hamkorlik o'rnatishga mo'ljallangan invest.icppa.uz va icppa.uz platformalari ishga tushdi.",
-      "norm_title": "investorlar va ishlab chiqaruvchilar uchun yagona elektron platforma ishga tushirildi",
-      "topic_key": "investorlar-elektron-platforma",
-      "stems": [
-        "ishlab",
-        "platforma",
-        "tushiril",
-        "investor",
-        "elektron",
-        "chiqaruvch",
-        "ish",
-        "yagona"
-      ],
-      "posted_at": 1794853353.314582
-    },
-    {
-      "title": "AGMK oshxonalari faoliyati nazoratdan o'tkazildi",
-      "summary": "Kasaba uyushmasi mas'ullari va inspektorlar kombinatdagi qator oshxonalarda sanitariya qoidalari, oziq-ovqat sifati va xodimlar uchun yaratilgan sharoitlarni o'rganishdi.",
-      "norm_title": "agmk oshxonalari faoliyati nazoratdan otkazildi",
-      "topic_key": "agmk-oshxona-nazorat",
-      "stems": [
-        "oshxona",
-        "faoliyat",
-        "agmk",
-        "nazorat",
-        "tkazil"
-      ],
-      "posted_at": 1794853428.4719596
-    },
-    {
-      "title": "O‘zbekiston ziyolilari kengashining rasmiy murojaat boti ishga tushirildi",
-      "summary": "Aholi va mutaxassislarning taklif hamda tashabbuslarini jamlash maqsadida @ziyoliuz_bot ishga tushirildi. Yuborilgan g‘oyalar kengashning respublika yig‘ilishida muhokama qilinadi.",
-      "norm_title": "ozbekiston ziyolilari kengashining rasmiy murojaat boti ishga tushirildi",
-      "topic_key": "ziyolilar-kengashi-bot",
-      "stems": [
-        "tushiril",
-        "ziyol",
-        "zbekiston",
-        "murojaat",
-        "ish",
-        "rasmiy",
-        "kengash",
-        "bot"
-      ],
-      "posted_at": 1794853544.8168843
-    },
-    {
-      "title": "Olmaliq shahar Xalq qabulxonasiga yangi o‘rinbosar tayinlandi",
-      "summary": "Ulug‘bek Eshonqulov Olmaliq shahar Xalq qabulxonasi mudiri o‘rinbosari lavozimiga tayinlandi. U 2002–2024 yillarda ichki ishlar organlarida xizmat qilgan.",
-      "norm_title": "olmaliq shahar xalq qabulxonasiga yangi orinbosar tayinlandi",
-      "topic_key": "xalq-qabulxonasi-tayinlov",
-      "stems": [
-        "xalq",
-        "rinbosar",
-        "qabulxona",
-        "tayinlan"
-      ],
-      "posted_at": 1794853591.4116724
-    },
-    {
-      "title": "2-sonli transport sexi yillik rejasini muddatidan oldin bajardi",
-      "summary": "AGMK Texnologik transport boshqarmasining 2-sonli transport sexi 2026-yil uchun belgilangan rejani 105,2 foizga bajarib, 3,5 million metr kubdan ortiq tog‘ jinsini manziliga yetkazdi.",
-      "norm_title": "2sonli transport sexi yillik rejasini muddatidan oldin bajardi",
-      "topic_key": "transport-sexi-yillik-reja",
-      "stems": [
-        "transport",
-        "oldin",
-        "sex",
-        "muddat",
-        "reja",
-        "bajar",
-        "sonl"
-      ],
-      "posted_at": 1794853637.9129744
-    },
-    {
-      "title": "Rux zavodining Velslash sexiga yangi filtrlar o'rnatilmoqda",
-      "summary": "AGMK tarkibidagi Rux zavodining Velslash sexida atrof-muhitni muhofaza qilish va 'yashil texnologiyalar'ni joriy etish maqsadida zamonaviy avlod filtrlari o'rnatilmoqda.",
-      "norm_title": "rux zavodining velslash sexiga yangi filtrlar ornatilmoqda",
-      "topic_key": "rux-zavodi-filtrlar",
-      "stems": [
-        "filtr",
-        "sex",
-        "rnat",
-        "zavod",
-        "rux",
-        "velslash"
-      ],
-      "posted_at": 1794853647.710296
-    },
     {
       "title": "Olmaliq shahar IIBda xizmat intizomi va qonuniylik muhokama qilindi",
       "summary": "Olmaliq shahar ichki ishlar bo'limida xodimlarning xizmat intizomi, kasbiy mas'uliyati hamda transport vositalaridan foydalanish tartibi o'rganilib, tegishli tavsiyalar berildi.",
@@ -7629,6 +7475,190 @@
         "guruh"
       ],
       "posted_at": 1796324130.7585483
+    },
+    {
+      "title": "O‘zbekiston maktablarida sun’iy intellekt 1-sinfdan o‘rgatiladi",
+      "summary": "Kelgusi o‘quv yilidan maktab va texnikumlarda sun’iy intellekt bo‘yicha 4–8 soatlik darslar joriy etiladi. Milliy sertifikatga ega informatika o‘qituvchilariga 50 foiz ustama to‘lanadi.",
+      "norm_title": "ozbekiston maktablarida suniy intellekt 1sinfdan orgatiladi",
+      "topic_key": "suniy-intellekt-taelim",
+      "stems": [
+        "rgat",
+        "zbekiston",
+        "maktab",
+        "intellekt",
+        "sun",
+        "sinf"
+      ],
+      "posted_at": 1796377796.3083568
+    },
+    {
+      "title": "1 foizlik keshbek o‘rniga elektron lotereya joriy etilishi kutilmoqda",
+      "summary": "2027-yil 1-apreldan boshlab xarid cheklari uchun 1 foizli keshbek qaytarish o‘rniga qimmatbaho sovrinlar o‘ynaladigan elektron lotereya tizimiga o‘tish rejalashtirilmoqda.",
+      "norm_title": "1 foizlik keshbek orniga elektron lotereya joriy etilishi kutilmoqda",
+      "topic_key": "keshbek-elektron-lotereya",
+      "stems": [
+        "lotereya",
+        "kut",
+        "elektron",
+        "etil",
+        "foiz",
+        "rni",
+        "keshbek",
+        "joriy"
+      ],
+      "posted_at": 1796377811.8042436
+    },
+    {
+      "title": "Olmaliqda uy hayvonlarini ro'yxatdan o'tkazish va identifikatsiya qilish ishlari boshlandi",
+      "summary": "Yangi qonunga muvofiq, Oziq-ovqat mahsulotlari xavfsizligi Olmaliq shahar inspeksiyasi tomonidan chorva va uy hayvonlarini belgilangan muddatlarda majburiy ro'yxatga olish ishlari olib borilmoqda.",
+      "norm_title": "olmaliqda uy hayvonlarini royxatdan otkazish va identifikatsiya qilish ishlari boshlandi",
+      "topic_key": "hayvonlarni-identifikatsiya-qilish",
+      "stems": [
+        "yxat",
+        "ish",
+        "hayvon",
+        "identifikatsiya",
+        "tkaz"
+      ],
+      "posted_at": 1796377819.129823
+    },
+    {
+      "title": "Prezident IT sohasi investor va tadbirkorlari bilan uchrashuv o'tkazdi",
+      "summary": "Shavkat Mirziyoyev raqamli texnologiyalar sohasidagi investorlar hamda tadbirkorlar bilan muloqot qildi.",
+      "norm_title": "prezident it sohasi investor va tadbirkorlari bilan uchrashuv otkazdi",
+      "topic_key": "mirziyoyev-raqamli-texnologiyalar-uchrashuv",
+      "stems": [
+        "uchrashuv",
+        "prezident",
+        "tadbirkor",
+        "soha",
+        "investor",
+        "tkaz"
+      ],
+      "posted_at": 1796377833.1551855
+    },
+    {
+      "title": "Xondiza kon boshqarmasida korrupsiyaga qarshi davra suhbati bo'lib o'tdi",
+      "summary": "9-dekabr — Xalqaro korrupsiyaga qarshi kurashish kuni munosabati bilan \"Xondiza\" kon boshqarmasida ma'rifiy davra suhbati o'tkazildi.",
+      "norm_title": "xondiza kon boshqarmasida korrupsiyaga qarshi davra suhbati bolib otdi",
+      "topic_key": "xondiza-korrupsiyaga-qarshi-suhbat",
+      "stems": [
+        "qarsh",
+        "boshqarma",
+        "tdi",
+        "kon",
+        "korrupsiya",
+        "lib",
+        "suhbat",
+        "xondiza",
+        "davra"
+      ],
+      "posted_at": 1796377848.1044567
+    },
+    {
+      "title": "OKMK Avtomobil transporti boshqarmasidan navbatdagi zafar",
+      "summary": "OKMK Avtomobil transporti boshqarmasi mehnat jamoasi belgilangan vazifalarni muddatidan oldin bajardi.",
+      "norm_title": "okmk avtomobil transporti boshqarmasidan navbatdagi zafar",
+      "topic_key": "okmk-avtotransport-zafar",
+      "stems": [
+        "transport",
+        "zafar",
+        "okmk",
+        "boshqarma",
+        "avtomobil",
+        "navbat"
+      ],
+      "posted_at": 1796377866.1843896
+    },
+    {
+      "title": "Butunjahon vatandoshlar qurultoyi ishtirokchilariga tabrik yo'llandi",
+      "summary": "Butunjahon vatandoshlar qurultoyining barcha ishtirokchilariga rasmiy tabriknoma yo'llandi.",
+      "norm_title": "butunjahon vatandoshlar qurultoyi ishtirokchilariga tabrik yollandi",
+      "topic_key": "vatandoshlar-qurultoyi-tabrik",
+      "stems": [
+        "qurultoy",
+        "vatandosh",
+        "butunjahon",
+        "tabrik",
+        "ishtirokch",
+        "llan"
+      ],
+      "posted_at": 1796377878.8328054
+    },
+    {
+      "title": "Olmaliqda “Zo'ravonlikka qarshi 16 kunlik” targ'ibot tadbiri o'tkazildi",
+      "summary": "Olmaliq shahridagi “Oltin” mahallasi va Texnika institutida xotin-qizlarga nisbatan zo'ravonlikning oldini olish hamda ularning huquqlarini himoya qilishga qaratilgan targ'ibot tadbiri bo'lib o'tdi.",
+      "norm_title": "olmaliqda zoravonlikka qarshi 16 kunlik targibot tadbiri otkazildi",
+      "topic_key": "zoravonlikka-qarshi-tadbirlar",
+      "stems": [
+        "tadbir",
+        "qarsh",
+        "ravon",
+        "tkazil",
+        "targ",
+        "ibot"
+      ],
+      "posted_at": 1796377953.3044145
+    },
+    {
+      "title": "Olmaliqda davlat tili nufuzini oshirish va lotin yozuvini keng joriy etish choralari ko'riladi",
+      "summary": "Olmaliq shahar hokimi maslahatchisi Shavkat Alimov Prezident uchrashuvida belgilangan davlat tili nufuzini oshirish, ish yuritishda lotin alifbosini keng qo'llash va raqamli makonda o'zbek tilini rivojlantirish vazifalarini ta'kidlab o'tdi.",
+      "norm_title": "olmaliqda davlat tili nufuzini oshirish va lotin yozuvini keng joriy etish choralari koriladi",
+      "topic_key": "davlat-tili-islohotlar",
+      "stems": [
+        "chora",
+        "etish",
+        "ril",
+        "til",
+        "yozuv",
+        "davlat",
+        "oshir",
+        "joriy",
+        "lotin",
+        "keng",
+        "nufuz"
+      ],
+      "posted_at": 1796377962.036071
+    },
+    {
+      "title": "Olmaliqda OAV va blogerlar uchun press-tur o'tkazilmoqda",
+      "summary": "Olmaliq shahrida OAV vakillari va blogerlar ishtirokida shahardagi bunyodkorlik, obodonlashtirish ishlari hamda mahallalar faoliyati bilan tanishishga qaratilgan press-tur bo'lib o'tmoqda.",
+      "norm_title": "olmaliqda oav va blogerlar uchun presstur otkazilmoqda",
+      "topic_key": "olmaliq-press-tur",
+      "stems": [
+        "oav",
+        "tur",
+        "bloger",
+        "press",
+        "tkaz"
+      ],
+      "posted_at": 1796377977.117788
+    },
+    {
+      "title": "Bugun — Xalqaro banklar kuni",
+      "summary": "4-dekabr kuni butun dunyoda Xalqaro banklar kuni nishonlanadi va ushbu soha xodimlarining mamlakat moliya tizimidagi o'rni e'tirof etiladi.",
+      "norm_title": "bugun  xalqaro banklar kuni",
+      "topic_key": "xalqaro-banklar-kuni",
+      "stems": [
+        "bank",
+        "xalqaro"
+      ],
+      "posted_at": 1796377991.7913747
+    },
+    {
+      "title": "Avtomobil egalariga ob-havo bo'yicha muhim tavsiya",
+      "summary": "Kutilayotgan sovuq ob-havo sababli avtomobil oynasini yuvish bakiga muzlamaydigan suyuqlik yoki spirt quyish tavsiya etiladi, aks holda bak yorilishi mumkin.",
+      "norm_title": "avtomobil egalariga obhavo boyicha muhim tavsiya",
+      "topic_key": "avto-bak-sovuk-tavsiya",
+      "stems": [
+        "yicha",
+        "avtomobil",
+        "havo",
+        "muhim",
+        "tavsiya",
+        "ega"
+      ],
+      "posted_at": 1796378112.8357334
     }
   ]
 }
