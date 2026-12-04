@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87068,
-    "ao_agmk": 50732,
-    "olmaliqshaharpressa": 13482,
-    "olmaliq": 44444
+    "olmaliqhayoti": 87088,
+    "ao_agmk": 50753,
+    "olmaliqshaharpressa": 13529,
+    "olmaliq": 44449
   },
   "processed_messages": {
     "olmaliqhayoti:84438": 1787677408.390513,
@@ -4654,80 +4654,34 @@
     "olmaliq:44430": 1796377997.9818635,
     "olmaliq:44431": 1796378007.9424908,
     "olmaliq:44435": 1796378079.6023276,
-    "olmaliq:44444": 1796378112.8286862
+    "olmaliq:44444": 1796378112.8286862,
+    "olmaliqhayoti:87072": 1796408849.141071,
+    "olmaliqhayoti:87080": 1796408853.6684105,
+    "olmaliqhayoti:87081": 1796408858.5163033,
+    "olmaliqhayoti:87082": 1796408858.533999,
+    "olmaliqhayoti:87083": 1796408858.551152,
+    "olmaliqhayoti:87084": 1796408858.5682645,
+    "olmaliqhayoti:87085": 1796408866.7905035,
+    "olmaliqhayoti:87086": 1796408876.06997,
+    "olmaliqhayoti:87087": 1796408890.5486388,
+    "olmaliqhayoti:87088": 1796408900.9767246,
+    "ao_agmk:50739": 1796408904.3209767,
+    "ao_agmk:50740": 1796408909.7162492,
+    "ao_agmk:50741": 1796408930.759166,
+    "ao_agmk:50751": 1796408934.3284469,
+    "ao_agmk:50752": 1796408945.5759156,
+    "ao_agmk:50753": 1796408945.5949788,
+    "olmaliqshaharpressa:13499": 1796408969.534085,
+    "olmaliqshaharpressa:13518": 1796408978.7053475,
+    "olmaliqshaharpressa:13528": 1796408983.3339233,
+    "olmaliqshaharpressa:13529": 1796409000.7607434,
+    "olmaliq:44445": 1796409039.6620324,
+    "olmaliq:44446": 1796409043.734834,
+    "olmaliq:44447": 1796409053.6289797,
+    "olmaliq:44448": 1796409056.347268,
+    "olmaliq:44449": 1796409069.2955344
   },
   "posted_articles": [
-    {
-      "title": "Olmaliq shahar IIBda xizmat intizomi va qonuniylik muhokama qilindi",
-      "summary": "Olmaliq shahar ichki ishlar bo'limida xodimlarning xizmat intizomi, kasbiy mas'uliyati hamda transport vositalaridan foydalanish tartibi o'rganilib, tegishli tavsiyalar berildi.",
-      "norm_title": "olmaliq shahar iibda xizmat intizomi va qonuniylik muhokama qilindi",
-      "topic_key": "olmaliq-iib-xizmat-intizomi",
-      "stems": [
-        "qonuniy",
-        "iib",
-        "xizmat",
-        "intizom"
-      ],
-      "posted_at": 1794853701.9322336
-    },
-    {
-      "title": "Olmaliqda \"Buvijonlar maktabi\" milliy urf-odatlarni targ'ib qilmoqda",
-      "summary": "Olmaliqning 41 ta mahallasidagi 451 nafar buvijonni qamrab olgan loyiha doirasida Hamza mahallasida milliy an'analar va ma'naviy-ma'rifiy tadbir o'tkazildi.",
-      "norm_title": "olmaliqda buvijonlar maktabi milliy urfodatlarni targib qilmoqda",
-      "topic_key": "buvijonlar-maktabi-tadbiri",
-      "stems": [
-        "targ",
-        "buvijon",
-        "maktab",
-        "odat",
-        "milliy",
-        "qil",
-        "urf"
-      ],
-      "posted_at": 1794880557.9821415
-    },
-    {
-      "title": "\"Yil ayoli\" milliy tanloviga hujjatlar qabuli boshlandi",
-      "summary": "Olmaliq shahar hokimligi Oila va xotin-qizlar boʻlimi \"Yil ayoli\" milliy tanlovi boʻyicha turli nominatsiyalar uchun hujjatlar qabul qilishni boshladi. Arizalar 20-noyabrga qadar qabul qilinadi.",
-      "norm_title": "yil ayoli milliy tanloviga hujjatlar qabuli boshlandi",
-      "topic_key": "yil-ayoli-tanlovi",
-      "stems": [
-        "ayol",
-        "tanlov",
-        "qabul",
-        "milliy",
-        "hujjat"
-      ],
-      "posted_at": 1794880571.1930304
-    },
-    {
-      "title": "Olmaliqda ajrim yoqasidagi oilalar yarashtirildi",
-      "summary": "Olmaliq shahrida o'tkazilgan muhokama yig'ilishida mas'ullar ishtirokida 7 ta oila yarashtirilib, 12 nafar farzandning yetim qolishi oldi olindi.",
-      "norm_title": "olmaliqda ajrim yoqasidagi oilalar yarashtirildi",
-      "topic_key": "oilani-yarashtirish-ajrim",
-      "stems": [
-        "yarashtiril",
-        "ajrim",
-        "yoqa",
-        "oila"
-      ],
-      "posted_at": 1794909338.839835
-    },
-    {
-      "title": "Xitoydan kelgan bolalar kiyimlarini yuvib kiydiring",
-      "summary": "Mutaxassislar Xitoydan keltirilgan bolalar kiyimlarini salomatlikni saqlash maqsadida kiyishdan oldin albatta yuvib olishni tavsiya qilmoqda.",
-      "norm_title": "xitoydan kelgan bolalar kiyimlarini yuvib kiydiring",
-      "topic_key": "bolalar-kiyimi-ogohlantirish",
-      "stems": [
-        "kel",
-        "kiyim",
-        "xitoy",
-        "yuvib",
-        "bola",
-        "kiydiring"
-      ],
-      "posted_at": 1794909362.7379715
-    },
     {
       "title": "Ishlamaydigan oila a'zolariga pensiya staji to'plash imkoni yaratiladi",
       "summary": "2027-yil 1-yanvardan boshlab rasmiy daromadga ega shaxslar ishlamaydigan yaqinlari uchun har oy MHEKMning 12 foizi miqdorida ixtiyoriy ijtimoiy soliq to'lab, staj yaratib berishi mumkin.",
@@ -7659,6 +7613,81 @@
         "ega"
       ],
       "posted_at": 1796378112.8357334
+    },
+    {
+      "title": "Toshkent viloyatida metan shoxobchalari faoliyatiga vaqtincha cheklov kiritilishi mumkin",
+      "summary": "Havo sovushi munosabati bilan gaz birinchi navbatda aholi va ijtimoiy ob'ektlarga yo'naltiriladi hamda AGTKSHlar faoliyatiga cheklov kiritilishi mumkin. Shu sababli \"O'zbekneftgaz\" kunlik benzin hajmini 6 ming tonnagacha oshirdi.",
+      "norm_title": "toshkent viloyatida metan shoxobchalari faoliyatiga vaqtincha cheklov kiritilishi mumkin",
+      "topic_key": "metan-shoxobchalari-cheklov",
+      "stems": [
+        "faoliyat",
+        "mumkin",
+        "vaqtincha",
+        "kirit",
+        "cheklov",
+        "shoxobcha",
+        "metan"
+      ],
+      "posted_at": 1796408866.799797
+    },
+    {
+      "title": "Saida Mirziyoyeva bildirilgan ishonchni oqlashga va'da berdi",
+      "summary": "Saida Mirziyoyeva o'z Telegram kanalida xalq topshirgan ishonchni oqlash hamda insonlar hayotini yaxshilash asosiy mezon ekanini ta'kidladi.",
+      "norm_title": "saida mirziyoyeva bildirilgan ishonchni oqlashga vada berdi",
+      "topic_key": "saida-mirziyoyeva-bayonot",
+      "stems": [
+        "ishonch",
+        "mirziyoyeva",
+        "sai",
+        "bildir",
+        "oqlash",
+        "ber"
+      ],
+      "posted_at": 1796408876.0789046
+    },
+    {
+      "title": "AGMK zahmatkashlari ilk qorda ham o'z ishini davom ettirmoqda",
+      "summary": "Olmaliqqa tushgan qishning ilk qori kombinatdagi texnologik jarayonlarni to'xtata olmadi. Sanoat qudratini yuksaltirayotgan ishchilar sovuqqa qaramay o'z vazifalarini bajarishda davom etmoqda.",
+      "norm_title": "agmk zahmatkashlari ilk qorda ham oz ishini davom ettirmoqda",
+      "topic_key": "agmk-ilk-qor-ishchilar",
+      "stems": [
+        "ish",
+        "qor",
+        "ettir",
+        "ilk",
+        "davom",
+        "zahmatkash",
+        "agmk"
+      ],
+      "posted_at": 1796408909.7252543
+    },
+    {
+      "title": "Olmaliqdagi ta'lim muassasalariga planshet va havo sovutgichlar topshirildi",
+      "summary": "Shahar hokimligi tashabbusi bilan 14 ta bog'chaga 28 dona planshet hamda 3 ta maktabga havo sovutgichlar xarid qilib berildi.",
+      "norm_title": "olmaliqdagi talim muassasalariga planshet va havo sovutgichlar topshirildi",
+      "topic_key": "talim-moddiy-texnik-baza",
+      "stems": [
+        "topshiril",
+        "lim",
+        "planshet",
+        "muassasa",
+        "havo",
+        "sovutgich"
+      ],
+      "posted_at": 1796409000.7695205
+    },
+    {
+      "title": "O‘zLiDeP «Yangi O‘zbekiston» partiyasiga o‘zgardi",
+      "summary": "O‘tkazilgan II Kongress qaroriga ko‘ra, O‘zLiDeP o‘z nomini «Yangi O‘zbekiston» deb o‘zgartirdi. Yangi dastur turli kasb egalari va tadbirkorlar manfaatlarini ifoda etishga qaratilgan.",
+      "norm_title": "ozlidep yangi ozbekiston partiyasiga ozgardi",
+      "topic_key": "uzlidep-yangi-ozbekiston-partiyasi",
+      "stems": [
+        "zgar",
+        "zbekiston",
+        "partiya",
+        "zlidep"
+      ],
+      "posted_at": 1796409043.743746
     }
   ]
 }
