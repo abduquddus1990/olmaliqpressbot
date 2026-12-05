@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87097,
-    "ao_agmk": 50753,
-    "olmaliqshaharpressa": 13529,
-    "olmaliq": 44449
+    "olmaliqhayoti": 87108,
+    "ao_agmk": 50767,
+    "olmaliqshaharpressa": 13540,
+    "olmaliq": 44483
   },
   "processed_messages": {
     "olmaliqhayoti:84438": 1787677408.390513,
@@ -4680,119 +4680,29 @@
     "olmaliq:44447": 1796409053.6289797,
     "olmaliq:44448": 1796409056.347268,
     "olmaliq:44449": 1796409069.2955344,
-    "olmaliqhayoti:87097": 1796433108.0296295
+    "olmaliqhayoti:87097": 1796433108.0296295,
+    "olmaliqhayoti:87098": 1796461253.9733486,
+    "olmaliqhayoti:87099": 1796461294.908296,
+    "olmaliqhayoti:87108": 1796461328.7517166,
+    "ao_agmk:50755": 1796461332.4001672,
+    "ao_agmk:50756": 1796461332.4180095,
+    "ao_agmk:50757": 1796461332.4355514,
+    "ao_agmk:50758": 1796461372.3517625,
+    "ao_agmk:50767": 1796461388.2435732,
+    "olmaliqshaharpressa:13533": 1796461421.4549417,
+    "olmaliqshaharpressa:13534": 1796461434.4345396,
+    "olmaliqshaharpressa:13535": 1796461470.2896738,
+    "olmaliqshaharpressa:13536": 1796461515.788503,
+    "olmaliqshaharpressa:13538": 1796461529.95996,
+    "olmaliqshaharpressa:13539": 1796461546.0636578,
+    "olmaliqshaharpressa:13540": 1796461561.9794238,
+    "olmaliq:44463": 1796461578.4978194,
+    "olmaliq:44472": 1796461617.875458,
+    "olmaliq:44481": 1796461653.3408585,
+    "olmaliq:44482": 1796461689.482412,
+    "olmaliq:44483": 1796461726.3793006
   },
   "posted_articles": [
-    {
-      "title": "Ishlamaydigan oila a'zolariga pensiya staji to'plash imkoni yaratiladi",
-      "summary": "2027-yil 1-yanvardan boshlab rasmiy daromadga ega shaxslar ishlamaydigan yaqinlari uchun har oy MHEKMning 12 foizi miqdorida ixtiyoriy ijtimoiy soliq to'lab, staj yaratib berishi mumkin.",
-      "norm_title": "ishlamaydigan oila azolariga pensiya staji toplash imkoni yaratiladi",
-      "topic_key": "oilaga-pensiya-staji",
-      "stems": [
-        "zolar",
-        "pensiya",
-        "staj",
-        "yarat",
-        "imko",
-        "plash",
-        "ishlama",
-        "oila"
-      ],
-      "posted_at": 1794909380.114587
-    },
-    {
-      "title": "Vashingtonda o‘zbek milliy ayvonlari o‘rnatildi",
-      "summary": "Shavkat Mirziyoyev AQSh mustaqilligining 250 yilligi munosabati bilan Vashingtondagi park uchun Donald Tramp va Amerika xalqiga o‘zbek milliy ayvonlarini sovg‘a qildi.",
-      "norm_title": "vashingtonda ozbek milliy ayvonlari ornatildi",
-      "topic_key": "vashington-ozbek-ayvonlari",
-      "stems": [
-        "zbek",
-        "ayvon",
-        "rnatil",
-        "milliy",
-        "vashington"
-      ],
-      "posted_at": 1794909531.24229
-    },
-    {
-      "title": "Oʻzbekiston Prezidentini Umonda rasmiy kutib olishdi",
-      "summary": "Masqat shahridagi “Al-Aʼlam” saroyida Oʻzbekiston Respublikasi Prezidenti Shavkat Mirziyoyevni rasmiy kutib olish marosimi boʻlib oʻtdi.",
-      "norm_title": "oʻzbekiston prezidentini umonda rasmiy kutib olishdi",
-      "topic_key": "prezident-umon-tashrifi",
-      "stems": [
-        "ozbekiston",
-        "olish",
-        "kutib",
-        "rasmiy",
-        "umon",
-        "prezident"
-      ],
-      "posted_at": 1794909663.2656474
-    },
-    {
-      "title": "OKMK kurashchisi O'zbekiston kubogida kumush medalni qo'lga kiritdi",
-      "summary": "Farg'ona shahrida o'tkazilgan belbog'li kurash bo'yicha O'zbekiston kubogida OKMK tarbiyalanuvchisi Jumadulla Isroilov 90 kg vazn toifasida faxrli ikkinchi o'rinni egalladi.",
-      "norm_title": "okmk kurashchisi ozbekiston kubogida kumush medalni qolga kiritdi",
-      "topic_key": "okmk-kurash-ozbekiston-kubogi",
-      "stems": [
-        "kirit",
-        "kumush",
-        "zbekiston",
-        "okmk",
-        "kubog",
-        "kurashch",
-        "medal",
-        "lga"
-      ],
-      "posted_at": 1794909755.3968372
-    },
-    {
-      "title": "AGMKda yoshlar o'rtasida korrupsiyaga qarshi kurash mavzusida tanlov e'lon qilindi",
-      "summary": "Xalqaro korrupsiyaga qarshi kurashish kuniga bag'ishlab kombiant yoshlari o'rtasida maqola, rasm, she'r va videoroliklar yo'nalishlarida tanlov o'tkazilmoqda. Ijodiy ishlar 25-noyabrgacha qabul qilinadi.",
-      "norm_title": "agmkda yoshlar ortasida korrupsiyaga qarshi kurash mavzusida tanlov elon qilindi",
-      "topic_key": "agmk-korrupsiyaga-qarshi-tanlov",
-      "stems": [
-        "mavzu",
-        "qarsh",
-        "yosh",
-        "rta",
-        "agmk",
-        "lon",
-        "kurash",
-        "tanlov",
-        "korrupsiya"
-      ],
-      "posted_at": 1794909772.2761643
-    },
-    {
-      "title": "Toshkentda daydi hayvonlar va qushlar ommaviy nobud bo'lmoqda",
-      "summary": "Uchtepa tumanida daydi hayvonlar va qushlarning o'lik holda topilishi yuzasidan tekshiruv boshlandi. Aholi ularning zaharlangan bo'lishi mumkinligidan xavotirda.",
-      "norm_title": "toshkentda daydi hayvonlar va qushlar ommaviy nobud bolmoqda",
-      "topic_key": "daydi-hayvonlar-noqobuliyat",
-      "stems": [
-        "qush",
-        "lmoq",
-        "nobud",
-        "hayvon",
-        "ommaviy",
-        "day"
-      ],
-      "posted_at": 1794909907.2164173
-    },
-    {
-      "title": "Olmaliq shahar tibbiyot birlashmasi hududida ko'chat ekildi",
-      "summary": "\"Yashil makon\" loyihasi doirasida shahar tibbiyot muassasalari atrofida obodonlashtirish va ko'chat ekish ishlari tashkil etildi.",
-      "norm_title": "olmaliq shahar tibbiyot birlashmasi hududida kochat ekildi",
-      "topic_key": "yashil-makon-tibbiyot",
-      "stems": [
-        "tibbiyot",
-        "chat",
-        "birlashma",
-        "hudud",
-        "ekil"
-      ],
-      "posted_at": 1794941627.7572966
-    },
     {
       "title": "Talabalar uchun dual ta'lim mashg'uloti o'tkazildi",
       "summary": "MTTU MISiS Olmaliq filiali talabalari AGMKga qarashli 'Qalmoqqir' koni mexanika sexida amaliy darsda qatnashib, kon texnikalariga texnik xizmat ko'rsatish jarayonlari bilan tanishdilar.",
@@ -7689,6 +7599,106 @@
         "zlidep"
       ],
       "posted_at": 1796409043.743746
+    },
+    {
+      "title": "Olmaliqda iissqlik ta'minoti tunda nazorat qilindi",
+      "summary": "Shahar hokimi o'rinbosari E. Abdurayimov tuni bilan ta'lim va tibbiyot muassasalaridagi isitish tizimlari hamda yaratilgan sharoitlarni o'rgandi.",
+      "norm_title": "olmaliqda iissqlik taminoti tunda nazorat qilindi",
+      "topic_key": "issiqlik-taminoti-nazorat",
+      "stems": [
+        "iissq",
+        "tun",
+        "minot",
+        "nazorat"
+      ],
+      "posted_at": 1796461328.7607863
+    },
+    {
+      "title": "10 yoshga to'lgan bolaning roziligi qaysi holatlarda talab etiladi?",
+      "summary": "Qonunchilikka ko'ra, 10 yoshga to'lgan bolaning ism-familiyasini o'zgartirish, uni farzandlikka olish hamda ota-onalik huquqini tiklash kabi masalalarda uning roziligi olinishi shart.",
+      "norm_title": "10 yoshga tolgan bolaning roziligi qaysi holatlarda talab etiladi",
+      "topic_key": "bola-roziligi-qonunchilik",
+      "stems": [
+        "talab",
+        "bola",
+        "holat",
+        "roz",
+        "yosh",
+        "qay",
+        "lgan"
+      ],
+      "posted_at": 1796461434.4435804
+    },
+    {
+      "title": "Olmaliqlik o'quvchi fan olimpiadasining viloyat bosqichida 1-o'rinni egalladi",
+      "summary": "Olmaliq shahridagi 16-maktabning 10-sinf o'quvchisi Samira Mustafayeva rus tili fanidan viloyat olimpiadasida 93.4 ball to'plab, faxrli 1-o'rinni qo'lga kiritdi.",
+      "norm_title": "olmaliqlik oquvchi fan olimpiadasining viloyat bosqichida 1orinni egalladi",
+      "topic_key": "olmaliq-maktab-olimpiada-galabasi",
+      "stems": [
+        "quvch",
+        "egall",
+        "rin",
+        "bosqich",
+        "olimpia",
+        "fan"
+      ],
+      "posted_at": 1796461515.7975528
+    },
+    {
+      "title": "Olmaliqda gʻijjak va maqom kechasi boʻlib oʻtadi",
+      "summary": "4-dekabr kuni soat 18:00 da Olmaliq shahrida \"Gʻijjak sehri va maqom jozibasi\" nomli madaniy tadbir oʻtkaziladi.",
+      "norm_title": "olmaliqda gʻijjak va maqom kechasi boʻlib oʻtadi",
+      "topic_key": "gijjak-va-maqom-tadbiri",
+      "stems": [
+        "maqom",
+        "ota",
+        "kecha",
+        "gijjak"
+      ],
+      "posted_at": 1796461529.96903
+    },
+    {
+      "title": "Olmaliqlik yosh dasturchilar loyihalari telekanalda namoyish etildi",
+      "summary": "Olmaliq davlat texnika instituti talabalarining innovatsion loyihalari 'Nurafshon TV' telekanalining 'N texno' ko'rsatuvida yoritildi.",
+      "norm_title": "olmaliqlik yosh dasturchilar loyihalari telekanalda namoyish etildi",
+      "topic_key": "olmaliq-dasturchilar-nurafshontv",
+      "stems": [
+        "dasturch",
+        "yosh",
+        "telekanal",
+        "namoy",
+        "loyiha"
+      ],
+      "posted_at": 1796461546.07269
+    },
+    {
+      "title": "Bo'stonliq yo'lida qor yog'moqda",
+      "summary": "Bo'stonliq tumaniga olib boruvchi avtomobil yo'lida qor yog'ishi davom etmoqda va yo'l tozalanmoqda. Haydovchilardan ehtiyotkor bo'lishlari so'raladi.",
+      "norm_title": "bostonliq yolida qor yogmoqda",
+      "topic_key": "bostonliq-yoli-qor",
+      "stems": [
+        "qor",
+        "yog",
+        "stonliq",
+        "lida",
+        "moq"
+      ],
+      "posted_at": 1796461689.4914615
+    },
+    {
+      "title": "31-dekabr rasman dam olish kuni etib belgilandi",
+      "summary": "Prezident farmoniga ko'ra, 31-dekabr – payshanba dam olish kuni bo'lib, o'zbekistonliklar 31-dekabrdan 3-yanvargacha 4 kun ketma-ket dam olishadi.",
+      "norm_title": "31dekabr rasman dam olish kuni etib belgilandi",
+      "topic_key": "yangiyil-dam-olish-kuni",
+      "stems": [
+        "etib",
+        "rasman",
+        "dam",
+        "dekabr",
+        "olish",
+        "belgilan"
+      ],
+      "posted_at": 1796461726.3885472
     }
   ]
 }
