@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87108,
-    "ao_agmk": 50767,
-    "olmaliqshaharpressa": 13540,
-    "olmaliq": 44483
+    "olmaliqhayoti": 87114,
+    "ao_agmk": 50798,
+    "olmaliqshaharpressa": 13565,
+    "olmaliq": 44486
   },
   "processed_messages": {
     "olmaliqhayoti:84438": 1787677408.390513,
@@ -4700,54 +4700,31 @@
     "olmaliq:44472": 1796461617.875458,
     "olmaliq:44481": 1796461653.3408585,
     "olmaliq:44482": 1796461689.482412,
-    "olmaliq:44483": 1796461726.3793006
+    "olmaliq:44483": 1796461726.3793006,
+    "olmaliqhayoti:87109": 1796493184.6964734,
+    "olmaliqhayoti:87110": 1796493191.1782074,
+    "olmaliqhayoti:87111": 1796493191.1918802,
+    "olmaliqhayoti:87112": 1796493196.463389,
+    "olmaliqhayoti:87113": 1796493200.456262,
+    "olmaliqhayoti:87114": 1796493210.96125,
+    "ao_agmk:50776": 1796493218.6511946,
+    "ao_agmk:50785": 1796493221.1638296,
+    "ao_agmk:50786": 1796493221.1778114,
+    "ao_agmk:50787": 1796493221.1914122,
+    "ao_agmk:50788": 1796493228.9333715,
+    "ao_agmk:50798": 1796493232.5854635,
+    "olmaliqshaharpressa:13550": 1796493243.8421378,
+    "olmaliqshaharpressa:13560": 1796493247.8827875,
+    "olmaliqshaharpressa:13561": 1796493251.7826104,
+    "olmaliqshaharpressa:13562": 1796493254.4509377,
+    "olmaliqshaharpressa:13563": 1796493258.7754087,
+    "olmaliqshaharpressa:13564": 1796493261.3078654,
+    "olmaliq:44484": 1796493265.0100718,
+    "olmaliq:44485": 1796493267.9301872,
+    "olmaliq:44486": 1796493270.720025,
+    "olmaliqshaharpressa:13565": 1796493341.0354753
   },
   "posted_articles": [
-    {
-      "title": "Talabalar uchun dual ta'lim mashg'uloti o'tkazildi",
-      "summary": "MTTU MISiS Olmaliq filiali talabalari AGMKga qarashli 'Qalmoqqir' koni mexanika sexida amaliy darsda qatnashib, kon texnikalariga texnik xizmat ko'rsatish jarayonlari bilan tanishdilar.",
-      "norm_title": "talabalar uchun dual talim mashguloti otkazildi",
-      "topic_key": "mttu-misis-agmk-dual-talim",
-      "stems": [
-        "mashg",
-        "lim",
-        "talaba",
-        "ulot",
-        "dual",
-        "tkazil"
-      ],
-      "posted_at": 1794941866.1064684
-    },
-    {
-      "title": "O'zbekiston sanoati ko'rgazmasi bilan tanishuv",
-      "summary": "Prezidentimiz O'mon poytaxtida tashkil etilgan O'zbekiston sanoati ko'rgazmasiga tashrif buyurib, qo'shma loyihalar bilan tanishdi.",
-      "norm_title": "ozbekiston sanoati korgazmasi bilan tanishuv",
-      "topic_key": "prezident-oman-sanoat-korgazmasi",
-      "stems": [
-        "tanishuv",
-        "zbekiston",
-        "sanoat",
-        "rgazma"
-      ],
-      "posted_at": 1794941879.6941814
-    },
-    {
-      "title": "O'zbekiston terma jamoasi bugun Saudiya Arabistoniga qarshi maydonga tushadi",
-      "summary": "Fabio Kannavaro boshchiligidagi O'zbekiston milliy terma jamoasi bugun, 17 noyabr kuni soat 20:30 da Saudiya Arabistoni bilan o'rtoqlik o'yini o'tkazadi.",
-      "norm_title": "ozbekiston terma jamoasi bugun saudiya arabistoniga qarshi maydonga tushadi",
-      "topic_key": "ozbekiston-saudiya-futbol-oyin",
-      "stems": [
-        "jamoa",
-        "terma",
-        "arabiston",
-        "qarsh",
-        "saudiya",
-        "tush",
-        "zbekiston",
-        "maydon"
-      ],
-      "posted_at": 1794942021.590144
-    },
     {
       "title": "O'zbekistonda maktab ta'limi 12 yillik bo'ladi",
       "summary": "Qonunchilik palatasi O'zbekistonda maktab ta'limini 12 yillik qilish va maktabgacha ta'limni majburiy etib belgilash bo'yicha qonun loyihasini ma'qulladi.",
@@ -7699,6 +7676,53 @@
         "belgilan"
       ],
       "posted_at": 1796461726.3885472
+    },
+    {
+      "title": "Diyora Keldiyorova Tokio \"Katta dubulg'a\" turnirida oltin medalni qo'lga kiritdi",
+      "summary": "Parij-2024 Olimpiadasi chempioni Diyora Keldiyorova Tokio \"Katta dubulg'a\" turniri finalida yaponiyalik Uta Abeni mag'lub etib, -52 kg vazn toifasida g'olib bo'ldi.",
+      "norm_title": "diyora keldiyorova tokio katta dubulga turnirida oltin medalni qolga kiritdi",
+      "topic_key": "diyora-keldiyorova-tokio-oltin",
+      "stems": [
+        "oltin",
+        "kirit",
+        "medal",
+        "dubulg",
+        "keldiyorova",
+        "diyora",
+        "turnir",
+        "katta",
+        "tokio",
+        "lga"
+      ],
+      "posted_at": 1796493184.7033687
+    },
+    {
+      "title": "Konstitutsiya va fuqarolar huquqlari bo'yicha videorolik taqdim etildi",
+      "summary": "Ushbu videorolikda O'zbekiston Respublikasi Konstitutsiyasida belgilangan huquq va qonun normalari hayotiy misollar orqali tushuntirilgan.",
+      "norm_title": "konstitutsiya va fuqarolar huquqlari boyicha videorolik taqdim etildi",
+      "topic_key": "konstitutsiya-va-huquqlar",
+      "stems": [
+        "taqdim",
+        "yicha",
+        "fuqaro",
+        "videoro",
+        "konstitutsiya",
+        "huquq"
+      ],
+      "posted_at": 1796493232.5925329
+    },
+    {
+      "title": "Olmaliq shahar IIBda “Ochiq eshiklar kuni” o‘tkazildi",
+      "summary": "Olmaliq shahar IIBda yoshlar uchun “Ochiq eshiklar kuni” tashkil etilib, ular ichki ishlar organlari faoliyati va yaratilgan shart-sharoitlar bilan tanishdilar.",
+      "norm_title": "olmaliq shahar iibda ochiq eshiklar kuni otkazildi",
+      "topic_key": "olmaliq-iib-ochiq-eshiklar",
+      "stems": [
+        "eshik",
+        "iib",
+        "tkazil",
+        "ochiq"
+      ],
+      "posted_at": 1796493341.042474
     }
   ]
 }
