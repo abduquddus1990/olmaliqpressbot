@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87132,
+    "olmaliqhayoti": 87136,
     "ao_agmk": 50799,
-    "olmaliqshaharpressa": 13581,
-    "olmaliq": 44491
+    "olmaliqshaharpressa": 13583,
+    "olmaliq": 44492
   },
   "processed_messages": {
     "olmaliqhayoti:84438": 1787677408.390513,
@@ -4741,54 +4741,15 @@
     "olmaliq:44488": 1796564065.180573,
     "olmaliq:44489": 1796564065.1942806,
     "olmaliq:44490": 1796564065.2049387,
-    "olmaliq:44491": 1796564098.8345091
+    "olmaliq:44491": 1796564098.8345091,
+    "olmaliqhayoti:87133": 1796592398.797273,
+    "olmaliqhayoti:87134": 1796592402.275356,
+    "olmaliqhayoti:87136": 1796592414.6531477,
+    "olmaliqshaharpressa:13582": 1796592454.087682,
+    "olmaliqshaharpressa:13583": 1796592458.896881,
+    "olmaliq:44492": 1796592467.4797888
   },
   "posted_articles": [
-    {
-      "title": "OKMK FA U-11 jamoasi xalqaro turnir g'olibiga aylandi",
-      "summary": "OKMK futbol akademiyasining 11 yoshgacha bo'lgan tarbiyalanuvchilari Qozog'istonda o'tkazilgan \"Turkestan Cup\" xalqaro turniri finalida \"Odil Ahmedov\" akademiyasini penaltilar seriyasida mag'lub etib, bosh sovrinni qo'lga kiritdi.",
-      "norm_title": "okmk fa u11 jamoasi xalqaro turnir golibiga aylandi",
-      "topic_key": "okmk-turkiston-kubogi",
-      "stems": [
-        "olib",
-        "okmk",
-        "aylan",
-        "jamoa",
-        "xalqaro",
-        "turnir"
-      ],
-      "posted_at": 1794991642.1620672
-    },
-    {
-      "title": "OKMKda Davlat bayrog'i qabul qilinganining 35 yilligi nishonlandi",
-      "summary": "Olmaliq kon-metallurgiya kombinatida O'zbekiston Respublikasi Davlat bayrog'i qabul qilinganining 35 yilligiga bag'ishlangan tantanali bayram tadbiri va avtomobillar yurishi tashkil etildi.",
-      "norm_title": "okmkda davlat bayrogi qabul qilinganining 35 yilligi nishonlandi",
-      "topic_key": "okmk-bayram-tadbir",
-      "stems": [
-        "nishonlan",
-        "okmk",
-        "davlat",
-        "qilin",
-        "qabul",
-        "bayrog"
-      ],
-      "posted_at": 1794991686.24904
-    },
-    {
-      "title": "Mahalla yetakchilari mahalliy gazetalarga obuna bo'lishmoqda",
-      "summary": "Olmaliqda mahalla yetakchilari hududdagi so'nggi o'zgarishlar va rasmiy qarorlardan xabardor bo'lish hamda aholiga o'z vaqtida ma'lumot yetkazish uchun mahalliy gazetalarga obuna bo'lishmoqda.",
-      "norm_title": "mahalla yetakchilari mahalliy gazetalarga obuna bolishmoqda",
-      "topic_key": "mahalla-yetakchilari-gazeta-obuna",
-      "stems": [
-        "lish",
-        "gazeta",
-        "yetakch",
-        "obuna",
-        "mahalliy",
-        "mahalla"
-      ],
-      "posted_at": 1794991828.7617157
-    },
     {
       "title": "AGMK xalqaro iqlim sammitida ekologik tashabbuslarini taqdim etdi",
       "summary": "Turkiyadagi COP31 sammitida AGMK vakillari karyer texnikalarini vodorod yoqilg‘isiga o‘tkazish, ekologik grantlar jalb qilish va Turkiya bilan hamkorlik bo‘yicha muzokaralar olib bordi.",
@@ -7744,6 +7705,46 @@
         "kubog"
       ],
       "posted_at": 1796563970.3055835
+    },
+    {
+      "title": "Olmaliqda jamoat transportida muammolar kuzatilmoqda",
+      "summary": "Sovuq tushishi bilan shahardagi Damas yo'nalishli taksilari kamaydi, avtobuslar esa yo'lovchilar bilan haddan tashqari gavjum bo'lib qoldi.",
+      "norm_title": "olmaliqda jamoat transportida muammolar kuzatilmoqda",
+      "topic_key": "olmaliq-jamoat-transporti",
+      "stems": [
+        "muammo",
+        "kuzat",
+        "transport",
+        "jamoat"
+      ],
+      "posted_at": 1796592402.2816758
+    },
+    {
+      "title": "Olmaliq shahri uchun ob-havo va namoz vaqtlari",
+      "summary": "7-dekabr kuni Olmaliqda kunduzi +4 daraja, kechasi 0 daraja bo'lib, yog'ingarchilik ehtimoli 15 foizni tashkil etadi.",
+      "norm_title": "olmaliq shahri uchun obhavo va namoz vaqtlari",
+      "topic_key": "olmaliq-ob-havo-namoz",
+      "stems": [
+        "havo",
+        "shahr",
+        "namoz",
+        "vaqt"
+      ],
+      "posted_at": 1796592414.6593823
+    },
+    {
+      "title": "Dilfuza Ahmedova ko'krak nishoni bilan taqdirlandi",
+      "summary": "O'zbekiston Qizil Yarim oy jamiyati Olmaliq shahar bo'limi rahbari Dilfuza Ahmedova \"Fuqarolik jamiyatini rivojlantirishga qo'shgan hissasi uchun\" ko'krak nishoni bilan taqdirlandi.",
+      "norm_title": "dilfuza ahmedova kokrak nishoni bilan taqdirlandi",
+      "topic_key": "dilfuza-ahmedova-mukofot",
+      "stems": [
+        "ahmedova",
+        "nisho",
+        "taqdirlan",
+        "krak",
+        "dilfuza"
+      ],
+      "posted_at": 1796592458.902963
     }
   ]
 }
