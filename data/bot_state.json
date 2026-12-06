@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87125,
-    "ao_agmk": 50798,
-    "olmaliqshaharpressa": 13565,
-    "olmaliq": 44487
+    "olmaliqhayoti": 87132,
+    "ao_agmk": 50799,
+    "olmaliqshaharpressa": 13581,
+    "olmaliq": 44491
   },
   "processed_messages": {
     "olmaliqhayoti:84438": 1787677408.390513,
@@ -4725,36 +4725,25 @@
     "olmaliqshaharpressa:13565": 1796493341.0354753,
     "olmaliqhayoti:87124": 1796530395.2004266,
     "olmaliqhayoti:87125": 1796530403.3309457,
-    "olmaliq:44487": 1796530430.8638778
+    "olmaliq:44487": 1796530430.8638778,
+    "olmaliqhayoti:87126": 1796563797.9801435,
+    "olmaliqhayoti:87127": 1796563798.001164,
+    "olmaliqhayoti:87128": 1796563798.0109382,
+    "olmaliqhayoti:87129": 1796563832.2013717,
+    "olmaliqhayoti:87130": 1796563866.2075355,
+    "olmaliqhayoti:87131": 1796563879.6327493,
+    "olmaliqhayoti:87132": 1796563892.7310123,
+    "ao_agmk:50799": 1796563928.6541803,
+    "olmaliqshaharpressa:13572": 1796563970.3003488,
+    "olmaliqshaharpressa:13579": 1796563982.4307673,
+    "olmaliqshaharpressa:13580": 1796564016.014889,
+    "olmaliqshaharpressa:13581": 1796564049.7420456,
+    "olmaliq:44488": 1796564065.180573,
+    "olmaliq:44489": 1796564065.1942806,
+    "olmaliq:44490": 1796564065.2049387,
+    "olmaliq:44491": 1796564098.8345091
   },
   "posted_articles": [
-    {
-      "title": "O'zbekistonda maktab ta'limi 12 yillik bo'ladi",
-      "summary": "Qonunchilik palatasi O'zbekistonda maktab ta'limini 12 yillik qilish va maktabgacha ta'limni majburiy etib belgilash bo'yicha qonun loyihasini ma'qulladi.",
-      "norm_title": "ozbekistonda maktab talimi 12 yillik boladi",
-      "topic_key": "12-yillik-maktab-talimi",
-      "stems": [
-        "lad",
-        "zbekiston",
-        "maktab",
-        "lim"
-      ],
-      "posted_at": 1794942029.8159454
-    },
-    {
-      "title": "Olmaliq shahar hokimligining shaxsiy qabullar jadvali e'lon qilindi",
-      "summary": "Olmaliq shahar hokimi va uning o'rinbosarlari fuqarolarning murojaatlarini tinglash va ularga yechim topish maqsadida rejali shaxsiy qabullar o'tkazmoqda.",
-      "norm_title": "olmaliq shahar hokimligining shaxsiy qabullar jadvali elon qilindi",
-      "topic_key": "olmaliq-hokimiyat-qabul-jadvali",
-      "stems": [
-        "shaxsiy",
-        "jadval",
-        "lon",
-        "hokimlig",
-        "qabul"
-      ],
-      "posted_at": 1794991541.5150447
-    },
     {
       "title": "OKMK FA U-11 jamoasi xalqaro turnir g'olibiga aylandi",
       "summary": "OKMK futbol akademiyasining 11 yoshgacha bo'lgan tarbiyalanuvchilari Qozog'istonda o'tkazilgan \"Turkestan Cup\" xalqaro turniri finalida \"Odil Ahmedov\" akademiyasini penaltilar seriyasida mag'lub etib, bosh sovrinni qo'lga kiritdi.",
@@ -7726,6 +7715,35 @@
         "ochiq"
       ],
       "posted_at": 1796493341.042474
+    },
+    {
+      "title": "Toshkent viloyatidagi 100 dan ortiq korxonaga filtrlar o'rnatildi",
+      "summary": "Toshkent viloyati hokimi Zoyir Mirzayev o'tgan yili hududdagi ekologik vaziyatni yaxshilash maqsadida yuzdan ziyod korxonaga chang va gaz tutuvchi filtrlar o'rnatilganini ta'kidladi.",
+      "norm_title": "toshkent viloyatidagi 100 dan ortiq korxonaga filtrlar ornatildi",
+      "topic_key": "ekologiya-korxona-filtrlar",
+      "stems": [
+        "100",
+        "ortiq",
+        "korxona",
+        "rnatil",
+        "filtr",
+        "dan"
+      ],
+      "posted_at": 1796563892.7362583
+    },
+    {
+      "title": "Olmaliqda IIB boshlig‘i kubogi g‘oliblari aniqlandi",
+      "summary": "Olmaliq shahrida yoshlar o‘rtasida o‘tkazilgan voleybol musobaqasida 17-maktab jamoasi 1-o‘rinni egalladi. 2-o‘rin 16-maktabga, 3-o‘rin 1-texnikumga nasib etdi.",
+      "norm_title": "olmaliqda iib boshligi kubogi goliblari aniqlandi",
+      "topic_key": "iib-boshligi-kubogi-voleybol",
+      "stems": [
+        "olib",
+        "boshlig",
+        "aniqlan",
+        "iib",
+        "kubog"
+      ],
+      "posted_at": 1796563970.3055835
     }
   ]
 }
