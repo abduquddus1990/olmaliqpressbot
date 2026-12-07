@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87137,
-    "ao_agmk": 50799,
-    "olmaliqshaharpressa": 13584,
-    "olmaliq": 44493
+    "olmaliqhayoti": 87167,
+    "ao_agmk": 50823,
+    "olmaliqshaharpressa": 13628,
+    "olmaliq": 44518
   },
   "processed_messages": {
     "olmaliqhayoti:84438": 1787677408.390513,
@@ -4750,176 +4750,36 @@
     "olmaliq:44492": 1796592467.4797888,
     "olmaliqhayoti:87137": 1796611515.0493693,
     "olmaliqshaharpressa:13584": 1796611522.0840833,
-    "olmaliq:44493": 1796611527.8195212
+    "olmaliq:44493": 1796611527.8195212,
+    "olmaliqhayoti:87148": 1796645402.04751,
+    "olmaliqhayoti:87149": 1796645416.4191508,
+    "olmaliqhayoti:87150": 1796645429.1256456,
+    "olmaliqhayoti:87151": 1796645454.6904507,
+    "olmaliqhayoti:87152": 1796645521.2549617,
+    "olmaliqhayoti:87160": 1796645534.4035978,
+    "olmaliqhayoti:87161": 1796645542.5859911,
+    "olmaliqhayoti:87162": 1796645564.233966,
+    "olmaliqhayoti:87167": 1796645581.58576,
+    "ao_agmk:50801": 1796645598.3570292,
+    "ao_agmk:50809": 1796645615.5737028,
+    "ao_agmk:50810": 1796645633.731599,
+    "ao_agmk:50814": 1796645672.1416664,
+    "ao_agmk:50818": 1796645703.479078,
+    "ao_agmk:50821": 1796645740.8185236,
+    "ao_agmk:50823": 1796645783.3289373,
+    "olmaliqshaharpressa:13596": 1796645824.592673,
+    "olmaliqshaharpressa:13606": 1796645824.6101432,
+    "olmaliqshaharpressa:13620": 1796645847.8425276,
+    "olmaliqshaharpressa:13628": 1796645860.891587,
+    "olmaliq:44497": 1796645901.4804869,
+    "olmaliq:44506": 1796645904.5695662,
+    "olmaliq:44507": 1796645937.8863657,
+    "olmaliq:44508": 1796645974.442472,
+    "olmaliq:44516": 1796645985.900013,
+    "olmaliq:44517": 1796645992.229873,
+    "olmaliq:44518": 1796645995.06194
   },
   "posted_articles": [
-    {
-      "title": "AGMK xalqaro iqlim sammitida ekologik tashabbuslarini taqdim etdi",
-      "summary": "Turkiyadagi COP31 sammitida AGMK vakillari karyer texnikalarini vodorod yoqilg‘isiga o‘tkazish, ekologik grantlar jalb qilish va Turkiya bilan hamkorlik bo‘yicha muzokaralar olib bordi.",
-      "norm_title": "agmk xalqaro iqlim sammitida ekologik tashabbuslarini taqdim etdi",
-      "topic_key": "agmk-iqlim-sammiti",
-      "stems": [
-        "xalqaro",
-        "iqlim",
-        "tashabbus",
-        "sammit",
-        "taqdim",
-        "ekologik",
-        "agmk",
-        "etd"
-      ],
-      "posted_at": 1795023447.684015
-    },
-    {
-      "title": "Olmaliq shahar hokimi tadbirkorlar bilan uchrashdi",
-      "summary": "Olmaliq shahar hokimi Bahrayot Meliyev tadbirkorlar bilan ochiq muloqot o'tkazib, ularning murojaat va takliflarini tingladi. Mas'ullarga ko'tarilgan masalalarni qonuniy hal etish bo'yicha topshiriqlar berildi.",
-      "norm_title": "olmaliq shahar hokimi tadbirkorlar bilan uchrashdi",
-      "topic_key": "olmaliq-hokim-tadbirkorlar-muloqoti",
-      "stems": [
-        "hokim",
-        "uchrash",
-        "tadbirkor"
-      ],
-      "posted_at": 1795023504.6815364
-    },
-    {
-      "title": "Olmaliq shahri uchun kunlik namoz vaqtlari",
-      "summary": "19-noyabr payshanba kuni uchun Olmaliq shahridagi namoz vaqtlari e'lon qilindi.",
-      "norm_title": "olmaliq shahri uchun kunlik namoz vaqtlari",
-      "topic_key": "namoz-vaqtlari-olmaliq",
-      "stems": [
-        "namoz",
-        "shahr",
-        "vaqt"
-      ],
-      "posted_at": 1795023579.074892
-    },
-    {
-      "title": "Ish haqini xodim istagan bank kartasiga o'tkazish tizimi joriy etildi",
-      "summary": "Xususiy sektor xodimlari endilikda oylik va boshqa to'lovlarni o'zlari tanlagan bank kartasi yoki elektron hamyoniga olishi mumkin. Buning uchun yangi karta ochish talab etilmaydi, faqat rekvizitlarni buxgalteriyaga taqdim etish kifoya.",
-      "norm_title": "ish haqini xodim istagan bank kartasiga otkazish tizimi joriy etildi",
-      "topic_key": "ish-haqi-bank-kartasi",
-      "stems": [
-        "ista",
-        "joriy",
-        "xodim",
-        "tizim",
-        "haq",
-        "bank",
-        "ish",
-        "karta",
-        "tkaz"
-      ],
-      "posted_at": 1795062403.0160253
-    },
-    {
-      "title": "Olmaliq 2-son texnikumida Germaniya tajribasi asosida ta'lim boshlanmoqda",
-      "summary": "Olmaliq shahridagi 2-son texnikumda KfW bankining 5,2 million evrolik loyihasi asosida dual ta'lim dasturi joriy etilib, 218 nafar o'quvchi qabul qilindi.",
-      "norm_title": "olmaliq 2son texnikumida germaniya tajribasi asosida talim boshlanmoqda",
-      "topic_key": "olmaliq-texnikum-germaniya",
-      "stems": [
-        "germaniya",
-        "son",
-        "boshlan",
-        "tajriba",
-        "lim",
-        "texnikum",
-        "aso"
-      ],
-      "posted_at": 1795062470.9885607
-    },
-    {
-      "title": "Bojxona deklaratsiyalarini avtomatik rasmiylashtirish tartibi joriy etildi",
-      "summary": "Bojxona qo'mitasining qaroriga ko'ra, xavfi past elektron deklaratsiyalar xodim ishtirokisiz avtomatik rasmiylashtiriladi hamda tovar va valyuta olib kirishning yangi me'yorlari belgilandi.",
-      "norm_title": "bojxona deklaratsiyalarini avtomatik rasmiylashtirish tartibi joriy etildi",
-      "topic_key": "bojxona-deklaratsiya-me'yorlari",
-      "stems": [
-        "tartib",
-        "joriy",
-        "rasmiylash",
-        "avtomatik",
-        "deklaratsiya",
-        "bojxona"
-      ],
-      "posted_at": 1795095708.0167315
-    },
-    {
-      "title": "Oliy o'quv yurtlariga kirish imtihonlari o'zgarishi mumkin",
-      "summary": "2028/2029 o'quv yilidan boshlab maktab bitiruv imtihonlari OTMga kirish imtihonlari bilan birlashtirilishi rejalashtirilmoqda. Yangi tizim dastlab Toshkent shahri va Navoiy viloyatida sinovdan o'tkaziladi.",
-      "norm_title": "oliy oquv yurtlariga kirish imtihonlari ozgarishi mumkin",
-      "topic_key": "otm-imtihon-islohoti",
-      "stems": [
-        "mumkin",
-        "oliy",
-        "imtihon",
-        "kir",
-        "zgar",
-        "yurt",
-        "quv"
-      ],
-      "posted_at": 1795095759.271928
-    },
-    {
-      "title": "Iste'molchilar huquqlarini himoya qilish bo'yicha chellenj davom etmoqda",
-      "summary": "Raqubat qo'mitasi tomonidan e'lon qilingan chellenjda 200 dan ortiq ishtirokchi ro'yxatdan o'tib, do'konlardagi narxlar va muddatlar bilan bog'liq 20 ga yaqin kamchiliklar bartaraf etildi.",
-      "norm_title": "istemolchilar huquqlarini himoya qilish boyicha chellenj davom etmoqda",
-      "topic_key": "raqobat-qomitasi-chellenj",
-      "stems": [
-        "huquq",
-        "himoya",
-        "yicha",
-        "davom",
-        "chellenj",
-        "molch",
-        "iste",
-        "etmoq"
-      ],
-      "posted_at": 1795095846.9472194
-    },
-    {
-      "title": "Mis boyitish fabrikasida yosh mutaxassislar taqdimoti o'tkazildi",
-      "summary": "Tadbirda yoshlarning kasbiy salohiyatini oshirish, ishlab chiqarishga zamonaviy yondashuvlarni joriy etish va innovatsion g'oyalarini qo'llab-quvvatlash masalalari muhokama qilindi.",
-      "norm_title": "mis boyitish fabrikasida yosh mutaxassislar taqdimoti otkazildi",
-      "topic_key": "mbf-yosh-mutaxassislar",
-      "stems": [
-        "mis",
-        "mutaxassis",
-        "fabr",
-        "tkazil",
-        "yosh",
-        "boyit",
-        "taqdimot"
-      ],
-      "posted_at": 1795095877.6181736
-    },
-    {
-      "title": "OKMK konlarining 3D modellari yaratilmoqda",
-      "summary": "Olmaliq kon-metallurgiya kombinatida zamonaviy geodezik texnologiyalar yordamida \"Kovuldi\" va Angren kon boshqarmalariga qarashli konlarning 3D modellari yaratilmoqda.",
-      "norm_title": "okmk konlarining 3d modellari yaratilmoqda",
-      "topic_key": "okmk-konlari-3d-modeli",
-      "stems": [
-        "yarat",
-        "kon",
-        "okmk",
-        "model"
-      ],
-      "posted_at": 1795095929.4045987
-    },
-    {
-      "title": "Bökada yolg'on ayblov uyuştirgan erkak 9 yilga qamaldi",
-      "summary": "Toshkent viloyatining Böka tumanida qarindoshi va hamkasbini soxta hujjatlar bilan jinoyatda ayblagan shaxs 9 yilga ozodlikdan mahrum etildi. Unga yordam bergan yana 4 nafar fuqaro ham jazolandi.",
-      "norm_title": "bökada yolgon ayblov uyuştirgan erkak 9 yilga qamaldi",
-      "topic_key": "böka-yolg'on-ayblov-sud",
-      "stems": [
-        "erkak",
-        "yolg",
-        "ayblov",
-        "qamal",
-        "uyutir",
-        "bka"
-      ],
-      "posted_at": 1795096149.9014761
-    },
     {
       "title": "Mirzo Ulug'bek mahallasida shahar hokimi o'rinbosarining sayyor qabuli o'tkaziladi",
       "summary": "Ertaga, 20-noyabr kuni soat 10:00 da \"Mirzo Ulug'bek\" MFY binosida shahar hokimi o'rinbosari Ergash Abduraimovning navbatdagi sayyor qabuli bo'lib o'tadi.",
@@ -7748,6 +7608,169 @@
         "dilfuza"
       ],
       "posted_at": 1796592458.902963
+    },
+    {
+      "title": "OAV faoliyatida cenzuraga yo'l qo'yilmaydi",
+      "summary": "O'zbekiston Respublikasi Konstitutsiyasining 82-moddasiga ko'ra, cenzuraga yo'l qo'yilmaydi hamda ommaviy axborot vositalari faoliyatiga aralashish qonuniy javobgarlikka sabab bo'ladi.",
+      "norm_title": "oav faoliyatida cenzuraga yol qoyilmaydi",
+      "topic_key": "konstitutsiya-cenzura-taqiqi",
+      "stems": [
+        "yilma",
+        "faoliyat",
+        "oav",
+        "cenzura"
+      ],
+      "posted_at": 1796645429.134511
+    },
+    {
+      "title": "Farzandingiz aqlli bo'lishini istasangiz, aqlli qizga uylaning — O'tkir Xalikulov",
+      "summary": "Olmaliq Davlat texnika instituti rektori O'tkir Xalikulov yoshlar bilan uchrashuvda qizlarni o'z ustida ishlashga, yigitlarni esa intellektual farzandlar uchun aqlli qizlarga uylanishga chaqirdi.",
+      "norm_title": "farzandingiz aqlli bolishini istasangiz aqlli qizga uylaning  otkir xalikulov",
+      "topic_key": "rektor-yoshlar-uchrashuvi",
+      "stems": [
+        "aqll",
+        "farzand",
+        "istasangiz",
+        "uyla",
+        "tkir",
+        "lish",
+        "xalikulov",
+        "qiz"
+      ],
+      "posted_at": 1796645454.699445
+    },
+    {
+      "title": "Qishloq xo‘jaligi yerlari xususiylashtiriladi",
+      "summary": "Kelasi yildan Sirdaryo viloyatida tajriba tariqasida 365 ming gektar qishloq xo‘jaligi yerlarini xususiylashtirish bo‘yicha yangi tartib joriy etiladi.",
+      "norm_title": "qishloq xojaligi yerlari xususiylashtiriladi",
+      "topic_key": "qishloq-yerlari-xususiylashtirish",
+      "stems": [
+        "jalig",
+        "xususiylash",
+        "yer",
+        "qishloq"
+      ],
+      "posted_at": 1796645534.4124186
+    },
+    {
+      "title": "Olmaliqdagi barcha svetoforlar nazoratdan o'tkazildi",
+      "summary": "Olmaliq shahar IIB YHXB shahardagi barcha svetoforlarni ko'zdan kechirib, ularning soz va uzluksiz ishlashini ta'minladi.",
+      "norm_title": "olmaliqdagi barcha svetoforlar nazoratdan otkazildi",
+      "topic_key": "olmaliq-svetoforlar-nazorati",
+      "stems": [
+        "barcha",
+        "svetofor",
+        "nazorat",
+        "tkazil"
+      ],
+      "posted_at": 1796645564.2434523
+    },
+    {
+      "title": "AGMKda Konstitutsiya kuni munosabati bilan tadbirlar o'tkazilmoqda",
+      "summary": "O'zbekiston Respublikasi Konstitutsiyasi qabul qilinganining 34 yilligi munosabati bilan \"Olmaliq KMK\" AJ bo'linmalarida ma'naviy-ma'rifiy tadbirlar o'tkazilmoqda.",
+      "norm_title": "agmkda konstitutsiya kuni munosabati bilan tadbirlar otkazilmoqda",
+      "topic_key": "agmk-konstitutsiya-tadbirlari",
+      "stems": [
+        "konstitutsiya",
+        "munosabat",
+        "agmk",
+        "tadbir",
+        "tkaz"
+      ],
+      "posted_at": 1796645598.366019
+    },
+    {
+      "title": "AGMK BelAZ haydovchilarini tayyorlash bo'yicha o'quv kursini e'lon qildi",
+      "summary": "Olmaliq KMK O'quv markazi og'ir yuk tashuvchi BelAZ haydovchisi yo'nalishi bo'yicha o'quv kurslariga qabul e'lon qildi. Hujjatlar va rezyumelar 7-11-dekabr kunlari elektron pochta orqali qabul qilinadi.",
+      "norm_title": "agmk belaz haydovchilarini tayyorlash boyicha oquv kursini elon qildi",
+      "topic_key": "agmk-belaz-oquv-kursi",
+      "stems": [
+        "quv",
+        "lon",
+        "kur",
+        "belaz",
+        "qil",
+        "tayyorlash",
+        "yicha",
+        "agmk",
+        "haydovch"
+      ],
+      "posted_at": 1796645615.5827157
+    },
+    {
+      "title": "Angren kon boshqarmasi xodimlari Samarqandga sayohat qilishdi",
+      "summary": "Angren kon boshqarmasining 60 yilligi munosabati bilan OKMK rahbariyati hamda kasaba uyushmasi ko'magida konchilar va mehnat faxriylari uchun Samarqand shahriga ziyorat sayohati tashkil etildi.",
+      "norm_title": "angren kon boshqarmasi xodimlari samarqandga sayohat qilishdi",
+      "topic_key": "angren-kb-samarqand-sayohat",
+      "stems": [
+        "kon",
+        "boshqarma",
+        "qil",
+        "samarqand",
+        "sayohat",
+        "angren",
+        "xodim"
+      ],
+      "posted_at": 1796645633.7406082
+    },
+    {
+      "title": "Ishchilarning huquqiy va tibbiy savodxonligi oshirildi",
+      "summary": "Markaziy ta'mirlash-mexanika zavodida ishchi-xodimlarning huquqiy va tibbiy savodxonligini oshirish hamda sog'lom turmush tarzini targ'ib qilishga bag'ishlangan ochiq davra suhbati o'tkazildi.",
+      "norm_title": "ishchilarning huquqiy va tibbiy savodxonligi oshirildi",
+      "topic_key": "mtmz-huquqiy-tibbiy-suhbat",
+      "stems": [
+        "tibbiy",
+        "savodxon",
+        "ishch",
+        "huquqiy"
+      ],
+      "posted_at": 1796645672.1506608
+    },
+    {
+      "title": "OKMK O‘quv markazida faoliyat natijalari sarhisob qilindi",
+      "summary": "Olmaliq KMK AJ O‘quv markazida o‘tkazilgan yig‘ilishda 11 oy davomida erishilgan natijalar va kelgusi rejaylashtirilgan vazifalar muhokama qilindi.",
+      "norm_title": "okmk oquv markazida faoliyat natijalari sarhisob qilindi",
+      "topic_key": "okmk-oquv-markazi",
+      "stems": [
+        "okmk",
+        "quv",
+        "markaz",
+        "natija",
+        "faoliyat",
+        "sarhisob"
+      ],
+      "posted_at": 1796645703.4883842
+    },
+    {
+      "title": "OKMK kurashchilari jahon chempionatida sovrindor bo'lishdi",
+      "summary": "Rossiyaning Qozon shahrida o'tkazilgan belbog'li kurash bo'yicha jahon chempionatida OKMK tarbiyalanuvchilari Sohibjon Boymatov (68 kg) va Eldor Jalilov (82 kg) bronza medallarini qo'lga kiritishdi.",
+      "norm_title": "okmk kurashchilari jahon chempionatida sovrindor bolishdi",
+      "topic_key": "okmk-kurash-jahon-chempionati",
+      "stems": [
+        "sovrindor",
+        "jahon",
+        "chempionat",
+        "lish",
+        "okmk",
+        "kurashch"
+      ],
+      "posted_at": 1796645740.8273654
+    },
+    {
+      "title": "Konditsionerni qishki isitish rejimiga o'tkazish bo'yicha tavsiyalar",
+      "summary": "Isitish rejimida ishlaydigan konditsioner oddiy isitgichlarga qaraganda kamroq elektr energiyasi sarflaydi. Tizim samarali ishlashi uchun rejimni isitishga o'tkazib, haroratni 28-30°C hamda ventilyator tezligini past yoki o'rta darajaga sozlash lozim.",
+      "norm_title": "konditsionerni qishki isitish rejimiga otkazish boyicha tavsiyalar",
+      "topic_key": "konditsioner-qishki-rejim",
+      "stems": [
+        "konditsioner",
+        "rejim",
+        "tkaz",
+        "tavsiya",
+        "yicha",
+        "qishk",
+        "isit"
+      ],
+      "posted_at": 1796645985.9089963
     }
   ]
 }
