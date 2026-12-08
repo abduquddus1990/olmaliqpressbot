@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87188,
+    "olmaliqhayoti": 87191,
     "ao_agmk": 50841,
-    "olmaliqshaharpressa": 13681,
-    "olmaliq": 44521
+    "olmaliqshaharpressa": 13706,
+    "olmaliq": 44539
   },
   "processed_messages": {
     "olmaliqhayoti:84438": 1787677408.390513,
@@ -4806,40 +4806,26 @@
     "ao_agmk:50840": 1796733846.919183,
     "ao_agmk:50841": 1796733941.6448143,
     "olmaliqshaharpressa:13680": 1796733975.2468224,
-    "olmaliqshaharpressa:13681": 1796734055.030981
+    "olmaliqshaharpressa:13681": 1796734055.030981,
+    "olmaliqhayoti:87189": 1796773564.8010347,
+    "olmaliqhayoti:87190": 1796773570.5953271,
+    "olmaliqhayoti:87191": 1796773576.0744216,
+    "olmaliqshaharpressa:13682": 1796773577.3284597,
+    "olmaliqshaharpressa:13683": 1796773577.3425636,
+    "olmaliqshaharpressa:13684": 1796773581.3894968,
+    "olmaliqshaharpressa:13695": 1796773598.5625842,
+    "olmaliqshaharpressa:13705": 1796773604.1434832,
+    "olmaliqshaharpressa:13706": 1796773608.6342618,
+    "olmaliq:44522": 1796773609.2545738,
+    "olmaliq:44523": 1796773609.2687144,
+    "olmaliq:44524": 1796773609.2825525,
+    "olmaliq:44525": 1796773613.1299477,
+    "olmaliq:44526": 1796773629.1190722,
+    "olmaliq:44536": 1796773631.5370674,
+    "olmaliq:44537": 1796773643.399343,
+    "olmaliq:44539": 1796773647.118575
   },
   "posted_articles": [
-    {
-      "title": "AGMKda energiya xavfsizligi bo'yicha profilaktik tadbirlar o'tkazilmoqda",
-      "summary": "Kombinatda e'lon qilingan oylik doirasida xodimlarga energiya resurslaridan xavfsiz foydalanish va ularni tejash qoidalari tushuntirilmoqda.",
-      "norm_title": "agmkda energiya xavfsizligi boyicha profilaktik tadbirlar otkazilmoqda",
-      "topic_key": "agmk-energiya-xavfsizligi",
-      "stems": [
-        "tkaz",
-        "energiya",
-        "agmk",
-        "profilaktik",
-        "yicha",
-        "tadbir",
-        "xavfsiz"
-      ],
-      "posted_at": 1795170760.5948677
-    },
-    {
-      "title": "AGMKda raqamli nazorat va xavfsizlik tizimi yo'lga qo'yilgan",
-      "summary": "Kombinat nazorat-o'tkazish punktlarida hududga kirib-chiqayotgan xodimlar, transport vositalari va tashrif buyuruvchilar raqamlashtirilgan tartibda tekshirilmoqda.",
-      "norm_title": "agmkda raqamli nazorat va xavfsizlik tizimi yolga qoyilgan",
-      "topic_key": "agmk-raqamli-nazorat",
-      "stems": [
-        "nazorat",
-        "tizim",
-        "agmk",
-        "raqaml",
-        "xavfsiz",
-        "lga"
-      ],
-      "posted_at": 1795170821.2061102
-    },
     {
       "title": "Prezident Kumushkondagi \"Silver Valley\" majmuasi bilan tanishdi",
       "summary": "Davlat rahbari Toshkent viloyati Parkent tumanidagi \"Silver Valley\" zamonaviy dam olish majmuasiga tashrif buyurdi va u yerdagi sharoitlarni ko'zdan kechirdi.",
@@ -7801,6 +7787,37 @@
         "nishonlan"
       ],
       "posted_at": 1796733763.8753946
+    },
+    {
+      "title": "Olmaliq shahar hokimining tadbirkorlar bilan ochiq muloqoti bo'lib o'tadi",
+      "summary": "Ertaga, 9-dekabr kuni soat 09:30 da shahar hokimligida hokim Barhayot Meliyevning tadbirkorlar bilan uchrashuvi o'tkaziladi. Unda tadbirkorlikdagi muammolar va yangi tashabbuslar muhokama qilinadi.",
+      "norm_title": "olmaliq shahar hokimining tadbirkorlar bilan ochiq muloqoti bolib otadi",
+      "topic_key": "hokim-tadbirkorlar-muloqoti",
+      "stems": [
+        "tadbirkor",
+        "ochiq",
+        "hokim",
+        "lib",
+        "tad",
+        "muloqot"
+      ],
+      "posted_at": 1796773581.3978572
+    },
+    {
+      "title": "Terekli mahallasida 'Qishloq hayoti' ko'rsatuvi tasvirga olindi",
+      "summary": "'Mahalla' telekanalining ijodiy jamoasi Olmaliq shahri chegarasidagi Terekli mahallasida bo'lib, aholining turmush tarzi haqida ko'rsatuv tayyorladi.",
+      "norm_title": "terekli mahallasida qishloq hayoti korsatuvi tasvirga olindi",
+      "topic_key": "terekli-mahalla-reportaj",
+      "stems": [
+        "qishloq",
+        "mahalla",
+        "hayot",
+        "olin",
+        "tasvir",
+        "terekl",
+        "rsatuv"
+      ],
+      "posted_at": 1796773598.5697541
     }
   ]
 }
