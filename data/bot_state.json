@@ -1,8 +1,8 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87177,
-    "ao_agmk": 50827,
-    "olmaliqshaharpressa": 13670,
+    "olmaliqhayoti": 87188,
+    "ao_agmk": 50841,
+    "olmaliqshaharpressa": 13681,
     "olmaliq": 44521
   },
   "processed_messages": {
@@ -4790,50 +4790,25 @@
     "olmaliqshaharpressa:13670": 1796694934.110346,
     "olmaliq:44519": 1796694937.8923144,
     "olmaliq:44520": 1796694948.4457843,
-    "olmaliq:44521": 1796694953.9420314
+    "olmaliq:44521": 1796694953.9420314,
+    "olmaliqhayoti:87178": 1796733476.7500033,
+    "olmaliqhayoti:87179": 1796733495.565469,
+    "olmaliqhayoti:87180": 1796733538.8459759,
+    "olmaliqhayoti:87181": 1796733563.5560238,
+    "olmaliqhayoti:87184": 1796733583.811611,
+    "olmaliqhayoti:87185": 1796733651.2662337,
+    "olmaliqhayoti:87186": 1796733654.2947724,
+    "olmaliqhayoti:87187": 1796733654.3113196,
+    "olmaliqhayoti:87188": 1796733687.0752459,
+    "ao_agmk:50828": 1796733723.4319642,
+    "ao_agmk:50829": 1796733763.8647199,
+    "ao_agmk:50839": 1796733809.0569637,
+    "ao_agmk:50840": 1796733846.919183,
+    "ao_agmk:50841": 1796733941.6448143,
+    "olmaliqshaharpressa:13680": 1796733975.2468224,
+    "olmaliqshaharpressa:13681": 1796734055.030981
   },
   "posted_articles": [
-    {
-      "title": "Topib olingan hujjat egasi topildi",
-      "summary": "Olmaliq shahrida yo'qolgan hujjatlar egasiga qaytarildi.",
-      "norm_title": "topib olingan hujjat egasi topildi",
-      "topic_key": "topib-olingan-hujjat",
-      "stems": [
-        "olin",
-        "hujjat",
-        "topil",
-        "ega",
-        "topib"
-      ],
-      "posted_at": 1795170575.5127814
-    },
-    {
-      "title": "O'zbekiston va Turkiya iqtisodiy hamkorlikning yangi yo'nalishlarini belgiladi",
-      "summary": "Prezident Shavkat Mirziyoyev ishtirokidagi kengashda tog'-kon, 'yashil' energetika hamda 'Yangi Toshkent' qurilishida Turkiya bilan hamkorlikni kengaytirish belgilandi. Turk sarmoyadorlari misni chuqur qayta ishlash va boshqa qo'shma loyihalarga taklif etildi.",
-      "norm_title": "ozbekiston va turkiya iqtisodiy hamkorlikning yangi yonalishlarini belgiladi",
-      "topic_key": "uzbekiston-turkiya-hamkorlik",
-      "stems": [
-        "zbekiston",
-        "hamkor",
-        "iqtisodiy",
-        "turkiya",
-        "nal",
-        "belg"
-      ],
-      "posted_at": 1795170611.9521804
-    },
-    {
-      "title": "Prezident Toshkent viloyatiga tashrif buyuradi",
-      "summary": "Prezident Shavkat Mirziyoyev bugun Toshkent viloyatining Parkent tumaniga tashrif buyurishi kutilmoqda.",
-      "norm_title": "prezident toshkent viloyatiga tashrif buyuradi",
-      "topic_key": "prezident-parkent-tashrifi",
-      "stems": [
-        "prezident",
-        "tashrif",
-        "buyur"
-      ],
-      "posted_at": 1795170648.138876
-    },
     {
       "title": "AGMKda energiya xavfsizligi bo'yicha profilaktik tadbirlar o'tkazilmoqda",
       "summary": "Kombinatda e'lon qilingan oylik doirasida xodimlarga energiya resurslaridan xavfsiz foydalanish va ularni tejash qoidalari tushuntirilmoqda.",
@@ -7785,6 +7760,47 @@
         "mumkin"
       ],
       "posted_at": 1796694948.4513967
+    },
+    {
+      "title": "Olmaliqlik tajribali shifokor yuksak mukofot bilan taqdirlandi",
+      "summary": "Olmaliq shahar perinatal markazi anesteziolog-reanimatologi Nurali Sultonov 33 yillik fidokorona xizmati uchun «Mustaqillik vatanparvar fidoyilari» ko'krak nishoniga sazovor bo'ldi.",
+      "norm_title": "olmaliqlik tajribali shifokor yuksak mukofot bilan taqdirlandi",
+      "topic_key": "shifokor-mukofotlandi",
+      "stems": [
+        "mukofot",
+        "tajribal",
+        "shifokor",
+        "yuksak",
+        "taqdirlan"
+      ],
+      "posted_at": 1796733563.5640388
+    },
+    {
+      "title": "Bank kreditlarini to'lash muddatini uzaytirish mumkin",
+      "summary": "Og'ir hayotiy vaziyatlar, xususan kasallik, ishdan ayrilish yoki favqulodda holatlarda kredit to'lovlarini 6 oygacha, homiladorlik va tug'ish ta'tilida esa 10 oygacha kechiktirish imkoniyati mavjud.",
+      "norm_title": "bank kreditlarini tolash muddatini uzaytirish mumkin",
+      "topic_key": "kredit-tolovini-kechiktirish",
+      "stems": [
+        "kredit",
+        "lash",
+        "uzay",
+        "bank",
+        "muddat",
+        "mumkin"
+      ],
+      "posted_at": 1796733651.275691
+    },
+    {
+      "title": "Olmaliqda Konstitutsiya bayrami nishonlandi",
+      "summary": "Olmaliq kon-metallurgiya kombinati va Toshkent viloyati hokimligi hamkorligida “Metallurg” madaniyat saroyida Konstitutsiyaning 34 yilligiga bag'ishlangan tantanali bayram tadbiri o'tkazildi.",
+      "norm_title": "olmaliqda konstitutsiya bayrami nishonlandi",
+      "topic_key": "konstitutsiya-bayrami-olmaliq",
+      "stems": [
+        "konstitutsiya",
+        "bayram",
+        "nishonlan"
+      ],
+      "posted_at": 1796733763.8753946
     }
   ]
 }
