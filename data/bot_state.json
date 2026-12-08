@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87167,
-    "ao_agmk": 50823,
-    "olmaliqshaharpressa": 13628,
-    "olmaliq": 44518
+    "olmaliqhayoti": 87177,
+    "ao_agmk": 50827,
+    "olmaliqshaharpressa": 13670,
+    "olmaliq": 44521
   },
   "processed_messages": {
     "olmaliqhayoti:84438": 1787677408.390513,
@@ -4777,58 +4777,22 @@
     "olmaliq:44508": 1796645974.442472,
     "olmaliq:44516": 1796645985.900013,
     "olmaliq:44517": 1796645992.229873,
-    "olmaliq:44518": 1796645995.06194
+    "olmaliq:44518": 1796645995.06194,
+    "olmaliqhayoti:87168": 1796694890.8409328,
+    "olmaliqhayoti:87169": 1796694890.8518023,
+    "olmaliqhayoti:87174": 1796694895.7222567,
+    "olmaliqhayoti:87175": 1796694895.7340775,
+    "olmaliqhayoti:87176": 1796694899.6325912,
+    "olmaliqhayoti:87177": 1796694902.7823489,
+    "ao_agmk:50826": 1796694903.3054998,
+    "ao_agmk:50827": 1796694908.4677775,
+    "olmaliqshaharpressa:13660": 1796694921.584333,
+    "olmaliqshaharpressa:13670": 1796694934.110346,
+    "olmaliq:44519": 1796694937.8923144,
+    "olmaliq:44520": 1796694948.4457843,
+    "olmaliq:44521": 1796694953.9420314
   },
   "posted_articles": [
-    {
-      "title": "Mirzo Ulug'bek mahallasida shahar hokimi o'rinbosarining sayyor qabuli o'tkaziladi",
-      "summary": "Ertaga, 20-noyabr kuni soat 10:00 da \"Mirzo Ulug'bek\" MFY binosida shahar hokimi o'rinbosari Ergash Abduraimovning navbatdagi sayyor qabuli bo'lib o'tadi.",
-      "norm_title": "mirzo ulugbek mahallasida shahar hokimi orinbosarining sayyor qabuli otkaziladi",
-      "topic_key": "hokim-orinbosari-sayyor-qabul",
-      "stems": [
-        "qabul",
-        "mahalla",
-        "rinbosar",
-        "mirzo",
-        "sayyor",
-        "ulug",
-        "bek",
-        "hokim",
-        "tkaz"
-      ],
-      "posted_at": 1795124931.9155998
-    },
-    {
-      "title": "Toshkent viloyatida kuchli shamol bo'lishi haqida ogohlantirildi",
-      "summary": "Samarqandda tomlar va daraxtlarga talafot yetkazgan kuchli shamol Toshkent viloyatiga ham yetib kelishi kutilmoqda.",
-      "norm_title": "toshkent viloyatida kuchli shamol bolishi haqida ogohlantirildi",
-      "topic_key": "kuchli-shamol-ogohlantirish",
-      "stems": [
-        "lish",
-        "ogohlantiril",
-        "shamol",
-        "kuchl"
-      ],
-      "posted_at": 1795124950.8841481
-    },
-    {
-      "title": "Iste'molchilar foydasiga 2,2 milliard so'mdan ortiq mablag' qayta hisob-kitob qilindi",
-      "summary": "Toshkent viloyati iste'molchilar huquqlarini himoya qilish jamiyatlari federatsiyasi tomonidan fuqarolarning buzilgan huquqlari tiklanib, 2,2 mlrd so'mdan ortiq mablag' qaytarildi. Huquqlaringiz buzilsa 1091 raqamiga murojaat qiling.",
-      "norm_title": "istemolchilar foydasiga 22 milliard somdan ortiq mablag qayta hisobkitob qilindi",
-      "topic_key": "isteimolchi-huquqlari-himoyasi",
-      "stems": [
-        "foy",
-        "ortiq",
-        "mdan",
-        "iste",
-        "kitob",
-        "hisob",
-        "milliard",
-        "mablag",
-        "molch"
-      ],
-      "posted_at": 1795125021.0659506
-    },
     {
       "title": "Topib olingan hujjat egasi topildi",
       "summary": "Olmaliq shahrida yo'qolgan hujjatlar egasiga qaytarildi.",
@@ -7771,6 +7735,56 @@
         "isit"
       ],
       "posted_at": 1796645985.9089963
+    },
+    {
+      "title": "Olmaliq shahar IIB boshlig'i Uvaysiy mahallasida aholi muammolarini o'rgandi",
+      "summary": "Polkovnik Sherzod Shermatov Uvaysiy mahallasidagi ijtimoiy sharoitlar va isitish tizimini ko'zdan kechirib, aholi murojaatlarini hal etish bo'yicha mas'ullarga topshiriqlar berdi.",
+      "norm_title": "olmaliq shahar iib boshligi uvaysiy mahallasida aholi muammolarini organdi",
+      "topic_key": "uvaysiy-mahalla-muammolar",
+      "stems": [
+        "mahalla",
+        "boshlig",
+        "uvaysiy",
+        "iib",
+        "ahol",
+        "muammo",
+        "rgan"
+      ],
+      "posted_at": 1796694921.5899184
+    },
+    {
+      "title": "O'zbekistonda tayyor bog'lar aholiga lizing asosida sotiladi",
+      "summary": "Agrosanoatni rivojlantirish agentligi tomonidan tayyor bog'lar barpo etilib, 3 yil parvarishlangach va daromadga kirgach, aholiga lizing asosida beriladi. Shuningdek, bog'dorchilik uchun gektariga 120 million so'mgacha imtiyozli kredit ajratiladi.",
+      "norm_title": "ozbekistonda tayyor boglar aholiga lizing asosida sotiladi",
+      "topic_key": "tayyor-boglar-lizing",
+      "stems": [
+        "bog",
+        "tayyor",
+        "lar",
+        "zbekiston",
+        "ahol",
+        "sot",
+        "aso",
+        "lizing"
+      ],
+      "posted_at": 1796694937.9000556
+    },
+    {
+      "title": "6 yoshli bolalar uchun maktabga tayyorlovni bog‘chada ham o‘tash mumkin",
+      "summary": "Bir yillik majburiy maktabga tayyorlov kurslarini bog‘chaga qatnaydigan bolalar o‘z bog‘chasida, qolganlar esa maktablar qoshidagi guruhlarda o‘taydi.",
+      "norm_title": "6 yoshli bolalar uchun maktabga tayyorlovni bogchada ham otash mumkin",
+      "topic_key": "maktabga-tayyorlov-bogcha",
+      "stems": [
+        "bog",
+        "tash",
+        "bola",
+        "cha",
+        "tayyorlov",
+        "maktab",
+        "yoshl",
+        "mumkin"
+      ],
+      "posted_at": 1796694948.4513967
     }
   ]
 }
