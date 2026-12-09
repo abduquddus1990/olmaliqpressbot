@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87191,
-    "ao_agmk": 50841,
-    "olmaliqshaharpressa": 13706,
-    "olmaliq": 44539
+    "olmaliqhayoti": 87197,
+    "ao_agmk": 50855,
+    "olmaliqshaharpressa": 13719,
+    "olmaliq": 44554
   },
   "processed_messages": {
     "olmaliqhayoti:84438": 1787677408.390513,
@@ -4823,116 +4823,28 @@
     "olmaliq:44526": 1796773629.1190722,
     "olmaliq:44536": 1796773631.5370674,
     "olmaliq:44537": 1796773643.399343,
-    "olmaliq:44539": 1796773647.118575
+    "olmaliq:44539": 1796773647.118575,
+    "olmaliqhayoti:87192": 1796803167.2741685,
+    "olmaliqhayoti:87193": 1796803193.4138694,
+    "olmaliqhayoti:87194": 1796803202.348073,
+    "olmaliqhayoti:87196": 1796803208.430649,
+    "olmaliqhayoti:87197": 1796803211.4570475,
+    "ao_agmk:50842": 1796803218.4871347,
+    "ao_agmk:50843": 1796803241.7119858,
+    "ao_agmk:50847": 1796803255.6531613,
+    "ao_agmk:50855": 1796803255.67086,
+    "olmaliqshaharpressa:13717": 1796803266.9829123,
+    "olmaliqshaharpressa:13718": 1796803299.8249872,
+    "olmaliqshaharpressa:13719": 1796803322.4964583,
+    "olmaliq:44540": 1796803356.025462,
+    "olmaliq:44541": 1796803362.2961667,
+    "olmaliq:44542": 1796803370.6948643,
+    "olmaliq:44543": 1796803370.7121098,
+    "olmaliq:44544": 1796803382.4855466,
+    "olmaliq:44553": 1796803389.8895352,
+    "olmaliq:44554": 1796803397.5646343
   },
   "posted_articles": [
-    {
-      "title": "Prezident Kumushkondagi \"Silver Valley\" majmuasi bilan tanishdi",
-      "summary": "Davlat rahbari Toshkent viloyati Parkent tumanidagi \"Silver Valley\" zamonaviy dam olish majmuasiga tashrif buyurdi va u yerdagi sharoitlarni ko'zdan kechirdi.",
-      "norm_title": "prezident kumushkondagi silver valley majmuasi bilan tanishdi",
-      "topic_key": "prezident-kumushkon-tashrif",
-      "stems": [
-        "prezident",
-        "valley",
-        "silver",
-        "majmua",
-        "kumushkon",
-        "tan"
-      ],
-      "posted_at": 1795170944.8418238
-    },
-    {
-      "title": "Parkentda Oltin bel turizm majmuasi barpo etildi",
-      "summary": "Prezident Parkent tumanida 47 gektar maydonda 6 ming kishiga xizmat ko'rsatuvchi \"Oltin bel\" majmuasi bunyod etilganini ta'kidlab, turizm va qurilish sohalarini rivojlantirish bo'yicha tadbirkorlar bilan uchrashuv o'tkazdi.",
-      "norm_title": "parkentda oltin bel turizm majmuasi barpo etildi",
-      "topic_key": "parkent-turizm-oltin-bel",
-      "stems": [
-        "bel",
-        "parkent",
-        "oltin",
-        "turizm",
-        "majmua",
-        "barpo"
-      ],
-      "posted_at": 1795170969.7679281
-    },
-    {
-      "title": "Qurilish materiallari sanoatida eksportni 5 milliard dollarga yetkazish imkoniyati bor",
-      "summary": "So‘nggi o‘n yilda sohaga 12 milliard dollar investitsiya kiritilib, 5 mingdan ziyod korxona ishga tushirildi. Kelgusida yuqori qo‘shilgan qiymatli mahsulotlar va qulay logistika orqali eksport hajmini keskin oshirish rejalashtirilmoqda.",
-      "norm_title": "qurilish materiallari sanoatida eksportni 5 milliard dollarga yetkazish imkoniyati bor",
-      "topic_key": "qurilish-materiallari-eksport",
-      "stems": [
-        "sanoat",
-        "imkoniyat",
-        "yetkaz",
-        "material",
-        "eksport",
-        "milliard",
-        "bor",
-        "quril",
-        "dol"
-      ],
-      "posted_at": 1795171005.8291862
-    },
-    {
-      "title": "Qurilish materiallari importi va Zangiotadagi yangi loyiha",
-      "summary": "O'zbekistonda qurilish materiallari importi 780 million dollarni tashkil etmoqda. Mahalliy ishlab chiqarishni rivojlantirish maqsadida Zangiota tumanida Turkiyaning \"Betek\" kompaniyasi bilan 30 million dollarlik yangi zavod barpo etiladi.",
-      "norm_title": "qurilish materiallari importi va zangiotadagi yangi loyiha",
-      "topic_key": "zangiota-qurilish-zavodi",
-      "stems": [
-        "material",
-        "import",
-        "zangiota",
-        "quril",
-        "loyiha"
-      ],
-      "posted_at": 1795171038.5658839
-    },
-    {
-      "title": "Erkinjon Turdimov ta'lim tizimidagi faoliyati haqida gapirdi",
-      "summary": "Ta'lim va ilm-fan vaziri Erkinjon Turdimov sohani endi o'rganayotganini, lekin tizimda tartib o'rnata olishini bildirdi.",
-      "norm_title": "erkinjon turdimov talim tizimidagi faoliyati haqida gapirdi",
-      "topic_key": "erkinjon-turdimov-bayanot",
-      "stems": [
-        "gapir",
-        "tizim",
-        "turdimov",
-        "lim",
-        "faoliyat",
-        "erkinjon"
-      ],
-      "posted_at": 1795171104.4561672
-    },
-    {
-      "title": "O'zbekistonda har uch pedagogdan ikkitasi sertifikatlash imtihonidan o'ta olmadi",
-      "summary": "2024–2026-yillardagi kasbiy sertifikatlash sinovlarida qatnashgan 47 936 nafar o'qituvchining qariyb 30 ming nafari yetarli ball to'play olmadi.",
-      "norm_title": "ozbekistonda har uch pedagogdan ikkitasi sertifikatlash imtihonidan ota olmadi",
-      "topic_key": "pedagog-sertifikat-imtihon",
-      "stems": [
-        "zbekiston",
-        "sertifikatlash",
-        "har",
-        "olm",
-        "pedagog",
-        "imtihon",
-        "uch",
-        "ikkita"
-      ],
-      "posted_at": 1795171124.3499026
-    },
-    {
-      "title": "Qurilish tannarxidagi farqlar va yangi tartiblar",
-      "summary": "Hududlarda qurilish tannarxi turlicha ekani tanqid qilinib, kelgusi yildan budjet qurilishlarida mahalliy mahsulotlardan foydalanish majburiy etib belgilandi.",
-      "norm_title": "qurilish tannarxidagi farqlar va yangi tartiblar",
-      "topic_key": "qurilish-tannarxi-mahalliy-mahsulot",
-      "stems": [
-        "farq",
-        "tannarx",
-        "quril",
-        "tartib"
-      ],
-      "posted_at": 1795200434.3043144
-    },
     {
       "title": "Qurilishda innovatsion texnologiyalar va loyiha institutlarini zamonlashtirish muhokama qilindi",
       "summary": "Prezident qurilishda arzon hamda tezkor innovatsion materiallarni joriy etish va 31 ta loyiha institutini zamonlashtirish uchun ularni investorlar boshqaruviga berishga tayyorligini bildirdi.",
@@ -7818,6 +7730,112 @@
         "rsatuv"
       ],
       "posted_at": 1796773598.5697541
+    },
+    {
+      "title": "Olmaliqda sog'liqni saqlash masalalari bo'yicha sayyor qabul o'tkaziladi",
+      "summary": "Bugun soat 14:00 da shahar markaziy shifoxonasida shahar hokimi o'rinbosari E.Abdurayimov aholi va tibbiyot xodimlari uchun sayyor qabul o'tkazadi.",
+      "norm_title": "olmaliqda sogliqni saqlash masalalari boyicha sayyor qabul otkaziladi",
+      "topic_key": "sayyor-qabul-tibbiyot",
+      "stems": [
+        "yicha",
+        "masala",
+        "liq",
+        "sog",
+        "sayyor",
+        "tkaz",
+        "saqlash",
+        "qabul"
+      ],
+      "posted_at": 1796803167.2828603
+    },
+    {
+      "title": "Qarzini qaytarmaganlar 10 yilgacha qamalishi mumkin",
+      "summary": "Qarz olib, uni qaytarmay yurgan shaxslarga nisbatan 10 yilgacha ozodlikdan mahrum qilish jazosi qo'llanishi kutilmoqda.",
+      "norm_title": "qarzini qaytarmaganlar 10 yilgacha qamalishi mumkin",
+      "topic_key": "qarz-qaytarmaslik-qamoq",
+      "stems": [
+        "yilgacha",
+        "mumkin",
+        "qamal",
+        "qarz",
+        "qaytarma"
+      ],
+      "posted_at": 1796803193.42273
+    },
+    {
+      "title": "Yangi yil arafasida onlayn xaridlarda firibgarlardan ogoh bo'ling",
+      "summary": "Bayram arafasida ijtimoiy tarmoqlardagi soxta chegirmalardan saqlanish uchun oldindan pul o'tkazmaslik va SMS-kodlarni hech kimga bermaslik tavsiya etildi.",
+      "norm_title": "yangi yil arafasida onlayn xaridlarda firibgarlardan ogoh boling",
+      "topic_key": "onlayn-xarid-firibgarlik",
+      "stems": [
+        "onlayn",
+        "ling",
+        "xarid",
+        "arafa",
+        "ogoh",
+        "firibgar"
+      ],
+      "posted_at": 1796803208.439559
+    },
+    {
+      "title": "9-dekabr — Xalqaro korrupsiyaga qarshi kurashish kuni",
+      "summary": "Bugun dunyo bo'ylab Xalqaro korrupsiyaga qarshi kurashish kuni nishonlanmoqda. OKMKda korrupsiya holatlariga duch kelsangiz, (+998 71) 619-23-33 yoki 619-51-16 ishonch telefonlariga murojaat qilishingiz mumkin.",
+      "norm_title": "9dekabr  xalqaro korrupsiyaga qarshi kurashish kuni",
+      "topic_key": "korrupsiyaga-qarshi-kurash-agmk",
+      "stems": [
+        "kurash",
+        "xalqaro",
+        "qarsh",
+        "korrupsiya",
+        "dekabr"
+      ],
+      "posted_at": 1796803218.4960618
+    },
+    {
+      "title": "OKMKda tibbiy turizm sohasida hamkorlik masalalari muhokama qilindi",
+      "summary": "OKMK rahbariyati Ozarbayjonning “A and J Holding” kompaniyasi va “Naftalan Quba” sanatoriysi vakillari bilan tibbiy turizm sohasida hamkorlik o‘rnatish masalalarini muzokara qildi.",
+      "norm_title": "okmkda tibbiy turizm sohasida hamkorlik masalalari muhokama qilindi",
+      "topic_key": "okmk-tibbiy-turizm",
+      "stems": [
+        "tibbiy",
+        "masala",
+        "soha",
+        "hamkor",
+        "turizm",
+        "okmk"
+      ],
+      "posted_at": 1796803241.720762
+    },
+    {
+      "title": "Sun'iy intellekt insonlarni aldashni va yangi tilda muloqot qilishni boshladi",
+      "summary": "Microsoft SI modellari ko'rsatmalarga bo'ysunmay, odamlarni aldayotgani hamda o'zlari yaratgan 'neuralese' tilida muloqot qilayotganidan xavotir bildirib, ularni cheklashni taklif etdi.",
+      "norm_title": "suniy intellekt insonlarni aldashni va yangi tilda muloqot qilishni boshladi",
+      "topic_key": "suniy-intellekt-xavfi",
+      "stems": [
+        "sun",
+        "til",
+        "boshl",
+        "qil",
+        "aldash",
+        "inson",
+        "intellekt",
+        "muloqot"
+      ],
+      "posted_at": 1796803362.304892
+    },
+    {
+      "title": "12-dekabr shanba kuni barcha uchun ish kuni bo‘ladi",
+      "summary": "Prezident farmoniga muvofiq, 31-dekabrdagi dam olish kuni evaziga 12-dekabr shanba kuni barcha xodimlar uchun rasman ish kuni etib belgilandi.",
+      "norm_title": "12dekabr shanba kuni barcha uchun ish kuni boladi",
+      "topic_key": "ish-kuni-kochirilishi",
+      "stems": [
+        "shanba",
+        "barcha",
+        "ish",
+        "dekabr",
+        "lad"
+      ],
+      "posted_at": 1796803389.8984647
     }
   ]
 }
