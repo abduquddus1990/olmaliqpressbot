@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87197,
-    "ao_agmk": 50855,
-    "olmaliqshaharpressa": 13719,
-    "olmaliq": 44554
+    "olmaliqhayoti": 87217,
+    "ao_agmk": 50863,
+    "olmaliqshaharpressa": 13753,
+    "olmaliq": 44561
   },
   "processed_messages": {
     "olmaliqhayoti:84438": 1787677408.390513,
@@ -4842,86 +4842,34 @@
     "olmaliq:44543": 1796803370.7121098,
     "olmaliq:44544": 1796803382.4855466,
     "olmaliq:44553": 1796803389.8895352,
-    "olmaliq:44554": 1796803397.5646343
+    "olmaliq:44554": 1796803397.5646343,
+    "olmaliqhayoti:87198": 1796858021.979549,
+    "olmaliqhayoti:87202": 1796858021.9975233,
+    "olmaliqhayoti:87203": 1796858022.0152016,
+    "olmaliqhayoti:87204": 1796858022.0328076,
+    "olmaliqhayoti:87205": 1796858022.0504317,
+    "olmaliqhayoti:87206": 1796858048.4089584,
+    "olmaliqhayoti:87207": 1796858085.9554715,
+    "olmaliqhayoti:87208": 1796858089.475525,
+    "olmaliqhayoti:87209": 1796858107.2852917,
+    "olmaliqhayoti:87216": 1796858107.3035862,
+    "olmaliqhayoti:87217": 1796858142.3120546,
+    "ao_agmk:50856": 1796858145.7669897,
+    "ao_agmk:50858": 1796858150.919713,
+    "ao_agmk:50863": 1796858154.6948996,
+    "olmaliqshaharpressa:13731": 1796858167.5544748,
+    "olmaliqshaharpressa:13741": 1796858174.785831,
+    "olmaliqshaharpressa:13747": 1796858196.864403,
+    "olmaliqshaharpressa:13753": 1796858233.2426643,
+    "olmaliq:44555": 1796858236.7308247,
+    "olmaliq:44556": 1796858236.7495084,
+    "olmaliq:44557": 1796858236.767801,
+    "olmaliq:44558": 1796858240.2690895,
+    "olmaliq:44559": 1796858242.2830038,
+    "olmaliq:44560": 1796858256.3870282,
+    "olmaliq:44561": 1796858261.9708562
   },
   "posted_articles": [
-    {
-      "title": "Qurilishda innovatsion texnologiyalar va loyiha institutlarini zamonlashtirish muhokama qilindi",
-      "summary": "Prezident qurilishda arzon hamda tezkor innovatsion materiallarni joriy etish va 31 ta loyiha institutini zamonlashtirish uchun ularni investorlar boshqaruviga berishga tayyorligini bildirdi.",
-      "norm_title": "qurilishda innovatsion texnologiyalar va loyiha institutlarini zamonlashtirish muhokama qilindi",
-      "topic_key": "innovatsion-qurilish-materiallari",
-      "stems": [
-        "innovatsion",
-        "loyiha",
-        "quril",
-        "institut",
-        "zamonlash",
-        "texnologiya"
-      ],
-      "posted_at": 1795200478.1785097
-    },
-    {
-      "title": "Turizm sohasida xizmat sifatini oshirish ustuvor vazifa etib belgilandi",
-      "summary": "O‘zbekistonga yil boshidan beri 11,6 million sayyoh keldi va yil yakunigacha bu ko‘rsatkich 15 milliondan oshishi kutilmoqda. Prezident sayyohlar sonidan ko‘ra xizmat sifati va mamlakatda qolish muddatini uzaytirish muhimligini ta'kidladi.",
-      "norm_title": "turizm sohasida xizmat sifatini oshirish ustuvor vazifa etib belgilandi",
-      "topic_key": "turizmni-rivojlantirish-sifat",
-      "stems": [
-        "ustuvor",
-        "vazifa",
-        "oshir",
-        "belgilan",
-        "turizm",
-        "soha",
-        "xizmat",
-        "sifat",
-        "etib"
-      ],
-      "posted_at": 1795200485.1260602
-    },
-    {
-      "title": "Olmaliqda yosh oilalar uchun \"Oila maktabi\" o'quv kurslari o'tkazildi",
-      "summary": "Olmaliq shahrida 16 juftlik ishtirokida navbatdagi \"Oila maktabi\" mashg'ulotlari tashkil etilib, yoshlarga oilaviy hayot ko'nikmalari o'rgatildi.",
-      "norm_title": "olmaliqda yosh oilalar uchun oila maktabi oquv kurslari otkazildi",
-      "topic_key": "oila-maktabi-olmaliq",
-      "stems": [
-        "oila",
-        "yosh",
-        "maktab",
-        "quv",
-        "kurs",
-        "tkazil"
-      ],
-      "posted_at": 1795200496.5727177
-    },
-    {
-      "title": "Olmaliq hokimligi yoshlar yetakchilariga bosim o‘tkazilgani haqidagi xabarlarga munosabat bildirdi",
-      "summary": "Olmaliq shahrida yoshlar yetakchilariga ortiqcha bosim o‘tkazilmagani, ulardan faqat o‘z vazifalarini bajarish talab qilingani ma'lum qilindi. Shuningdek, matbuotga obuna masalasi ixtiyoriy ekanligi ta'kidlandi.",
-      "norm_title": "olmaliq hokimligi yoshlar yetakchilariga bosim otkazilgani haqidagi xabarlarga munosabat bildirdi",
-      "topic_key": "olmaliq-yoshlar-yetakchilari-munosabat",
-      "stems": [
-        "hokim",
-        "yosh",
-        "bosim",
-        "haq",
-        "yetakch",
-        "munosabat",
-        "bildir",
-        "tkazil"
-      ],
-      "posted_at": 1795200526.922809
-    },
-    {
-      "title": "Olmaliqlik nuroniy respublika tanlovida taqdirlandi",
-      "summary": "Farg'ona shahrida o'tkazilgan “Bir nuroniy o'n yoshga mas'ul” tanlovining respublika bosqichida Toshkent viloyati sharafini himoya qilgan olmaliqlik Saydinisa Begmatova \"Eng talabchan nuroniy\" nominatsiyasini qo'lga kiritdi.",
-      "norm_title": "olmaliqlik nuroniy respublika tanlovida taqdirlandi",
-      "topic_key": "bir-nuroniy-on-yoshga-masul",
-      "stems": [
-        "nuroniy",
-        "taqdirlan",
-        "tanlov"
-      ],
-      "posted_at": 1795245814.8190482
-    },
     {
       "title": "Olmaliqda keng ko‘lamli obodonlashtirish ishlari boshlandi",
       "summary": "AGMK tasarrufidagi hududlar va shahar ko‘chalarida sanitariya-tozalik, ko‘kalamzorlashtirish hamda daraxtlarni oqlash ishlari tashkil etildi. Tadbir 22-noyabr kuni ham davom etadi.",
@@ -7836,6 +7784,81 @@
         "lad"
       ],
       "posted_at": 1796803389.8984647
+    },
+    {
+      "title": "Mobil radarlar haqida ogohlantiruvchi belgilar o'rnatilmasligi mumkin",
+      "summary": "Vazirlar Mahkamasi qaroriga ko'ra, \"Radar\" yo'l belgisini o'rnatish majburiyati endi faqat statsionar radarlar uchun amal qiladi. Mobil radarlar joylashgan hududlarda ushbu belgini qo'yish talabi bekor qilindi.",
+      "norm_title": "mobil radarlar haqida ogohlantiruvchi belgilar ornatilmasligi mumkin",
+      "topic_key": "mobil-radar-belgisi",
+      "stems": [
+        "belg",
+        "mumkin",
+        "ogohlantiruvch",
+        "mobil",
+        "radar",
+        "rnatilmas"
+      ],
+      "posted_at": 1796858085.9649112
+    },
+    {
+      "title": "Olmaliq shahridagi ob-havo, namoz vaqtlari va valyuta kurslari",
+      "summary": "Olmaliqda kunduzi havo harorati +10°C, kechasi +3°C bo'lib, yog'ingarchilik ehtimoli 74% ni tashkil etadi. Dollar kursi 12121.40 so'mga teng.",
+      "norm_title": "olmaliq shahridagi obhavo namoz vaqtlari va valyuta kurslari",
+      "topic_key": "ob-havo-vaqtlar-valyuta",
+      "stems": [
+        "havo",
+        "valyuta",
+        "shahr",
+        "kurs",
+        "namoz",
+        "vaqt"
+      ],
+      "posted_at": 1796858142.3213975
+    },
+    {
+      "title": "Olmaliqda noqonuniy qurilma buzib tashlandi",
+      "summary": "MIB Olmaliq shahar bo'limi ijro harakatlari davomida “YUNOST” MChJga tegishli 0.48 gektar yerdagi noqonuniy qurilmani majburiy tartibda buzdirib, yer maydonini dastlabki holatiga qaytardi.",
+      "norm_title": "olmaliqda noqonuniy qurilma buzib tashlandi",
+      "topic_key": "mib-olmaliq-noqonuniy-qurilma",
+      "stems": [
+        "noqonuniy",
+        "qurilma",
+        "buzib",
+        "tashlan"
+      ],
+      "posted_at": 1796858174.795313
+    },
+    {
+      "title": "Tibbiyot xodimlarini qo'llab-quvvatlash va xizmatlarni takomillashtirish chora-ko'rildi",
+      "summary": "Prezident Shavkat Mirziyoyev narkologiya va psixiatriya xizmatini takomillashtirish hamda tibbiyot xodimlarini qo'llab-quvvatlashga oid taqdimot bilan tanishdi.",
+      "norm_title": "tibbiyot xodimlarini qollabquvvatlash va xizmatlarni takomillashtirish chorakorildi",
+      "topic_key": "tibbiyot-xodimlari-prezident",
+      "stems": [
+        "quvvatlash",
+        "takomillash",
+        "xodim",
+        "xizmat",
+        "ril",
+        "tibbiyot",
+        "llab",
+        "chora"
+      ],
+      "posted_at": 1796858233.2519014
+    },
+    {
+      "title": "O‘zbekistonda kambag‘allik umuman yo‘qotilgani ma’lum qilindi",
+      "summary": "Bosh vazir o‘rinbosari Jamshid Qo‘chqorov ilgari 35 foizni tashkil etgan kambag‘allik darajasi bugungi kunda mamlakatda umuman yo‘qotilganini ta’kidladi.",
+      "norm_title": "ozbekistonda kambagallik umuman yoqotilgani malum qilindi",
+      "topic_key": "kambagallik-yoqotilishi",
+      "stems": [
+        "lum",
+        "qotil",
+        "zbekiston",
+        "umuman",
+        "allik",
+        "kambag"
+      ],
+      "posted_at": 1796858256.3965204
     }
   ]
 }
