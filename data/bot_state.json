@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87217,
-    "ao_agmk": 50863,
-    "olmaliqshaharpressa": 13753,
-    "olmaliq": 44561
+    "olmaliqhayoti": 87253,
+    "ao_agmk": 50874,
+    "olmaliqshaharpressa": 13774,
+    "olmaliq": 44580
   },
   "processed_messages": {
     "olmaliqhayoti:84438": 1787677408.390513,
@@ -4867,106 +4867,36 @@
     "olmaliq:44558": 1796858240.2690895,
     "olmaliq:44559": 1796858242.2830038,
     "olmaliq:44560": 1796858256.3870282,
-    "olmaliq:44561": 1796858261.9708562
+    "olmaliq:44561": 1796858261.9708562,
+    "olmaliqhayoti:87222": 1796901453.8053894,
+    "olmaliqhayoti:87232": 1796901453.8194404,
+    "olmaliqhayoti:87238": 1796901463.1424305,
+    "olmaliqhayoti:87244": 1796901470.267081,
+    "olmaliqhayoti:87246": 1796901479.6802835,
+    "olmaliqhayoti:87247": 1796901479.707651,
+    "olmaliqhayoti:87248": 1796901486.1559348,
+    "olmaliqhayoti:87249": 1796901492.8479705,
+    "olmaliqhayoti:87250": 1796901498.5698698,
+    "olmaliqhayoti:87251": 1796901501.591534,
+    "olmaliqhayoti:87252": 1796901501.6059453,
+    "olmaliqhayoti:87253": 1796901505.673211,
+    "ao_agmk:50864": 1796901513.2495751,
+    "ao_agmk:50865": 1796901522.1379645,
+    "ao_agmk:50866": 1796901540.2769957,
+    "ao_agmk:50867": 1796901555.7985072,
+    "ao_agmk:50873": 1796901559.401965,
+    "ao_agmk:50874": 1796901588.1719017,
+    "olmaliqshaharpressa:13758": 1796901600.7302892,
+    "olmaliqshaharpressa:13765": 1796901606.7785144,
+    "olmaliqshaharpressa:13766": 1796901618.058535,
+    "olmaliqshaharpressa:13774": 1796901623.9114416,
+    "olmaliq:44562": 1796901629.878568,
+    "olmaliq:44563": 1796901640.4567914,
+    "olmaliq:44570": 1796901643.331372,
+    "olmaliq:44571": 1796901654.8359365,
+    "olmaliq:44580": 1796901663.7210033
   },
   "posted_articles": [
-    {
-      "title": "Olmaliqda keng ko‘lamli obodonlashtirish ishlari boshlandi",
-      "summary": "AGMK tasarrufidagi hududlar va shahar ko‘chalarida sanitariya-tozalik, ko‘kalamzorlashtirish hamda daraxtlarni oqlash ishlari tashkil etildi. Tadbir 22-noyabr kuni ham davom etadi.",
-      "norm_title": "olmaliqda keng kolamli obodonlashtirish ishlari boshlandi",
-      "topic_key": "agmk-obodonlashtirish-ishlari",
-      "stems": [
-        "ish",
-        "keng",
-        "laml",
-        "obodonlash"
-      ],
-      "posted_at": 1795245862.2971916
-    },
-    {
-      "title": "Moddiy yordam xabarnomalari tarqatilmoqda",
-      "summary": "Toshkent viloyatida ijtimoiy xodimlar fuqarolarga bir martalik moddiy yordam xabarnomalari va kompensatsiya flayerlarini tarqatishni boshladi.",
-      "norm_title": "moddiy yordam xabarnomalari tarqatilmoqda",
-      "topic_key": "moddiy-yordam-xabarnoma",
-      "stems": [
-        "yordam",
-        "xabarnoma",
-        "moddiy",
-        "tarqat"
-      ],
-      "posted_at": 1795245868.7801764
-    },
-    {
-      "title": "Inklyuziv sinf o‘quvchilari ustozlarni tabrikladi",
-      "summary": "Olmaliqdagi 13-maktabning inklyuziv ta'lim yo'nalishi o'quvchilari ustozlarga maxsus emblemalar sovg'a qilib, o'z minnatdorliklarini bildirdilar.",
-      "norm_title": "inklyuziv sinf oquvchilari ustozlarni tabrikladi",
-      "topic_key": "13-maktab-ustozlar-tabrigi",
-      "stems": [
-        "ustoz",
-        "tabrikl",
-        "quvch",
-        "inklyuziv",
-        "sinf"
-      ],
-      "posted_at": 1795245932.6303494
-    },
-    {
-      "title": "Toshkent viloyatida Vaziyatlar markazlari tashkil etilmoqda",
-      "summary": "Toshkent viloyatining barcha tuman va shahar hokimliklari binolarida tezkor boshqaruvni ta'minlash uchun 'Vaziyatlar markazi' tashkil etilmoqda.",
-      "norm_title": "toshkent viloyatida vaziyatlar markazlari tashkil etilmoqda",
-      "topic_key": "toshkent-viloyati-vaziyatlar-markazi",
-      "stems": [
-        "tashkil",
-        "markaz",
-        "etil",
-        "vaziyat"
-      ],
-      "posted_at": 1795274862.6806135
-    },
-    {
-      "title": "OKMK TVda korrupsiyaga qarshi ko'rsatuv namoyish etiladi",
-      "summary": "OKMK TV telekanalida Xalqaro korrupsiyaga qarshi kurashish kuniga bag'ishlangan \"Korrupsiya – taraqqiyot kushandasi\" nomli ko'rsatuv efirga uzatiladi.",
-      "norm_title": "okmk tvda korrupsiyaga qarshi korsatuv namoyish etiladi",
-      "topic_key": "okmk-tv-korrupsiya-korsatuv",
-      "stems": [
-        "okmk",
-        "namoy",
-        "qarsh",
-        "rsatuv",
-        "tvda",
-        "korrupsiya"
-      ],
-      "posted_at": 1795274887.354311
-    },
-    {
-      "title": "Olmaliqlik yosh sportchilar IIB boshlig'i bilan uchrashdi",
-      "summary": "Pankration va grappling bo'yicha O'zbekiston kubogida sovrinli o'rinlarni qo'lga kiritgan olmaliqlik yosh sportchilar shahar IIB boshlig'i Polkovnik Sherzod Shermatov bilan uchrashdi.",
-      "norm_title": "olmaliqlik yosh sportchilar iib boshligi bilan uchrashdi",
-      "topic_key": "sportchilar-iib-boshligi-uchrashuv",
-      "stems": [
-        "sportch",
-        "boshlig",
-        "iib",
-        "yosh",
-        "uchrash"
-      ],
-      "posted_at": 1795274923.5908325
-    },
-    {
-      "title": "22-noyabr uchun ob-havo, namoz vaqtlari va valyuta kurslari",
-      "summary": "Bugun Olmaliqda havo harorati kunduzi +20°C bo'ladi, yog'ingarchilik kutilmaydi. AQSh dollarining rasmiy kursi 12 004,48 so'mni tashkil etmoqda.",
-      "norm_title": "22noyabr uchun obhavo namoz vaqtlari va valyuta kurslari",
-      "topic_key": "ob-havo-namoz-valyuta",
-      "stems": [
-        "havo",
-        "kurs",
-        "namoz",
-        "vaqt",
-        "valyuta",
-        "noyabr"
-      ],
-      "posted_at": 1795294750.0177226
-    },
     {
       "title": "Kimyogar mahallasida fuqarolar qabuli o'tkazildi",
       "summary": "Olmaliq shahar hokimining birinchi o'rinbosari Sh. Begiyev Kimyogar mahallasida fuqarolar qabulini o'tkazdi. Muloqotda aholining bandlik, ijtimoiy va kommunal masalalar bo'yicha murojaatlari tinglanib, mas'ullarga ijro uchun topshirildi.",
@@ -7859,6 +7789,109 @@
         "kambag"
       ],
       "posted_at": 1796858256.3965204
+    },
+    {
+      "title": "Olmaliqlik o'quvchi viloyat olimpiadasida 3-o'rinni egalladi",
+      "summary": "Olmaliq shahridagi «Buxoro maktabi» 10-sinf o'quvchisi Abbos Anvarov «Davlat va huquq asoslari» fanidan viloyat olimpiadasida 95 ball bilan 3-o'rinni qo'lga kiritdi.",
+      "norm_title": "olmaliqlik oquvchi viloyat olimpiadasida 3orinni egalladi",
+      "topic_key": "olimpiada-yutugi-buxoro-maktabi",
+      "stems": [
+        "egall",
+        "rin",
+        "quvch",
+        "olimpia"
+      ],
+      "posted_at": 1796901470.2749643
+    },
+    {
+      "title": "2029-yilda dollar kursi 14 ming so'mga yetishi kutilmoqda",
+      "summary": "Yevroosiyo taraqqiyot banki prognoziga ko'ra, O'zbekistonda dollar kursi 2027-yilda 12 500 so'm, 2029-yilga kelib esa 14 000 so'mga yetishi kutilmoqda.",
+      "norm_title": "2029yilda dollar kursi 14 ming somga yetishi kutilmoqda",
+      "topic_key": "dollar-kursi-prognozi",
+      "stems": [
+        "2029",
+        "kut",
+        "mga",
+        "yet",
+        "kur",
+        "dol",
+        "ming"
+      ],
+      "posted_at": 1796901486.163224
+    },
+    {
+      "title": "Yangi uy topshirish muddati kechiksa, quruvchilar javobgar bo'ladi",
+      "summary": "Senatorlar qurilishda eskrou tizimiga oid qonunni ma'qulladi. Endi obyektni topshirish 3 oydan ortiq kechiksa, quruvchi qonun oldida javob beradi.",
+      "norm_title": "yangi uy topshirish muddati kechiksa quruvchilar javobgar boladi",
+      "topic_key": "qurilish-eskrou-qonun",
+      "stems": [
+        "kechiksa",
+        "quruvch",
+        "lad",
+        "javobgar",
+        "topshir",
+        "muddat"
+      ],
+      "posted_at": 1796901498.5770917
+    },
+    {
+      "title": "10-dekabr – O'zbekiston Respublikasi Davlat madhiyasi qabul qilingan kun",
+      "summary": "1992-yil 10-dekabr kuni Mutal Burxonov musiqasi hamda Abdulla Oripov she'ri asosida yaratilgan O'zbekiston Respublikasi Davlat madhiyasi qabul qilingan.",
+      "norm_title": "10dekabr  ozbekiston respublikasi davlat madhiyasi qabul qilingan kun",
+      "topic_key": "davlat-madhiyasi-kuni",
+      "stems": [
+        "davlat",
+        "kun",
+        "respubl",
+        "madhiya",
+        "qabul",
+        "zbekiston",
+        "dekabr"
+      ],
+      "posted_at": 1796901513.2574818
+    },
+    {
+      "title": "AGMKda mahalliylashtirish dasturi natijalari ma'lum qilindi",
+      "summary": "Olmaliq KMKda ishlab chiqarishni mahalliylashtirish, import qaramligini kamaytirish va sanoat kooperatsiyasini rivojlantirish bo'yicha amalga oshirilgan ishlar sarhisob qilindi.",
+      "norm_title": "agmkda mahalliylashtirish dasturi natijalari malum qilindi",
+      "topic_key": "agmk-mahalliylashtirish-dasturi",
+      "stems": [
+        "dastur",
+        "lum",
+        "agmk",
+        "natija",
+        "mahalliylash"
+      ],
+      "posted_at": 1796901522.1452885
+    },
+    {
+      "title": "Olmaliqda beg'araz qon topshirish aksiyasi o'tkazildi",
+      "summary": "AGMK Yoshlar ittifoqi va Xotin-qizlar kengashi tashabbusi bilan o'tkazilgan aksiyada 60 dan ortiq ko'ngillilardan qariyb 30 litr qon yig'ildi.",
+      "norm_title": "olmaliqda begaraz qon topshirish aksiyasi otkazildi",
+      "topic_key": "agmk-donorlik-aksiya",
+      "stems": [
+        "qon",
+        "araz",
+        "beg",
+        "aksiya",
+        "tkazil",
+        "topshir"
+      ],
+      "posted_at": 1796901588.1791823
+    },
+    {
+      "title": "Ko'ngil aynishini dorilarsiz to'xtatish usuli",
+      "summary": "Bilakdagi Nay-Guan nuqtasini 2-3 daqiqa davomida massaj qilish ko'ngil aynishi hissini dorilarsiz qoldirishga yordam beradi.",
+      "norm_title": "kongil aynishini dorilarsiz toxtatish usuli",
+      "topic_key": "kongil-aynishini-qoldirish",
+      "stems": [
+        "usul",
+        "ngil",
+        "ayn",
+        "xtat",
+        "dorilarsiz"
+      ],
+      "posted_at": 1796901663.728243
     }
   ]
 }
