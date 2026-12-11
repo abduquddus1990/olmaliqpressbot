@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87253,
-    "ao_agmk": 50874,
-    "olmaliqshaharpressa": 13774,
-    "olmaliq": 44580
+    "olmaliqhayoti": 87275,
+    "ao_agmk": 50892,
+    "olmaliqshaharpressa": 13800,
+    "olmaliq": 44595
   },
   "processed_messages": {
     "olmaliqhayoti:84438": 1787677408.390513,
@@ -4894,99 +4894,48 @@
     "olmaliq:44563": 1796901640.4567914,
     "olmaliq:44570": 1796901643.331372,
     "olmaliq:44571": 1796901654.8359365,
-    "olmaliq:44580": 1796901663.7210033
+    "olmaliq:44580": 1796901663.7210033,
+    "olmaliqhayoti:87254": 1796963315.758973,
+    "olmaliqhayoti:87257": 1796963315.7758446,
+    "olmaliqhayoti:87258": 1796963315.7926278,
+    "olmaliqhayoti:87259": 1796963315.8093174,
+    "olmaliqhayoti:87260": 1796963315.8259022,
+    "olmaliqhayoti:87261": 1796963315.8425355,
+    "olmaliqhayoti:87262": 1796963315.8590243,
+    "olmaliqhayoti:87263": 1796963315.8755832,
+    "olmaliqhayoti:87264": 1796963315.892181,
+    "olmaliqhayoti:87265": 1796963322.4890919,
+    "olmaliqhayoti:87266": 1796963334.5870569,
+    "olmaliqhayoti:87271": 1796963341.113895,
+    "olmaliqhayoti:87272": 1796963347.669701,
+    "olmaliqhayoti:87273": 1796963358.3294022,
+    "olmaliqhayoti:87274": 1796963367.1785722,
+    "olmaliqhayoti:87275": 1796963369.460553,
+    "ao_agmk:50877": 1796963370.0472326,
+    "ao_agmk:50887": 1796963370.0643828,
+    "ao_agmk:50888": 1796963370.0810285,
+    "ao_agmk:50889": 1796963374.871135,
+    "ao_agmk:50890": 1796963377.6095612,
+    "ao_agmk:50891": 1796963380.1983643,
+    "ao_agmk:50892": 1796963382.729692,
+    "olmaliqshaharpressa:13775": 1796963383.3672395,
+    "olmaliqshaharpressa:13776": 1796963383.384105,
+    "olmaliqshaharpressa:13777": 1796963383.4005604,
+    "olmaliqshaharpressa:13787": 1796963383.4169161,
+    "olmaliqshaharpressa:13792": 1796963383.4333327,
+    "olmaliqshaharpressa:13797": 1796963383.4495895,
+    "olmaliqshaharpressa:13798": 1796963385.897125,
+    "olmaliqshaharpressa:13799": 1796963389.2860622,
+    "olmaliqshaharpressa:13800": 1796963391.8097517,
+    "olmaliq:44581": 1796963392.404248,
+    "olmaliq:44582": 1796963392.4211197,
+    "olmaliq:44583": 1796963400.8778503,
+    "olmaliq:44592": 1796963406.9471114,
+    "olmaliq:44593": 1796963414.0198836,
+    "olmaliq:44594": 1796963419.2010295,
+    "olmaliq:44595": 1796963434.1056955
   },
   "posted_articles": [
-    {
-      "title": "Kimyogar mahallasida fuqarolar qabuli o'tkazildi",
-      "summary": "Olmaliq shahar hokimining birinchi o'rinbosari Sh. Begiyev Kimyogar mahallasida fuqarolar qabulini o'tkazdi. Muloqotda aholining bandlik, ijtimoiy va kommunal masalalar bo'yicha murojaatlari tinglanib, mas'ullarga ijro uchun topshirildi.",
-      "norm_title": "kimyogar mahallasida fuqarolar qabuli otkazildi",
-      "topic_key": "kimyogar-mahalla-qabuli",
-      "stems": [
-        "qabul",
-        "tkazil",
-        "kimyogar",
-        "mahalla",
-        "fuqaro"
-      ],
-      "posted_at": 1795294765.1169238
-    },
-    {
-      "title": "Olmaliqda 5000 qadam yurish marafoni o‘tkazildi",
-      "summary": "14-noyabr — Butunjahon qandli diabetga qarshi kurashish kuni munosabati bilan Olmaliqda 500 nafarga yaqin aholi ishtirokida yurish marafoni va badantarbiya mashg‘ulotlari bo‘lib o‘tdi.",
-      "norm_title": "olmaliqda 5000 qadam yurish marafoni otkazildi",
-      "topic_key": "olmaliq-yurish-marafoni",
-      "stems": [
-        "5000",
-        "tkazil",
-        "marafo",
-        "qadam",
-        "yur"
-      ],
-      "posted_at": 1795294773.2947254
-    },
-    {
-      "title": "Birinchi sinflar 2027-yildan yangi alifboda o'qishni boshlaydi",
-      "summary": "2027/2028-o'quv yilidan 1-sinf o'quvchilari yangi alifboda o'qishni boshlaydi va darsliklar 2031-yilgacha bosqichma-bosqich joriy etiladi. Katta sinflar uchun 2028-yil 1-avgustgacha imlo xatolarini baholashda yengilliklar taklif etilmoqda.",
-      "norm_title": "birinchi sinflar 2027yildan yangi alifboda oqishni boshlaydi",
-      "topic_key": "yangi-alifbo-maktab",
-      "stems": [
-        "birinch",
-        "alifbo",
-        "sinf",
-        "2027",
-        "boshla",
-        "qish"
-      ],
-      "posted_at": 1795294783.4871058
-    },
-    {
-      "title": "O'zbekistonning 4 ta eng kuchli maxsus bo'linmasi haqida",
-      "summary": "Mudofaa vazirligi, Milliy gvardiya, DXX va IIVning maxsus bo'linmalari vazifalari hamda ularning yuqori tayyorgarlik darajasi haqida ma'lumot berildi.",
-      "norm_title": "ozbekistonning 4 ta eng kuchli maxsus bolinmasi haqida",
-      "topic_key": "maxsus-kuchlar-haqida",
-      "stems": [
-        "linma",
-        "eng",
-        "kuchl",
-        "maxsus",
-        "zbekiston"
-      ],
-      "posted_at": 1795334134.483023
-    },
-    {
-      "title": "Janubiy Koreyada 10 yil ichida ilk bor vabo aniqlandi",
-      "summary": "Mamlakatda 10 yildan beri birinchi marta vabo kasalligi qayd etildi. Changvon shahridagi shifoxonaga murojaat qilgan bemor tuzalib chiqqan, shifokorlar infeksiya manbasini aniqlamoqda.",
-      "norm_title": "janubiy koreyada 10 yil ichida ilk bor vabo aniqlandi",
-      "topic_key": "janubiy-koreya-vabo",
-      "stems": [
-        "vabo",
-        "janubiy",
-        "koreya",
-        "ich",
-        "ilk",
-        "aniqlan",
-        "bor"
-      ],
-      "posted_at": 1795334190.4952497
-    },
-    {
-      "title": "Saida Mirziyoyeva \"USS George Washington\" aviatashuvchi kemasida bo'ldi",
-      "summary": "Prezident Administratsiyasi rahbari Saida Mirziyoyeva AQShning maxsus vakili Serjiofor bilan birgalikda Hindiston sohillari yaqinidagi \"USS George Washington\" aviatashuvchi kemasi bortiga chiqib, uning texnologiyalari bilan tanishdi.",
-      "norm_title": "saida mirziyoyeva uss george washington aviatashuvchi kemasida boldi",
-      "topic_key": "saida-mirziyoyeva-aviatashuvchi-kema",
-      "stems": [
-        "sai",
-        "washington",
-        "mirziyoyeva",
-        "aviatashuvch",
-        "ldi",
-        "uss",
-        "george",
-        "kema"
-      ],
-      "posted_at": 1795362634.7518284
-    },
     {
       "title": "OKMK O‘zbekiston kubogi yarim finalida Navbahor bilan o‘ynaydi",
       "summary": "24-noyabr kuni Toshkentning 'Lokomotiv' stadionida OKMK va Namanganning 'Navbahor' jamoalari O‘zbekiston kubogi finali yo‘llanmasi uchun maydonga tushadi.",
@@ -7892,6 +7841,93 @@
         "dorilarsiz"
       ],
       "posted_at": 1796901663.728243
+    },
+    {
+      "title": "O'zbekistonda mehmonxonalar uchun 50% gacha chegirmalar e'lon qilindi",
+      "summary": "15-dekabrdan 28-fevralgacha o'tkaziladigan \"Qishki mehmondostlik\" aksiyasi doirasida mehmonxona narxlariga 30% dan 50% gacha chegirmalar beriladi.",
+      "norm_title": "ozbekistonda mehmonxonalar uchun 50 gacha chegirmalar elon qilindi",
+      "topic_key": "qishki-mehmondostlik-chegirma",
+      "stems": [
+        "zbekiston",
+        "mehmonxona",
+        "chegirma",
+        "gacha",
+        "lon"
+      ],
+      "posted_at": 1796963334.5968394
+    },
+    {
+      "title": "Olmaliq hokimligi xorijdagi yoshlar bilan onlayn muloqot o'tkazdi",
+      "summary": "Turkiya, Koreya, Rossiya va boshqa davlatlarda o'qiyotgan hamda ishlayotgan olmaliqlik yoshlar bilan onlayn uchrashuv bo'lib o'tdi. Unda yoshlarning muammolari, takliflari tinglanib, amaliy yordam ko'rsatish masalalari muhokama qilindi.",
+      "norm_title": "olmaliq hokimligi xorijdagi yoshlar bilan onlayn muloqot otkazdi",
+      "topic_key": "olmaliq-hokimligi-xorijiy-yoshlar",
+      "stems": [
+        "yosh",
+        "hokim",
+        "muloqot",
+        "xorij",
+        "onlayn",
+        "tkaz"
+      ],
+      "posted_at": 1796963341.1240451
+    },
+    {
+      "title": "Javohir Sindarov shaxmat bo'yicha jahon chempioni bo'ldi",
+      "summary": "21 yoshli o'zbekistonlik shaxmatchi Javohir Sindarov hindistonlik Gukeshni mag'lub etib, mutlaq jahon chempioni unvonini qo'lga kiritdi va 1 450 000 dollar mukofot jamg'armasiga ega chiqdi.",
+      "norm_title": "javohir sindarov shaxmat boyicha jahon chempioni boldi",
+      "topic_key": "javohir-sindarov-jahon-chempioni",
+      "stems": [
+        "javohir",
+        "jahon",
+        "chempio",
+        "sindarov",
+        "ldi",
+        "yicha",
+        "shaxmat"
+      ],
+      "posted_at": 1796963347.6794207
+    },
+    {
+      "title": "Shahmat toji O'zbekistonga kelmoqda",
+      "summary": "Nufuzli shahmat toji mamlakatimizga olib kelinmoqda.",
+      "norm_title": "shahmat toji ozbekistonga kelmoqda",
+      "topic_key": "shahmat-toji-ozbekiston",
+      "stems": [
+        "zbekiston",
+        "toj",
+        "shahmat",
+        "kel"
+      ],
+      "posted_at": 1796963358.3385735
+    },
+    {
+      "title": "Chimyon ilk qorga burkandi",
+      "summary": "Bugun Chimyon tog'lariga ilk qor yog'ib, go'zal qishki manzara hosil qildi.",
+      "norm_title": "chimyon ilk qorga burkandi",
+      "topic_key": "chimyon-ilk-qor",
+      "stems": [
+        "qor",
+        "chimyon",
+        "ilk",
+        "bur"
+      ],
+      "posted_at": 1796963406.9569683
+    },
+    {
+      "title": "Tish og'rig'ini uy sharoitida qanday qoldirish mumkin",
+      "summary": "1 stakan issiq suvga 1 choy qoshiq soda, bir chimdim tuz va bir necha tomchi yod qo'shib tayyorlangan eritma bilan og'izni chaying.",
+      "norm_title": "tish ogrigini uy sharoitida qanday qoldirish mumkin",
+      "topic_key": "tish-ogrigi-usuli",
+      "stems": [
+        "mumkin",
+        "qanday",
+        "tish",
+        "rig",
+        "qoldir",
+        "sharoit",
+        "ini"
+      ],
+      "posted_at": 1796963419.2100182
     }
   ]
 }
