@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87275,
-    "ao_agmk": 50892,
-    "olmaliqshaharpressa": 13800,
-    "olmaliq": 44595
+    "olmaliqhayoti": 87299,
+    "ao_agmk": 50910,
+    "olmaliqshaharpressa": 13818,
+    "olmaliq": 44611
   },
   "processed_messages": {
     "olmaliqhayoti:84438": 1787677408.390513,
@@ -4933,179 +4933,44 @@
     "olmaliq:44592": 1796963406.9471114,
     "olmaliq:44593": 1796963414.0198836,
     "olmaliq:44594": 1796963419.2010295,
-    "olmaliq:44595": 1796963434.1056955
+    "olmaliq:44595": 1796963434.1056955,
+    "olmaliqhayoti:87280": 1797023650.805072,
+    "olmaliqhayoti:87281": 1797023650.8214788,
+    "olmaliqhayoti:87282": 1797023650.8375607,
+    "olmaliqhayoti:87283": 1797023650.8531802,
+    "olmaliqhayoti:87285": 1797023670.1967206,
+    "olmaliqhayoti:87286": 1797023692.4562674,
+    "olmaliqhayoti:87287": 1797023700.779758,
+    "olmaliqhayoti:87292": 1797023705.3452992,
+    "olmaliqhayoti:87293": 1797023719.8944333,
+    "olmaliqhayoti:87294": 1797023725.8945785,
+    "olmaliqhayoti:87295": 1797023725.911299,
+    "olmaliqhayoti:87296": 1797023733.6444042,
+    "olmaliqhayoti:87297": 1797023738.6946323,
+    "olmaliqhayoti:87299": 1797023745.2794218,
+    "ao_agmk:50893": 1797023745.7501335,
+    "ao_agmk:50897": 1797023745.766779,
+    "ao_agmk:50901": 1797023745.7832708,
+    "ao_agmk:50904": 1797023752.9327831,
+    "ao_agmk:50907": 1797023761.141785,
+    "ao_agmk:50908": 1797023768.725637,
+    "ao_agmk:50909": 1797023774.3703365,
+    "ao_agmk:50910": 1797023787.400633,
+    "olmaliqshaharpressa:13801": 1797023790.9381497,
+    "olmaliqshaharpressa:13802": 1797023790.9543378,
+    "olmaliqshaharpressa:13803": 1797023797.8438218,
+    "olmaliqshaharpressa:13807": 1797023806.135382,
+    "olmaliqshaharpressa:13808": 1797023820.2453508,
+    "olmaliqshaharpressa:13818": 1797023827.6018007,
+    "olmaliq:44597": 1797023831.0646362,
+    "olmaliq:44598": 1797023831.0811613,
+    "olmaliq:44599": 1797023836.1995413,
+    "olmaliq:44600": 1797023839.2246046,
+    "olmaliq:44601": 1797023847.6487732,
+    "olmaliq:44610": 1797023851.2168674,
+    "olmaliq:44611": 1797023856.2132018
   },
   "posted_articles": [
-    {
-      "title": "OKMK O‘zbekiston kubogi yarim finalida Navbahor bilan o‘ynaydi",
-      "summary": "24-noyabr kuni Toshkentning 'Lokomotiv' stadionida OKMK va Namanganning 'Navbahor' jamoalari O‘zbekiston kubogi finali yo‘llanmasi uchun maydonga tushadi.",
-      "norm_title": "okmk ozbekiston kubogi yarim finalida navbahor bilan oynaydi",
-      "topic_key": "okmk-navbahor-kubok",
-      "stems": [
-        "kubog",
-        "zbekiston",
-        "final",
-        "yarim",
-        "navbahor",
-        "okmk",
-        "yna"
-      ],
-      "posted_at": 1795362660.965988
-    },
-    {
-      "title": "Olmaliq shahar bolalar shifoxonasidagi holat yuzasidan rasmiy munosabat bildirildi",
-      "summary": "Shifoxonaning isitish tizimidagi nosozlik tufayli suv sizib chiqishi tezkorlik bilan bartaraf etildi. Shuningdek, yaqin kunlarda binoda dezinfeksiya tadbirlari qayta o'tkazilishi belgilandi.",
-      "norm_title": "olmaliq shahar bolalar shifoxonasidagi holat yuzasidan rasmiy munosabat bildirildi",
-      "topic_key": "olmaliq-bolalar-shifoxonasi-holati",
-      "stems": [
-        "bola",
-        "bildiril",
-        "munosabat",
-        "rasmiy",
-        "shifoxona",
-        "yuza",
-        "holat"
-      ],
-      "posted_at": 1795362795.0161042
-    },
-    {
-      "title": "Olmaliq shahar IIB xodimlari \"Yashil makon\" aksiyasida qatnashdi",
-      "summary": "\"Yashil makon\" umummilliy loyihasi doirasida Olmaliq shahar IIB binosi hududiga 300 tupdan ortiq mevali va manzarali daraxt ko'chatlari ekildi.",
-      "norm_title": "olmaliq shahar iib xodimlari yashil makon aksiyasida qatnashdi",
-      "topic_key": "yashil-makon-olmaliq-iib",
-      "stems": [
-        "xodim",
-        "iib",
-        "qatnash",
-        "aksiya",
-        "makon",
-        "yashil"
-      ],
-      "posted_at": 1795362845.2512298
-    },
-    {
-      "title": "Ertaga O'zbekistonda havo harorati +30 darajagacha ko'tarilishi kutilmoqda",
-      "summary": "23-noyabr kuni mamlakatimizda mavsumga xos bo'lmagan g'ayrioddiy issiq ob-havo kuzatilib, havo harorati +30 darajagacha ko'tariladi.",
-      "norm_title": "ertaga ozbekistonda havo harorati 30 darajagacha kotarilishi kutilmoqda",
-      "topic_key": "ob-havo-issiq-harorat",
-      "stems": [
-        "kut",
-        "havo",
-        "zbekiston",
-        "erta",
-        "darajagacha",
-        "tar",
-        "harorat"
-      ],
-      "posted_at": 1795362875.3860974
-    },
-    {
-      "title": "Olmaliqda \"Yashil makon\" loyihasi doirasida ko'chat ekish tadbiri o'tkazildi",
-      "summary": "Olmaliq shahrining \"Abdulla Qahhor\" MFY hududida \"Dolzarb 40 kunlik\" doirasida shahar rahbarlari hamda jamoatchilik vakillari ishtirokida ommaviy ko'chat ekish tadbiri bo'lib o'tdi.",
-      "norm_title": "olmaliqda yashil makon loyihasi doirasida kochat ekish tadbiri otkazildi",
-      "topic_key": "yashil-makon-olmaliq",
-      "stems": [
-        "chat",
-        "tkazil",
-        "ekish",
-        "yashil",
-        "doira",
-        "tadbir",
-        "loyiha",
-        "makon"
-      ],
-      "posted_at": 1795427563.476837
-    },
-    {
-      "title": "Soliq qo'mitasi keshbek foydalanuvchilarini firibgarlardan ogohlantirdi",
-      "summary": "Telegram'da Soliq qo'mitasi nomidan soxta bot va ilovalar yaratilib, keshbek cheklarini sotish kabi firibgarliklar amalga oshirilmoqda. Fuqarolardan bunday shubhali manbalarga ishonmaslik so'raladi.",
-      "norm_title": "soliq qomitasi keshbek foydalanuvchilarini firibgarlardan ogohlantirdi",
-      "topic_key": "soliq-keshbek-firibgarlik",
-      "stems": [
-        "firibgar",
-        "keshbek",
-        "mita",
-        "ogohlantir",
-        "soliq",
-        "foydalanuvch"
-      ],
-      "posted_at": 1795427595.7429671
-    },
-    {
-      "title": "Xitoyda qanotsiz uchuvchi avtomobil sinovdan o'tkazildi",
-      "summary": "Havoda 150 km/s va yerda 80 km/s tezlikda harakatlanuvchi ushbu transport vositasi 3 km balandlikda 300 km masofagacha uchish imkoniyatiga ega.",
-      "norm_title": "xitoyda qanotsiz uchuvchi avtomobil sinovdan otkazildi",
-      "topic_key": "uchuvchi-avtomobil-sinovi",
-      "stems": [
-        "tkazil",
-        "uchuvch",
-        "avtomobil",
-        "sinov",
-        "xitoy",
-        "qanotsiz"
-      ],
-      "posted_at": 1795427611.8062634
-    },
-    {
-      "title": "OKMK haftalik yangiliklar dayjesti e'lon qilindi",
-      "summary": "Hafta davomida OKMKda xorijiy elchilar tashrifi, konlarning 3D modellarini yaratish hamda ishlab chiqarish ko'rsatkichlari va tejamkorlik masalalari bo'yicha muhim tadbirlar bo'lib o'tdi.",
-      "norm_title": "okmk haftalik yangiliklar dayjesti elon qilindi",
-      "topic_key": "okmk-haftalik-dayjest",
-      "stems": [
-        "yang",
-        "lon",
-        "dayjest",
-        "okmk",
-        "hafta"
-      ],
-      "posted_at": 1795427630.755796
-    },
-    {
-      "title": "AGMKda korrupsiyaga qarshi profilaktik davra suhbati o‘tkazildi",
-      "summary": "Mis boyitish fabrikasi va Mis eritish zavodi ishchi-xodimlari uchun kombinatni korrupsiyadan holi hududga aylantirish mavzusida davra suhbati tashkil etildi.",
-      "norm_title": "agmkda korrupsiyaga qarshi profilaktik davra suhbati otkazildi",
-      "topic_key": "agmk-korrupsiya-davra-suhbati",
-      "stems": [
-        "tkazil",
-        "profilaktik",
-        "agmk",
-        "korrupsiya",
-        "qarsh",
-        "davra",
-        "suhbat"
-      ],
-      "posted_at": 1795427653.4809618
-    },
-    {
-      "title": "OKMK spartakiadasida stol tennisi bo'yicha g'oliblar aniqlandi",
-      "summary": "21-22-noyabr kunlari o'tkazilgan OKMK spartakiadasining stol tennisi bahslarida birinchi guruhda Sanoat temiryo'l transport boshqarmasi, ikkinchi guruhda esa Texnologik transport boshqarmasi jamoalari zafar quchdi.",
-      "norm_title": "okmk spartakiadasida stol tennisi boyicha goliblar aniqlandi",
-      "topic_key": "okmk-spartakiada-tennis",
-      "stems": [
-        "olib",
-        "spartakia",
-        "ten",
-        "yicha",
-        "okmk",
-        "stol",
-        "aniqlan"
-      ],
-      "posted_at": 1795427668.471402
-    },
-    {
-      "title": "Angren kon boshqarmasining modernizatsiya bosqichlari",
-      "summary": "2002-yilda \"Olmaliq KMK\" AJ tarkibiga qo'shilgan Angren kon boshqarmasida keng ko'lamli modernizatsiya va texnik qayta jihozlash ishlari amalga oshirilmoqda.",
-      "norm_title": "angren kon boshqarmasining modernizatsiya bosqichlari",
-      "topic_key": "angren-kb-modernizatsiya",
-      "stems": [
-        "modernizatsiya",
-        "kon",
-        "bosqich",
-        "boshqarma",
-        "angren"
-      ],
-      "posted_at": 1795427681.0078733
-    },
     {
       "title": "Tirsak urilganda nega tok urgandek bo'ladi?",
       "summary": "Tirsak urilganda suyak emas, yupqa teri bilan qoplangan tirsak nervi zararlanadi. Shu sababli jimjiloq va nomsiz barmoqlarda uvisish hissi paydo bo'ladi.",
@@ -7928,6 +7793,174 @@
         "ini"
       ],
       "posted_at": 1796963419.2100182
+    },
+    {
+      "title": "Fuqarolar uchun muhim ishonch va ijtimoiy xizmat raqamlari",
+      "summary": "Ijtimoiy xizmatlar (1140), tazyiq va zo'ravonlik (1146), ijtimoiy karta (1070) hamda murojaatlar uchun (71-202-06-00) ishonch telefonlari faoliyat yuritmoqda.",
+      "norm_title": "fuqarolar uchun muhim ishonch va ijtimoiy xizmat raqamlari",
+      "topic_key": "ijtimoiy-xizmat-ishonch-raqamlari",
+      "stems": [
+        "raqam",
+        "xizmat",
+        "ijtimoiy",
+        "ishonch",
+        "fuqaro",
+        "muhim"
+      ],
+      "posted_at": 1797023670.20506
+    },
+    {
+      "title": "Avtobus oldidan yo'lni kesib o'tish nima uchun xavfli?",
+      "summary": "To'xtab turgan avtobus haydovchi va piyodaning ko'rish maydonini cheklab, jiddiy YTHlarga sabab bo'lishi mumkin. Yo'lni faqat maxsus piyodalar o'tish joyidan kesib o'ting.",
+      "norm_title": "avtobus oldidan yolni kesib otish nima uchun xavfli",
+      "topic_key": "piyoda-xavfsizligi-avtobus",
+      "stems": [
+        "lni",
+        "tish",
+        "nima",
+        "kesib",
+        "xavfl",
+        "avtobus",
+        "old"
+      ],
+      "posted_at": 1797023705.3539054
+    },
+    {
+      "title": "Angrenda AGMK rahbariyatining sayyor qabuli bo'lib o'tdi",
+      "summary": "Angren kon boshqarmasi ma'muriy binosida \"Olmaliq KMK\" AJ rahbariyatining navbatdagi sayyor qabuli o‘tkazildi.",
+      "norm_title": "angrenda agmk rahbariyatining sayyor qabuli bolib otdi",
+      "topic_key": "agmk-sayyor-qabul",
+      "stems": [
+        "lib",
+        "sayyor",
+        "agmk",
+        "angren",
+        "qabul",
+        "rahbariyat",
+        "tdi"
+      ],
+      "posted_at": 1797023752.9410594
+    },
+    {
+      "title": "OKMKda Yong'in xavfsizligi oyligi o'tkazilmoqda",
+      "summary": "Olmaliq KMKda 'Yong'in xavfsizligi oyligi'ni o'tkazish bo'yicha brifing bo'lib o'tdi. Unda kombinatning Favqulodda vaziyatlar bo'limi boshlig'i Adhamjon Ahrorov sohadagi muhim tadbirlar haqida ma'lumot berdi.",
+      "norm_title": "okmkda yongin xavfsizligi oyligi otkazilmoqda",
+      "topic_key": "okmk-yongin-xavfsizligi",
+      "stems": [
+        "oylig",
+        "okmk",
+        "yong",
+        "tkaz",
+        "xavfsiz"
+      ],
+      "posted_at": 1797023761.1504352
+    },
+    {
+      "title": "Ozbekistonda 14 ta yangi davlat mukofoti ta’sis etildi",
+      "summary": "Mamlakatda turli sohalardagi xizmatlarni e’tirof etish va rag‘batlantirishga qaratilgan 14 ta yangi qonun qabul qilinib, yangi orden va unvonlar joriy etildi.",
+      "norm_title": "ozbekistonda 14 ta yangi davlat mukofoti tasis etildi",
+      "topic_key": "yangi-davlat-mukofotlari",
+      "stems": [
+        "ozbekiston",
+        "mukofot",
+        "sis",
+        "davlat"
+      ],
+      "posted_at": 1797023774.3786268
+    },
+    {
+      "title": "Toshkentda ilk bor 'Dilxiroj' milliy raqs tanlovi bo'lib o'tdi",
+      "summary": "Madaniyat vazirligi hamda 'Olmaliq KMK' AJ hamkorligida o'tkazilgan tanlovda 1 000 dan ortiq ishtirokchilar orasidan saralangan 25 nafar iqtidorli raqqos taqdirlandi.",
+      "norm_title": "toshkentda ilk bor dilxiroj milliy raqs tanlovi bolib otdi",
+      "topic_key": "dilxiroj-raqs-tanlovi",
+      "stems": [
+        "lib",
+        "raqs",
+        "ilk",
+        "bor",
+        "dilxiroj",
+        "tanlov",
+        "milliy",
+        "tdi"
+      ],
+      "posted_at": 1797023787.40898
+    },
+    {
+      "title": "Olmaliqning \"Chambil\" mahallasida yangi transformator o'rnatildi",
+      "summary": "Olmaliq shahar elektr ta'minoti korxonasi xodimlari tomonidan \"Chambil\" MFYdagi 100-sonli transformator yuqori quvvatli zamonaviy qurilmaga almashtirildi.",
+      "norm_title": "olmaliqning chambil mahallasida yangi transformator ornatildi",
+      "topic_key": "chambil-transformator-yangilandi",
+      "stems": [
+        "mahalla",
+        "rnatil",
+        "chambil",
+        "transformator"
+      ],
+      "posted_at": 1797023797.8521001
+    },
+    {
+      "title": "Zo'ravonlikka nisbatan murosasiz munosabat shakllantirilmoqda",
+      "summary": "Jamiyatda xotin-qizlar va bolalarni zo'ravonlikdan himoya qilish hamda zo'ravonlik holatlarining oldini olishga qaratilgan profilaktik va huquqiy chora-tadbirlar kuchaytirilmoqda.",
+      "norm_title": "zoravonlikka nisbatan murosasiz munosabat shakllantirilmoqda",
+      "topic_key": "zoravonlikka-qarshi-kurasish",
+      "stems": [
+        "ravon",
+        "murosasiz",
+        "nisbatan",
+        "munosabat",
+        "shakllan"
+      ],
+      "posted_at": 1797023806.1439884
+    },
+    {
+      "title": "Olmaliqda gaz ta'minoti va bosimi doimiy nazoratga olindi",
+      "summary": "\"Olmaliqshahargaz\" bo'limi aholini uzluksiz gaz bilan ta'minlash uchun gaz taqsimlash nuqtalarini nazorat qilib, kamchiliklarni bartaraf etmoqda. Murojaat uchun: 55-903-27-16, 55-903-54-30.",
+      "norm_title": "olmaliqda gaz taminoti va bosimi doimiy nazoratga olindi",
+      "topic_key": "olmaliq-gaz-taminoti",
+      "stems": [
+        "bosim",
+        "doimiy",
+        "gaz",
+        "nazorat",
+        "minot",
+        "olin"
+      ],
+      "posted_at": 1797023820.2540255
+    },
+    {
+      "title": "Shavkat Mirziyoyev G20 sammitida ishtirok etish uchun AQShga boradi",
+      "summary": "Oʻzbekiston Prezidenti Donald Trampning taklifiga binoan 12-15-dekabr kunlari AQShda oʻtkaziladigan “Yigirmatalik guruhi” (G20) sammitida qatnashadi.",
+      "norm_title": "shavkat mirziyoyev g20 sammitida ishtirok etish uchun aqshga boradi",
+      "topic_key": "mirziyoyev-aqsh-g20",
+      "stems": [
+        "shavkat",
+        "ishtirok",
+        "g20",
+        "sammit",
+        "mirziyoyev",
+        "aqsh",
+        "bor",
+        "etish"
+      ],
+      "posted_at": 1797023827.6103613
+    },
+    {
+      "title": "OTMga kirish uchun maktabdagi yakuniy imtihon ballari yetarli bo'lishi kutilmoqda",
+      "summary": "2027/2028 o'quv yilidan maktabni bitirish va OTMlarga kirish uchun yagona davlat imtihoni joriy etilishi kutilmoqda. Yangi tartib dastlab Toshkent va Navoiy viloyatlarida sinovdan o'tkaziladi.",
+      "norm_title": "otmga kirish uchun maktabdagi yakuniy imtihon ballari yetarli bolishi kutilmoqda",
+      "topic_key": "yagona-davlat-imtihoni",
+      "stems": [
+        "maktab",
+        "otm",
+        "imtihon",
+        "yakuniy",
+        "lish",
+        "bal",
+        "kut",
+        "yetarl",
+        "kir"
+      ],
+      "posted_at": 1797023836.2083838
     }
   ]
 }
