@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87299,
-    "ao_agmk": 50910,
-    "olmaliqshaharpressa": 13818,
-    "olmaliq": 44611
+    "olmaliqhayoti": 87341,
+    "ao_agmk": 50934,
+    "olmaliqshaharpressa": 13833,
+    "olmaliq": 44637
   },
   "processed_messages": {
     "olmaliqhayoti:84438": 1787677408.390513,
@@ -4968,60 +4968,32 @@
     "olmaliq:44600": 1797023839.2246046,
     "olmaliq:44601": 1797023847.6487732,
     "olmaliq:44610": 1797023851.2168674,
-    "olmaliq:44611": 1797023856.2132018
+    "olmaliq:44611": 1797023856.2132018,
+    "olmaliqhayoti:87322": 1797073784.290723,
+    "olmaliqhayoti:87323": 1797073792.0750592,
+    "olmaliqhayoti:87327": 1797073803.991641,
+    "olmaliqhayoti:87329": 1797073804.009694,
+    "olmaliqhayoti:87330": 1797073836.8214865,
+    "olmaliqhayoti:87340": 1797073836.8412464,
+    "olmaliqhayoti:87341": 1797073836.860661,
+    "ao_agmk:50918": 1797073851.355168,
+    "ao_agmk:50925": 1797073865.7704673,
+    "ao_agmk:50930": 1797073901.0443919,
+    "ao_agmk:50931": 1797073901.0621483,
+    "ao_agmk:50932": 1797073901.0793877,
+    "ao_agmk:50933": 1797073901.0974858,
+    "ao_agmk:50934": 1797073901.114787,
+    "olmaliqshaharpressa:13819": 1797073935.2310977,
+    "olmaliqshaharpressa:13823": 1797073975.517451,
+    "olmaliqshaharpressa:13824": 1797073980.0837276,
+    "olmaliqshaharpressa:13825": 1797074013.094161,
+    "olmaliqshaharpressa:13826": 1797074051.7631137,
+    "olmaliqshaharpressa:13833": 1797074084.0061004,
+    "olmaliq:44618": 1797074103.4489086,
+    "olmaliq:44627": 1797074135.6925683,
+    "olmaliq:44637": 1797074135.7105954
   },
   "posted_articles": [
-    {
-      "title": "Tirsak urilganda nega tok urgandek bo'ladi?",
-      "summary": "Tirsak urilganda suyak emas, yupqa teri bilan qoplangan tirsak nervi zararlanadi. Shu sababli jimjiloq va nomsiz barmoqlarda uvisish hissi paydo bo'ladi.",
-      "norm_title": "tirsak urilganda nega tok urgandek boladi",
-      "topic_key": "tirsak-nerv-urilishi",
-      "stems": [
-        "lad",
-        "urgandek",
-        "tirsak",
-        "tok",
-        "uril",
-        "nega"
-      ],
-      "posted_at": 1795427698.5239072
-    },
-    {
-      "title": "O‘zbekistonda 9 oyda 20 yoshga to‘lmagan 3 mindan ortiq yigit uylandi",
-      "summary": "Mamlakatimizda 9 oy davomida 172 mingta nikoh qayd etilgan bo‘lib, shundan 3 093 nafar kuyovning yoshi 20 ga ham yetmagan.",
-      "norm_title": "ozbekistonda 9 oyda 20 yoshga tolmagan 3 mindan ortiq yigit uylandi",
-      "topic_key": "nikoh-statistikasi-yoshlar",
-      "stems": [
-        "oyda",
-        "yosh",
-        "ortiq",
-        "yigit",
-        "min",
-        "uylan",
-        "lma",
-        "zbekiston"
-      ],
-      "posted_at": 1795427713.863125
-    },
-    {
-      "title": "O‘zbekiston Sibirdan suv olib kelish o‘rniga uni tejashni afzal ko‘rmoqda",
-      "summary": "Suv xo‘jaligi vaziri Shavkat Hamrayev O‘zbekiston 5 mlrd dollar sarflab, 11 mlrd kub metr suvni tejaganini ma’lum qildi. Sibir loyihasi esa kamida 100 mlrd dollarga tushishi mumkin.",
-      "norm_title": "ozbekiston sibirdan suv olib kelish orniga uni tejashni afzal kormoqda",
-      "topic_key": "suv-tejash-sibir",
-      "stems": [
-        "zbekiston",
-        "olib",
-        "kel",
-        "afzal",
-        "sibir",
-        "uni",
-        "tejash",
-        "rni",
-        "suv",
-        "rmoq"
-      ],
-      "posted_at": 1795470326.8537405
-    },
     {
       "title": "OKMK FK uchrashuvi uchun Olmaliqdan bepul avtobuslar ajratiladi",
       "summary": "24-noyabr kuni Toshkentda o'tadigan OKMK va Navbahor uchrashuviga boruvchi muxlislar uchun soat 15:00 da Madaniyat saroyi oldidan bepul avtobuslar, chiptalar hamda futbolkalar ajratiladi.",
@@ -7961,6 +7933,48 @@
         "kir"
       ],
       "posted_at": 1797023836.2083838
+    },
+    {
+      "title": "AGMKda chiqindisiz ishlab chiqarish tizimi yo'lga qo'yildi",
+      "summary": "Olmaliq KMK Markaziy ta'mirlash-mexanika zavodida metall parchalarini qayta ishlash va resurslarni tejashga qaratilgan yangi tizim amaliyotga joriy etildi.",
+      "norm_title": "agmkda chiqindisiz ishlab chiqarish tizimi yolga qoyildi",
+      "topic_key": "agmk-metall-qayta-ishlash",
+      "stems": [
+        "ishlab",
+        "agmk",
+        "tizim",
+        "chiqar",
+        "lga",
+        "chiqindisiz"
+      ],
+      "posted_at": 1797073865.7794404
+    },
+    {
+      "title": "Prezident G20 sammitida qatnashish uchun Mayamiga keldi",
+      "summary": "O'zbekiston Prezidenti rafiqasi bilan birgalikda G20 sammitida ishtirok etish uchun Mayami shahriga tashrif buyurdi.",
+      "norm_title": "prezident g20 sammitida qatnashish uchun mayamiga keldi",
+      "topic_key": "prezident-g20-sammiti",
+      "stems": [
+        "g20",
+        "sammit",
+        "prezident",
+        "kel",
+        "mayam",
+        "qatnash"
+      ],
+      "posted_at": 1797073975.5266101
+    },
+    {
+      "title": "Kiberjinoyatchilikdan ogoh bo'ling",
+      "summary": "Olmaliq shahar IIB boshlig'i fuqarolarni internet tarmoqlarida firibgarlardan ehtiyot bo'lishga, bank karta ma'lumotlarini sir saqlashga va shubhali havolalarga kirmaslikka chaqirdi.",
+      "norm_title": "kiberjinoyatchilikdan ogoh boling",
+      "topic_key": "kiberjinoyat-ogohlik-olmaliq",
+      "stems": [
+        "kiberjinoyatch",
+        "ling",
+        "ogoh"
+      ],
+      "posted_at": 1797074013.1037908
     }
   ]
 }
