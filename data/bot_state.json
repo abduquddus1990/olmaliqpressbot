@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87351,
-    "ao_agmk": 50935,
-    "olmaliqshaharpressa": 13850,
-    "olmaliq": 44652
+    "olmaliqhayoti": 87359,
+    "ao_agmk": 50946,
+    "olmaliqshaharpressa": 13927,
+    "olmaliq": 44662
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -540,132 +540,40 @@
     "olmaliq:44649": 1797130282.874211,
     "olmaliq:44650": 1797130292.04453,
     "olmaliq:44651": 1797130304.5741494,
-    "olmaliq:44652": 1797130308.2493422
+    "olmaliq:44652": 1797130308.2493422,
+    "olmaliqhayoti:87352": 1797180206.9516535,
+    "olmaliqhayoti:87353": 1797180222.956151,
+    "olmaliqhayoti:87354": 1797180230.7739387,
+    "olmaliqhayoti:87355": 1797180253.4565346,
+    "olmaliqhayoti:87356": 1797180257.034333,
+    "olmaliqhayoti:87357": 1797180260.043226,
+    "olmaliqhayoti:87358": 1797180260.0490923,
+    "olmaliqhayoti:87359": 1797180296.160811,
+    "ao_agmk:50936": 1797180299.9372714,
+    "ao_agmk:50943": 1797180305.5964658,
+    "ao_agmk:50944": 1797180305.603061,
+    "ao_agmk:50945": 1797180305.6086338,
+    "ao_agmk:50946": 1797180337.6612003,
+    "olmaliqshaharpressa:13888": 1797180373.4175272,
+    "olmaliqshaharpressa:13892": 1797180408.7137194,
+    "olmaliqshaharpressa:13893": 1797180440.8932948,
+    "olmaliqshaharpressa:13904": 1797180479.799252,
+    "olmaliqshaharpressa:13914": 1797180515.5340073,
+    "olmaliqshaharpressa:13915": 1797180551.3168116,
+    "olmaliqshaharpressa:13926": 1797180586.9119656,
+    "olmaliqshaharpressa:13927": 1797180590.0145884,
+    "olmaliq:44653": 1797180593.6464968,
+    "olmaliq:44654": 1797180593.6524324,
+    "olmaliq:44655": 1797180593.6580164,
+    "olmaliq:44656": 1797180593.663445,
+    "olmaliq:44657": 1797180626.6157486,
+    "olmaliq:44658": 1797180628.970081,
+    "olmaliq:44659": 1797180662.4931095,
+    "olmaliq:44660": 1797180662.4989188,
+    "olmaliq:44661": 1797180694.8848877,
+    "olmaliq:44662": 1797180727.9686024
   },
   "posted_articles": [
-    {
-      "title": "Toshkent va uchta viloyatda kuchli shamol hamda chang bo'roni kutilmoqda",
-      "summary": "Bugun Toshkent, Samarqand, Jizzax va Sirdaryo viloyatlarida shamol tezligi 18 m/s ga yetishi va chang bo'ronlari ko'tarilishi kutilmoqda. Aholiga derazalarni yopish hamda ko'chada uzoq qolmaslik tavsiya etildi.",
-      "norm_title": "toshkent va uchta viloyatda kuchli shamol hamda chang boroni kutilmoqda",
-      "topic_key": "chang-buroni-ogohlantirish",
-      "stems": [
-        "kut",
-        "chang",
-        "shamol",
-        "uchta",
-        "kuchl",
-        "ron"
-      ],
-      "posted_at": 1795537194.1108515
-    },
-    {
-      "title": "Toshkentda chiptasiz yurgan yo'lovchilardan 3,6 mlrd so'mdan ortiq jarima undirildi",
-      "summary": "Yil boshidan buyon Toshkent avtobuslarida chiptasiz yurgan yo'lovchilardan 3,6 milliard so'mdan ortiq jarima undirildi. Noyabr oyining dastlabki 22 kunida bu ko'rsatkich qariyb 450 million so'mni tashkil etdi.",
-      "norm_title": "toshkentda chiptasiz yurgan yolovchilardan 36 mlrd somdan ortiq jarima undirildi",
-      "topic_key": "toshkent-transport-jarima",
-      "stems": [
-        "ortiq",
-        "yur",
-        "mlrd",
-        "mdan",
-        "jarima",
-        "undiril",
-        "lovch",
-        "chiptasiz"
-      ],
-      "posted_at": 1795537209.634661
-    },
-    {
-      "title": "AGMK xodimlari uchun MyAGMK mobil ilovasi ishlab chiqildi",
-      "summary": "Kombinat dasturchilari tomonidan MyAGMK ilovasi yaratildi. U ishchi-xodimlarga kerakli ma'lumotlarni bir joydan tezkor olish imkonini beradi.",
-      "norm_title": "agmk xodimlari uchun myagmk mobil ilovasi ishlab chiqildi",
-      "topic_key": "myagmk-mobil-ilovasi",
-      "stems": [
-        "mobil",
-        "ishlab",
-        "ilova",
-        "agmk",
-        "myagmk",
-        "xodim",
-        "chiqil"
-      ],
-      "posted_at": 1795537225.3577409
-    },
-    {
-      "title": "O‘zbekiston va Iordaniya sanoat kooperatsiyasi salohiyati ko‘rib chiqildi",
-      "summary": "O‘zbekiston va Iordaniya yetakchilari ikki mamlakat o‘rtasidagi sanoat kooperatsiyasining mavjud salohiyati bilan tanishdilar.",
-      "norm_title": "ozbekiston va iordaniya sanoat kooperatsiyasi salohiyati korib chiqildi",
-      "topic_key": "uzbekiston-iordaniya-sanoat",
-      "stems": [
-        "iordaniya",
-        "rib",
-        "sanoat",
-        "kooperatsiya",
-        "zbekiston",
-        "salohiyat",
-        "chiqil"
-      ],
-      "posted_at": 1795537356.0224476
-    },
-    {
-      "title": "16-liniyada topib olingan hujjat egasi qidirilmoqda",
-      "summary": "16-liniya hududidagi Damas avtomobilidan topib olingan hujjat egasi 93 616 86 96 telefon raqamiga bog‘lanishi so‘ralmoqda.",
-      "norm_title": "16liniyada topib olingan hujjat egasi qidirilmoqda",
-      "topic_key": "topib-olingan-hujjat",
-      "stems": [
-        "liniya",
-        "qidir",
-        "olin",
-        "ega",
-        "hujjat",
-        "topib"
-      ],
-      "posted_at": 1795537428.6175876
-    },
-    {
-      "title": "25-noyabr uchun ob-havo va valyuta kurslari",
-      "summary": "25-noyabr kuni Olmaliqda havo harorati kunduzi +22°C gacha isiydi. AQSh dollari kursi 11 990,54 so'mni tashkil etmoqda.",
-      "norm_title": "25noyabr uchun obhavo va valyuta kurslari",
-      "topic_key": "ob-havo-valyuta-kurslari",
-      "stems": [
-        "havo",
-        "valyuta",
-        "noyabr",
-        "kurs"
-      ],
-      "posted_at": 1795598269.263206
-    },
-    {
-      "title": "Suvdan elektr energiyasi qanday hosil bo'lishi tushuntirildi",
-      "summary": "Energetika vazirligi oqayotgan suv qanday qilib elektr energiyasiga aylanishi va xonadonlarga yetib borishi bosqichlari haqida ma'lumot berdi.",
-      "norm_title": "suvdan elektr energiyasi qanday hosil bolishi tushuntirildi",
-      "topic_key": "elektr-energiyasi-gidroelektr",
-      "stems": [
-        "tushuntiril",
-        "hosil",
-        "lish",
-        "suv",
-        "qanday",
-        "elektr",
-        "energiya"
-      ],
-      "posted_at": 1795598283.3820157
-    },
-    {
-      "title": "Toshkent viloyatida suv ta'minoti bo'yicha sayyor qabul o'tkaziladi",
-      "summary": "26-noyabr kuni soat 11:00 da Toshkent viloyati Xalq qabulxonasida ichimlik suvi va kanalizatsiya masalalari yuzasidan sayyor qabul bo'lib o'tadi. Fuqarolar o'z tumanlaridagi suv ta'minoti filiallaridan onlayn tarzda ham ishtirok etishlari mumkin.",
-      "norm_title": "toshkent viloyatida suv taminoti boyicha sayyor qabul otkaziladi",
-      "topic_key": "suv-taminoti-sayyor-qabul",
-      "stems": [
-        "sayyor",
-        "minot",
-        "suv",
-        "qabul",
-        "tkaz",
-        "yicha"
-      ],
-      "posted_at": 1795598316.7936296
-    },
     {
       "title": "OKMKda onkologik tibbiy ko‘rik o‘tkazilmoqda",
       "summary": "Bugun OKMK poliklinikasida Respublika onkologiya markazi Toshkent filiali shifokorlari tomonidan kombinat xodimlari uchun chuqurlashtirilgan tibbiy ko‘rik tashkil etildi.",
@@ -3524,6 +3432,127 @@
         "qidir"
       ],
       "posted_at": 1797130292.046721
+    },
+    {
+      "title": "Samarqandda is gazi chaqnashidan yirik yongin sodir boldi",
+      "summary": "13-dekabrga o'tar kechasi Samarqand shahrida is gazi chaqnashi oqibatida uylarda yirik yongin yuz berdi. Fuqarolar isitish moslamalari va is gazidan ehtiyot bolishga chaqirilmoqda.",
+      "norm_title": "samarqandda is gazi chaqnashidan yirik yongin sodir boldi",
+      "topic_key": "is-gazi-yongin-samarqand",
+      "stems": [
+        "samarqand",
+        "yongin",
+        "gaz",
+        "yirik",
+        "chaqnash",
+        "sodir",
+        "bol"
+      ],
+      "posted_at": 1797180222.9591937
+    },
+    {
+      "title": "Qurilishi tugallanmagan uyni xarid qilishda nimalarga e'tibor qaratish kerak?",
+      "summary": "Mutaxassislar qurilishi tugallanmagan uylarni sotib olishdan oldin kompaniya barqarorligi, shartnoma shartlari va obyekt hujjatlarini diqqat bilan tekshirishni tavsiya qilmoqda.",
+      "norm_title": "qurilishi tugallanmagan uyni xarid qilishda nimalarga etibor qaratish kerak",
+      "topic_key": "chala-uy-xarid-qilish",
+      "stems": [
+        "kerak",
+        "qil",
+        "xarid",
+        "nima",
+        "qur",
+        "tugallanma",
+        "tibor",
+        "qarat",
+        "uyn"
+      ],
+      "posted_at": 1797180257.0373893
+    },
+    {
+      "title": "Javohir Sindarov Toshkentda tantanali kutib olindi",
+      "summary": "Shaxmat bo'yicha xalqaro musobaqalarda muvaffaqiyatli qatnashgan Javohir Sindarov bo'lgan samolyot Toshkent aeroportida Bosh vazir tomonidan kutib olindi.",
+      "norm_title": "javohir sindarov toshkentda tantanali kutib olindi",
+      "topic_key": "javohir-sindarov-toshkent",
+      "stems": [
+        "javohir",
+        "tantanal",
+        "kutib",
+        "sindarov",
+        "olin"
+      ],
+      "posted_at": 1797180296.1646612
+    },
+    {
+      "title": "Saida Mirziyoyeva AQShdagi vatandoshlar bilan uchrashdi",
+      "summary": "Mayami shahrida Prezident Shavkat Mirziyoyevning vatandoshlarimiz bilan uchrashuvida Prezident Administratsiyasi rahbari Saida Mirziyoyeva ham ishtirok etdi. Unda tibbiyot, ta'lim va IT sohalarida qo'shma loyihalarni amalga oshirish masalalari muhokama qilindi.",
+      "norm_title": "saida mirziyoyeva aqshdagi vatandoshlar bilan uchrashdi",
+      "topic_key": "saida-mirziyoyeva-aqsh-vatandoshlar",
+      "stems": [
+        "sai",
+        "vatandosh",
+        "mirziyoyeva",
+        "aqsh",
+        "uchrash"
+      ],
+      "posted_at": 1797180373.4205856
+    },
+    {
+      "title": "Toshkent viloyatida qishloq xo‘jaligi xodimlari taqdirlandi",
+      "summary": "Toshkent viloyati hokimligida Qishloq xo‘jaligi xodimlari kuni munosabati bilan bayram tadbiri o‘tkazilib, sohada yuqori natijalarga erishgan fidoyilar taqdirlandi.",
+      "norm_title": "toshkent viloyatida qishloq xojaligi xodimlari taqdirlandi",
+      "topic_key": "qishloq-xojaligi-bayrami",
+      "stems": [
+        "xodim",
+        "taqdirlan",
+        "qishloq",
+        "jalig"
+      ],
+      "posted_at": 1797180479.802286
+    },
+    {
+      "title": "AQShda O‘zbekiston Prezidenti sharafiga tantanali qabul marosimi o‘tkazildi",
+      "summary": "AQSh Davlat kotibi va milliy xavfsizlik bo‘yicha maslahatchisi Marko Rubio hamda maxsus vakil Serjio Gor tomonidan Prezident Shavkat Mirziyoyev sharafiga tantanali qabul marosimi tashkil etildi.",
+      "norm_title": "aqshda ozbekiston prezidenti sharafiga tantanali qabul marosimi otkazildi",
+      "topic_key": "mirziyoyev-aqsh-qabul-marosimi",
+      "stems": [
+        "prezident",
+        "tantanal",
+        "tkazil",
+        "sharaf",
+        "aqsh",
+        "marosim",
+        "qabul",
+        "zbekiston"
+      ],
+      "posted_at": 1797180515.5370343
+    },
+    {
+      "title": "Metan shoxobchalari ish tartibi va elektromobillarga o'tish rejalari",
+      "summary": "Metan shoxobchalarining ish tartibini belgilash mahalliy hokimliklarga yuklatildi. Shuningdek, an'anaviy yoqilg'idan bosqichma-bosqich elektromobillarga o'tish va quvvatlash stansiyalarini kengaytirish rejalashtirilmoqda.",
+      "norm_title": "metan shoxobchalari ish tartibi va elektromobillarga otish rejalari",
+      "topic_key": "metan-shoxobcha-elektromobil",
+      "stems": [
+        "tartib",
+        "elektromobil",
+        "tish",
+        "metan",
+        "shoxobcha",
+        "reja",
+        "ish"
+      ],
+      "posted_at": 1797180551.3199995
+    },
+    {
+      "title": "Benzin bozorida yangi tartiblar joriy etildi",
+      "summary": "Hukumat qaroriga ko'ra, 2027-yil 1-aprelgacha benzin eksporti cheklanib, import qilish tartiblari soddalashtirildi, shuningdek naqd pulda to'lov qilish va shanba kunlari birja savdolarini o'tkazishga ruxsat berildi.",
+      "norm_title": "benzin bozorida yangi tartiblar joriy etildi",
+      "topic_key": "benzin-bozori-tartibi",
+      "stems": [
+        "benzin",
+        "tartib",
+        "bozor",
+        "joriy"
+      ],
+      "posted_at": 1797180590.017618
     }
   ]
 }
