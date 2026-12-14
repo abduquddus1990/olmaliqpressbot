@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87359,
-    "ao_agmk": 50946,
-    "olmaliqshaharpressa": 13927,
-    "olmaliq": 44662
+    "olmaliqhayoti": 87377,
+    "ao_agmk": 50958,
+    "olmaliqshaharpressa": 13942,
+    "olmaliq": 44665
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -571,82 +571,32 @@
     "olmaliq:44659": 1797180662.4931095,
     "olmaliq:44660": 1797180662.4989188,
     "olmaliq:44661": 1797180694.8848877,
-    "olmaliq:44662": 1797180727.9686024
+    "olmaliq:44662": 1797180727.9686024,
+    "olmaliqhayoti:87366": 1797230777.4140687,
+    "olmaliqhayoti:87367": 1797230777.419674,
+    "olmaliqhayoti:87368": 1797230777.42503,
+    "olmaliqhayoti:87369": 1797230777.4303877,
+    "olmaliqhayoti:87370": 1797230846.1034932,
+    "olmaliqhayoti:87371": 1797230850.9744458,
+    "olmaliqhayoti:87372": 1797230857.1180558,
+    "olmaliqhayoti:87373": 1797230857.1247647,
+    "olmaliqhayoti:87374": 1797230889.342154,
+    "olmaliqhayoti:87375": 1797230889.4996629,
+    "olmaliqhayoti:87376": 1797230924.129162,
+    "olmaliqhayoti:87377": 1797230927.1395323,
+    "ao_agmk:50947": 1797230936.8203173,
+    "ao_agmk:50948": 1797230943.550191,
+    "ao_agmk:50958": 1797230948.30382,
+    "olmaliqshaharpressa:13928": 1797230954.6447792,
+    "olmaliqshaharpressa:13929": 1797231052.4873195,
+    "olmaliqshaharpressa:13937": 1797231059.0471287,
+    "olmaliqshaharpressa:13941": 1797231061.4307218,
+    "olmaliqshaharpressa:13942": 1797231067.0245905,
+    "olmaliq:44663": 1797231099.9365468,
+    "olmaliq:44664": 1797231103.0368505,
+    "olmaliq:44665": 1797231103.5188243
   },
   "posted_articles": [
-    {
-      "title": "OKMKda onkologik tibbiy ko‘rik o‘tkazilmoqda",
-      "summary": "Bugun OKMK poliklinikasida Respublika onkologiya markazi Toshkent filiali shifokorlari tomonidan kombinat xodimlari uchun chuqurlashtirilgan tibbiy ko‘rik tashkil etildi.",
-      "norm_title": "okmkda onkologik tibbiy korik otkazilmoqda",
-      "topic_key": "okmk-tibbiy-korik",
-      "stems": [
-        "onkologik",
-        "okmk",
-        "tibbiy",
-        "tkaz",
-        "rik"
-      ],
-      "posted_at": 1795598361.5614002
-    },
-    {
-      "title": "Ziroat Mirziyoyeva Iordaniyadagi hunarmandchilik shourumiga tashrif buyurdi",
-      "summary": "O‘zbekiston Birinchi xonimi Ziroat Mirziyoyeva Iordaniya Qirolichasi bilan birgalikda xotin-qizlar bandligini ta’minlashga qaratilgan Jordan River Designs hunarmandchilik shourumi faoliyati bilan tanishdi.",
-      "norm_title": "ziroat mirziyoyeva iordaniyadagi hunarmandchilik shourumiga tashrif buyurdi",
-      "topic_key": "ziroat-mirziyoyeva-iordaniya-tashrif",
-      "stems": [
-        "tashrif",
-        "mirziyoyeva",
-        "ziroat",
-        "hunarmandch",
-        "buyur",
-        "iordaniya",
-        "shourum"
-      ],
-      "posted_at": 1795598382.049742
-    },
-    {
-      "title": "Xorijiy valyutalarning yangi kursi belgilandi",
-      "summary": "Markaziy bank 25-noyabrdan e'tiboran xorijiy valyutalarning o'zbek so'miga nisbatan yangi qiymatlarini belgiladi.",
-      "norm_title": "xorijiy valyutalarning yangi kursi belgilandi",
-      "topic_key": "valyuta-kursi-yangilanishi",
-      "stems": [
-        "belgilan",
-        "valyuta",
-        "kur",
-        "xorijiy"
-      ],
-      "posted_at": 1795598405.604692
-    },
-    {
-      "title": "Odam tiqilib qolganda birinchi yordam ko'rsatish qoidalari",
-      "summary": "Tomog'iga ovqat tiqilgan odamga suv berish xato hisoblanadi; jabrlanuvchi yo'tala olmasa, uni oldinga engashtirib kuraklari orasiga 5 marta urish va qornidan yuqoriga keskin tortish lozim.",
-      "norm_title": "odam tiqilib qolganda birinchi yordam korsatish qoidalari",
-      "topic_key": "birinchi-yordam-tiqilish",
-      "stems": [
-        "qoi",
-        "odam",
-        "birinch",
-        "tiqilib",
-        "qol",
-        "rsat",
-        "yordam"
-      ],
-      "posted_at": 1795598415.0103078
-    },
-    {
-      "title": "Nurafshonda O‘zLiDePning viloyat konferensiyasi bo‘lib o‘tdi",
-      "summary": "Nurafshon shahrida O‘zLiDeP Toshkent viloyati tashkilotining konferensiyasi bo‘lib o‘tdi. Tadbirda partiyaning yangi dasturi muhokama qilinib, navbatdagi Kongressga delegatlar saylandi.",
-      "norm_title": "nurafshonda ozlidepning viloyat konferensiyasi bolib otdi",
-      "topic_key": "ozlidep-viloyat-konferensiyasi",
-      "stems": [
-        "tdi",
-        "konferensiya",
-        "zlidep",
-        "nurafshon",
-        "lib"
-      ],
-      "posted_at": 1795634686.567395
-    },
     {
       "title": "O‘zbekiston dunyoning eng xavfsiz davlatlari top-30 taligiga kirdi",
       "summary": "\"CEOWORLD Magazine\" reytingida O‘zbekiston 198 ta mamlakat orasida 27-o‘rinni egallab, Markaziy Osiyoda yetakchilikni qo‘lga kiritdi.",
@@ -3553,6 +3503,81 @@
         "joriy"
       ],
       "posted_at": 1797180590.017618
+    },
+    {
+      "title": "Tabiiy gaz qazib olish hajmi kamayishining sabablari ma'lum qilindi",
+      "summary": "Yirik konlardagi zaxiralarning kamayib borishi va yangi konlar salohiyati pastligi gaz qazib olish hajmiga ta'sir qilmoqda. Mutaxassislar energiya resurslaridan tejamkor foydalanish tizimiga o'tish zarurligini ta'kidlashmoqda.",
+      "norm_title": "tabiiy gaz qazib olish hajmi kamayishining sabablari malum qilindi",
+      "topic_key": "tabiiy-gaz-qazib-olish",
+      "stems": [
+        "gaz",
+        "sabab",
+        "tabiiy",
+        "qazib",
+        "olish",
+        "kamay",
+        "hajm",
+        "lum"
+      ],
+      "posted_at": 1797230850.9780676
+    },
+    {
+      "title": "Sharof Muqimov og'ir xastalikni boshdan kechirdi",
+      "summary": "Sovuqda bosh kiyimzs yurgani oqibatida og'ir xastalikka uchragan Sharof Muqimov jarrohlik amaliyotini boshdan kechirdi va sog'ayish jarayonida.",
+      "norm_title": "sharof muqimov ogir xastalikni boshdan kechirdi",
+      "topic_key": "sharof-muqimov-salomatlik",
+      "stems": [
+        "kechir",
+        "xasta",
+        "bosh",
+        "muqimov",
+        "sharof"
+      ],
+      "posted_at": 1797230924.1321793
+    },
+    {
+      "title": "OKMK xodimlari o'rtasida shashka musobaqalari yakunlandi",
+      "summary": "Spartakiada-2026 doirasida o'tkazilgan shashka bellashuvlarida AGMK korxona va bo'linmalari xodimlari ikki guruhda o'zaro kuch sinashib, g'oliblikni qo'lga kiritdilar.",
+      "norm_title": "okmk xodimlari ortasida shashka musobaqalari yakunlandi",
+      "topic_key": "okmk-shashka-musobaqasi",
+      "stems": [
+        "xodim",
+        "okmk",
+        "rta",
+        "shash",
+        "musoba",
+        "yakunlan"
+      ],
+      "posted_at": 1797230948.3072717
+    },
+    {
+      "title": "Prezident AQSh kompaniyalari rahbarlari bilan uchrashdi",
+      "summary": "Davlat rahbari AQShning yetakchi kompaniyalari, jumladan “Honeywell”, “Traxys” va “Glencore” rahbarlari bilan muzokaralar o'tkazdi.",
+      "norm_title": "prezident aqsh kompaniyalari rahbarlari bilan uchrashdi",
+      "topic_key": "prezident-aqsh-kompaniyalari",
+      "stems": [
+        "kompaniya",
+        "uchrash",
+        "aqsh",
+        "rahbar",
+        "prezident"
+      ],
+      "posted_at": 1797230954.648252
+    },
+    {
+      "title": "Prezident AQSh savdo vaziri bilan muzokara o'tkazdi",
+      "summary": "Shavkat Mirziyoyev AQSh savdo vaziri Xovard Latnik bilan rasmiy muzokaralar o'tkazdi.",
+      "norm_title": "prezident aqsh savdo vaziri bilan muzokara otkazdi",
+      "topic_key": "prezident-aqsh-muzokara",
+      "stems": [
+        "savdo",
+        "tkaz",
+        "muzokara",
+        "vazir",
+        "aqsh",
+        "prezident"
+      ],
+      "posted_at": 1797231052.4904087
     }
   ]
 }
