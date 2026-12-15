@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87391,
-    "ao_agmk": 50984,
-    "olmaliqshaharpressa": 13964,
-    "olmaliq": 44681
+    "olmaliqhayoti": 87418,
+    "ao_agmk": 51011,
+    "olmaliqshaharpressa": 13988,
+    "olmaliq": 44703
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -631,169 +631,43 @@
     "olmaliq:44678": 1797303118.5987988,
     "olmaliq:44679": 1797303118.6054347,
     "olmaliq:44680": 1797303124.5092828,
-    "olmaliq:44681": 1797303131.119306
+    "olmaliq:44681": 1797303131.119306,
+    "olmaliqhayoti:87398": 1797372885.143762,
+    "olmaliqhayoti:87399": 1797372885.1493866,
+    "olmaliqhayoti:87401": 1797372885.197029,
+    "olmaliqhayoti:87402": 1797372885.2026587,
+    "olmaliqhayoti:87403": 1797372899.1002655,
+    "olmaliqhayoti:87404": 1797372905.9766605,
+    "olmaliqhayoti:87405": 1797372905.9833515,
+    "olmaliqhayoti:87406": 1797372966.8022697,
+    "olmaliqhayoti:87407": 1797372969.8114343,
+    "olmaliqhayoti:87408": 1797372993.1784616,
+    "olmaliqhayoti:87418": 1797373000.0085282,
+    "ao_agmk:50994": 1797373000.4337668,
+    "ao_agmk:50995": 1797373000.439681,
+    "ao_agmk:50997": 1797373000.4452353,
+    "ao_agmk:50998": 1797373000.4507344,
+    "ao_agmk:50999": 1797373000.4562447,
+    "ao_agmk:51002": 1797373014.195213,
+    "ao_agmk:51009": 1797373022.5780206,
+    "ao_agmk:51011": 1797373030.4807897,
+    "olmaliqshaharpressa:13967": 1797373040.915178,
+    "olmaliqshaharpressa:13970": 1797373050.464601,
+    "olmaliqshaharpressa:13971": 1797373062.4515553,
+    "olmaliqshaharpressa:13977": 1797373070.266394,
+    "olmaliqshaharpressa:13978": 1797373084.8442206,
+    "olmaliqshaharpressa:13988": 1797373088.7942014,
+    "olmaliq:44682": 1797373089.3253973,
+    "olmaliq:44691": 1797373089.3312562,
+    "olmaliq:44692": 1797373089.3368604,
+    "olmaliq:44693": 1797373089.3679748,
+    "olmaliq:44694": 1797373093.7953966,
+    "olmaliq:44695": 1797373101.5499706,
+    "olmaliq:44696": 1797373117.923243,
+    "olmaliq:44697": 1797373127.264967,
+    "olmaliq:44703": 1797373127.271334
   },
   "posted_articles": [
-    {
-      "title": "Olmaliqda ajrim yoqasiga kelib qolgan oilalar yarashtirildi",
-      "summary": "Olmaliq shahrida o'tkazilgan muhokama yig'ilishida mas'ullar va nuroniylar tashabbusi bilan ajrim yoqasidagi 2 ta oila tiklanib, 3 nafar farzandning yetim qolishining oldi olindi.",
-      "norm_title": "olmaliqda ajrim yoqasiga kelib qolgan oilalar yarashtirildi",
-      "topic_key": "olmaliq-oilalar-yarashuvi",
-      "stems": [
-        "ajrim",
-        "yarashtiril",
-        "oila",
-        "yoqa",
-        "kelib",
-        "qol"
-      ],
-      "posted_at": 1795634846.1534832
-    },
-    {
-      "title": "Shahar hokimi obodonlashtirish ishlarini ko'zdan kechirdi",
-      "summary": "Olmaliq shahar hokimi Bahodir Meliyev hududdagi obodonlashtirish ishlari hamda \"Oydin\" dehqon bozoridagi jarayonlar bilan tanishib, mas'ullarga tegishli topshiriqlar berdi.",
-      "norm_title": "shahar hokimi obodonlashtirish ishlarini kozdan kechirdi",
-      "topic_key": "olmaliq-hokim-obodonlashtirish",
-      "stems": [
-        "hokim",
-        "kechir",
-        "obodonlash",
-        "ish",
-        "zdan"
-      ],
-      "posted_at": 1795634853.2219017
-    },
-    {
-      "title": "Olmaliqda yosh nikohlanuvchilar uchun o'quv mashg'uloti o'tkazildi",
-      "summary": "Olmaliq shahar Oila va xotin-qizlar bo'limi tomonidan yoshlarni oilaviy hayotga tayyorlash maqsadida navbatdagi ma'naviy-ma'rifiy mashg'ulot tashkil etilib, faol ishtirokchilarga sertifikatlar topshirildi.",
-      "norm_title": "olmaliqda yosh nikohlanuvchilar uchun oquv mashguloti otkazildi",
-      "topic_key": "yosh-nikohlanuvchilar-oqish",
-      "stems": [
-        "mashg",
-        "tkazil",
-        "nikohlanuvch",
-        "ulot",
-        "quv",
-        "yosh"
-      ],
-      "posted_at": 1795634863.7066116
-    },
-    {
-      "title": "Olmaliq maktab o'quvchilari TDTUda ekskursiyada bo'ldi",
-      "summary": "Olmaliq shahridagi 1- va 2-umumta'lim maktabi o'quvchilari Islom Karimov nomidagi Toshkent davlat texnika universitetida bo'lib, muhandislik sohalari va zamonaviy texnologiyalar bilan tanishdilar.",
-      "norm_title": "olmaliq maktab oquvchilari tdtuda ekskursiyada boldi",
-      "topic_key": "olmaliq-maktab-tdtu-ekskursiya",
-      "stems": [
-        "maktab",
-        "quvch",
-        "ldi",
-        "tdtu",
-        "ekskursiya"
-      ],
-      "posted_at": 1795634876.6703124
-    },
-    {
-      "title": "Olmaliq shahri uchun kunlik namoz vaqtlari",
-      "summary": "26-noyabr payshanba kuni uchun Olmaliq shahridagi 5 vaqt namoz va quyosh chiqish vaqtlari e'lon qilindi.",
-      "norm_title": "olmaliq shahri uchun kunlik namoz vaqtlari",
-      "topic_key": "namoz-vaqtlari-olmaliq",
-      "stems": [
-        "shahr",
-        "namoz",
-        "vaqt"
-      ],
-      "posted_at": 1795634892.5011895
-    },
-    {
-      "title": "Olmaliqlik o'quvchi viloyat olimpiadasida 1-o'rinni egalladi",
-      "summary": "Olmaliq shahridagi 18-maktabning 10-sinf o'quvchisi Diyorbek Boburov informatika fanidan viloyat olimpiadasida 149 ball to'plab, faxrli 1-o'rinni qo'lga kiritdi.",
-      "norm_title": "olmaliqlik oquvchi viloyat olimpiadasida 1orinni egalladi",
-      "topic_key": "olimpiada-viloyat-bosqichi",
-      "stems": [
-        "egall",
-        "rin",
-        "quvch",
-        "olimpia"
-      ],
-      "posted_at": 1795691081.2950096
-    },
-    {
-      "title": "AGMK korrupsiyaga qarshi kurashish kanallarini eslatdi",
-      "summary": "AGMK korrupsiya holatlari haqida xabar berish uchun Telegram bot, ishonch telefonlari va elektron pochta manzillarini e'lon qildi.",
-      "norm_title": "agmk korrupsiyaga qarshi kurashish kanallarini eslatdi",
-      "topic_key": "agmk-korrupsiyaga-qarshi",
-      "stems": [
-        "korrupsiya",
-        "kanal",
-        "eslat",
-        "agmk",
-        "qarsh",
-        "kurash"
-      ],
-      "posted_at": 1795691157.211809
-    },
-    {
-      "title": "AGMKda Zakovat intellektual o'yini g'oliblari aniqlandi",
-      "summary": "Xalqaro korrupsiyaga qarshi kurashish kuniga bag'ishlangan haftalik doirasida o'tkazilgan bellashuvda 3-MBF jamoasi 1-o'rinni egalladi.",
-      "norm_title": "agmkda zakovat intellektual oyini goliblari aniqlandi",
-      "topic_key": "agmk-zakovat-goliblari",
-      "stems": [
-        "olib",
-        "yin",
-        "intellektual",
-        "aniqlan",
-        "agmk",
-        "zakovat"
-      ],
-      "posted_at": 1795691182.8207803
-    },
-    {
-      "title": "Iste'molchilar huquqlarini himoya qilish bo'yicha chellenj davom etmoqda",
-      "summary": "Raqubat qo'mitasi tomonidan e'lon qilingan chellenjda 200 dan ortiq ishtirokchi ro'yxatdan o'tib, do'konlardagi narxlar va muddatlar bilan bog'liq 20 ga yaqin kamchiliklar bartaraf etildi.",
-      "norm_title": "istemolchilar huquqlarini himoya qilish boyicha chellenj davom etmoqda",
-      "topic_key": "raqobat-qomitasi-chellenj",
-      "stems": [
-        "davom",
-        "iste",
-        "chellenj",
-        "yicha",
-        "molch",
-        "huquq",
-        "himoya",
-        "etmoq"
-      ],
-      "posted_at": 1795691224.1787198
-    },
-    {
-      "title": "Olmaliqda prezident maktubi mazmuni yoshlarga yetkazildi",
-      "summary": "Olmaliqdagi 3-sonli texnikumda o'quvchi-yoshlar ishtirokida Prezident maktubining mazmun-mohiyatiga bag'ishlangan ma'naviy-ma'rifiy uchrashuv bo'lib o'tdi.",
-      "norm_title": "olmaliqda prezident maktubi mazmuni yoshlarga yetkazildi",
-      "topic_key": "prezident-maktubi-yoshlar",
-      "stems": [
-        "mazmu",
-        "yetkazil",
-        "prezident",
-        "maktub",
-        "yosh"
-      ],
-      "posted_at": 1795691280.1101265
-    },
-    {
-      "title": "Chet el avtomobillarining O'zbekistonda bo'lish muddati uzaytirilishi mumkin",
-      "summary": "O'zbekistonda xorijiy avtotransport vositalarining mamlakatda bo'lish muddati 90 kundan 180 kungacha uzaytirilishi ko'zda tutilmoqda. Qonun loyihasi Qonunchilik palatasida birinchi o'qishda ma'qullandi.",
-      "norm_title": "chet el avtomobillarining ozbekistonda bolish muddati uzaytirilishi mumkin",
-      "topic_key": "chet-el-avto-muddati",
-      "stems": [
-        "uzay",
-        "avtomobil",
-        "mumkin",
-        "zbekiston",
-        "muddat",
-        "lish",
-        "chet"
-      ],
-      "posted_at": 1795691400.2844908
-    },
     {
       "title": "Toshkent yirik xalqaro aviatsiya xabiga aylantiriladi",
       "summary": "O'zbekiston 2030 yilgacha Yevropa, Xitoy va Hindistonni bog'lovchi yirik aviatsiya xabiga aylanib, transit yo'nalishlarini Toshkent orqali amalga oshirishni rejalashtirmoqda.",
@@ -3611,6 +3485,175 @@
         "fuqaro"
       ],
       "posted_at": 1797303124.5132754
+    },
+    {
+      "title": "Tadbirkorlar avtomobiliga kompaniya logotipini bepul joylashtirishi mumkin",
+      "summary": "Raqobat qo'mitasiga ko'ra, my.gov.uz orqali elektron xabarnoma yuborib, avtomobilga kompaniya logotipini bepul joylashtirish mumkin. Agar logotip yoniga reklama shiori qo'shilsa, yig'im undiriladi.",
+      "norm_title": "tadbirkorlar avtomobiliga kompaniya logotipini bepul joylashtirishi mumkin",
+      "topic_key": "avto-kompaniya-logotipi",
+      "stems": [
+        "avtomobil",
+        "mumkin",
+        "bepul",
+        "joylashtir",
+        "tadbirkor",
+        "kompaniya",
+        "logotip"
+      ],
+      "posted_at": 1797372899.1033804
+    },
+    {
+      "title": "Uy hayvonlariga pasport olish majburiyligi haqidagi xabarlarga munosabat bildirildi",
+      "summary": "1-yanvardan uy hayvonlariga pasport olinmasa jarima solinishi haqida tarqalgan xabarlar bo'yicha mas'ul xodim rasmiy tushuntirish berdi.",
+      "norm_title": "uy hayvonlariga pasport olish majburiyligi haqidagi xabarlarga munosabat bildirildi",
+      "topic_key": "uy-hayvonlari-pasport-jarima",
+      "stems": [
+        "munosabat",
+        "majburiy",
+        "olish",
+        "bildiril",
+        "hayvon",
+        "pasport",
+        "haq"
+      ],
+      "posted_at": 1797372966.8054173
+    },
+    {
+      "title": "Chodak kon boshqarmasida texnologik modernizatsiya bosqichi",
+      "summary": "AGMK tarkibidagi Chodak kon boshqarmasi ishlab chiqarishdagi salmoqli yutuqlar, texnologik yangilanish hamda ekologik barqarorlik ko'rsatkichlari bilan yilni yakunlamoqda.",
+      "norm_title": "chodak kon boshqarmasida texnologik modernizatsiya bosqichi",
+      "topic_key": "chodak-kon-modernizatsiya",
+      "stems": [
+        "boshqarma",
+        "kon",
+        "chodak",
+        "modernizatsiya",
+        "texnologik",
+        "bosqich"
+      ],
+      "posted_at": 1797373014.198756
+    },
+    {
+      "title": "AGMK Portlovchi materiallar zavodida bo'sh ish o'rinlari e'lon qilindi",
+      "summary": "15–30-dekabr kunlari AGMK Portlovchi materiallar zavodi avtobus va yuk ortuvchi haydovchisi, shinomontajchi hamda tog'-kon ishchisi lavozimlariga rezyumelar qabul qiladi.",
+      "norm_title": "agmk portlovchi materiallar zavodida bosh ish orinlari elon qilindi",
+      "topic_key": "agmk-portlovchi-zavod-vakansiya",
+      "stems": [
+        "agmk",
+        "ish",
+        "lon",
+        "material",
+        "portlovch",
+        "zavod",
+        "rin"
+      ],
+      "posted_at": 1797373022.5812669
+    },
+    {
+      "title": "OKMKda Yangi yil archasi qad rostladi",
+      "summary": "Olmaliq kon-metallurgiya kombinatida Yangi yil bayrami munosabati bilan bosh archa o‘rnatildi.",
+      "norm_title": "okmkda yangi yil archasi qad rostladi",
+      "topic_key": "okmk-yangi-yil-archasi",
+      "stems": [
+        "archa",
+        "qad",
+        "okmk",
+        "rostl"
+      ],
+      "posted_at": 1797373030.4838922
+    },
+    {
+      "title": "Olmaliqda xotin-qizlar uchun shaxsiy qabul oʻtkazildi",
+      "summary": "Olmaliq shahar hokimi oʻrinbosari Gulnoza Sabriyeva oʻtkazgan shaxsiy qabulda xotin-qizlarning bandlik, moddiy yordam va oilaviy masalalarga oid murojaatlari koʻrib chiqilib, masʼullarga topshiriqlar berildi.",
+      "norm_title": "olmaliqda xotinqizlar uchun shaxsiy qabul oʻtkazildi",
+      "topic_key": "xotin-qizlar-shaxsiy-qabul",
+      "stems": [
+        "shaxsiy",
+        "xotin",
+        "qiz",
+        "qabul",
+        "otkazil"
+      ],
+      "posted_at": 1797373040.9199927
+    },
+    {
+      "title": "Olmaliqda Yangi yil bayrami sababli ayrim yo'llar vaqtincha yopiladi",
+      "summary": "Yangi yil bayrami munosabati bilan 17-dekabrdan 12-yanvargacha Alisher Navoiy va Obihayot ko'chalarining ba'zi qismlarida avtomobillar harakati cheklanadi. Amir Temur shoh ko'chasida esa harakat davom etadi.",
+      "norm_title": "olmaliqda yangi yil bayrami sababli ayrim yollar vaqtincha yopiladi",
+      "topic_key": "yollar-yopilishi-yangi-yil",
+      "stems": [
+        "ayrim",
+        "bayram",
+        "vaqtincha",
+        "llar",
+        "yop"
+      ],
+      "posted_at": 1797373050.467715
+    },
+    {
+      "title": "Olmaliq shahar IIB boshlig'i Kamalak mahallasini o'rgandi",
+      "summary": "Polkovnik Sherzod Shermatov Kamalak mahallasida aholi turmush sharoiti va xavfsizlik holatini o'rganib, aniqlangan muammolarni hal etish bo'yicha mas'ullarga ko'rsatmalar berdi.",
+      "norm_title": "olmaliq shahar iib boshligi kamalak mahallasini organdi",
+      "topic_key": "kamalak-mahalla-organish",
+      "stems": [
+        "mahalla",
+        "boshlig",
+        "rgan",
+        "iib",
+        "kamalak"
+      ],
+      "posted_at": 1797373062.454789
+    },
+    {
+      "title": "Olmaliq davlat texnika institutida talaba qizlar bilan uchrashuv o'tkazildi",
+      "summary": "Olmaliq davlat texnika instituti talabalar turar joyida xotin-qizlarni tazyiq va zo'ravonlikdan himoya qilish hamda yashash sharoitlarini o'rganish bo'yicha profilaktik muloqot tashkil etildi.",
+      "norm_title": "olmaliq davlat texnika institutida talaba qizlar bilan uchrashuv otkazildi",
+      "topic_key": "talaba-qizlar-profilaktika-uchrashuv",
+      "stems": [
+        "tex",
+        "talaba",
+        "institut",
+        "uchrashuv",
+        "davlat",
+        "qiz",
+        "tkazil"
+      ],
+      "posted_at": 1797373070.2694736
+    },
+    {
+      "title": "Maktab va bog'chalarga ishga kirish tartibi o'zgaradi",
+      "summary": "2027-yil 1-iyuldan boshlab bog'cha va maktablardagi bo'sh o'rinlarga pedagoglar elektron platforma hamda test natijalaridagi eng yuqori ball asosida ishga qabul qilinadi.",
+      "norm_title": "maktab va bogchalarga ishga kirish tartibi ozgaradi",
+      "topic_key": "maktab-bogcha-ishga-kirish",
+      "stems": [
+        "maktab",
+        "bog",
+        "cha",
+        "zgar",
+        "kir",
+        "ish",
+        "tartib"
+      ],
+      "posted_at": 1797373093.7985818
+    },
+    {
+      "title": "O'zbekistonlik 13 nafar olim dunyoning eng kuchli 2 foiz tadqiqotchisi qatoriga kirdi",
+      "summary": "Stenford universiteti tomonidan tuzilgan 2026-yilgi xalqaro reytingga O'zbekistonning 13 nafar olimi kiritildi.",
+      "norm_title": "ozbekistonlik 13 nafar olim dunyoning eng kuchli 2 foiz tadqiqotchisi qatoriga kirdi",
+      "topic_key": "stenford-olimlar-reytingi",
+      "stems": [
+        "tadqiqotch",
+        "foiz",
+        "qator",
+        "olim",
+        "kuchl",
+        "kir",
+        "zbekiston",
+        "eng",
+        "nafar",
+        "dunyo"
+      ],
+      "posted_at": 1797373101.5532742
     }
   ]
 }
