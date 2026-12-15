@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87377,
-    "ao_agmk": 50958,
-    "olmaliqshaharpressa": 13942,
-    "olmaliq": 44665
+    "olmaliqhayoti": 87391,
+    "ao_agmk": 50984,
+    "olmaliqshaharpressa": 13964,
+    "olmaliq": 44681
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -594,71 +594,46 @@
     "olmaliqshaharpressa:13942": 1797231067.0245905,
     "olmaliq:44663": 1797231099.9365468,
     "olmaliq:44664": 1797231103.0368505,
-    "olmaliq:44665": 1797231103.5188243
+    "olmaliq:44665": 1797231103.5188243,
+    "olmaliqhayoti:87378": 1797303058.2402706,
+    "olmaliqhayoti:87379": 1797303058.2470047,
+    "olmaliqhayoti:87380": 1797303058.253674,
+    "olmaliqhayoti:87381": 1797303058.2604015,
+    "olmaliqhayoti:87382": 1797303058.267129,
+    "olmaliqhayoti:87383": 1797303058.273675,
+    "olmaliqhayoti:87384": 1797303058.280183,
+    "olmaliqhayoti:87385": 1797303058.286728,
+    "olmaliqhayoti:87386": 1797303058.293467,
+    "olmaliqhayoti:87387": 1797303058.299885,
+    "olmaliqhayoti:87388": 1797303058.3063712,
+    "olmaliqhayoti:87389": 1797303063.581463,
+    "olmaliqhayoti:87390": 1797303068.0821042,
+    "olmaliqhayoti:87391": 1797303068.7137103,
+    "ao_agmk:50967": 1797303069.194457,
+    "ao_agmk:50977": 1797303077.378447,
+    "ao_agmk:50984": 1797303087.0469644,
+    "olmaliqshaharpressa:13943": 1797303087.6501105,
+    "olmaliqshaharpressa:13953": 1797303087.6606126,
+    "olmaliqshaharpressa:13954": 1797303087.6676314,
+    "olmaliqshaharpressa:13955": 1797303087.6744716,
+    "olmaliqshaharpressa:13956": 1797303087.6811955,
+    "olmaliqshaharpressa:13957": 1797303087.687866,
+    "olmaliqshaharpressa:13958": 1797303087.6946194,
+    "olmaliqshaharpressa:13959": 1797303087.7013266,
+    "olmaliqshaharpressa:13960": 1797303094.580564,
+    "olmaliqshaharpressa:13962": 1797303103.61622,
+    "olmaliqshaharpressa:13963": 1797303111.2400885,
+    "olmaliqshaharpressa:13964": 1797303118.034174,
+    "olmaliq:44666": 1797303118.5717893,
+    "olmaliq:44675": 1797303118.57895,
+    "olmaliq:44676": 1797303118.5855982,
+    "olmaliq:44677": 1797303118.5922267,
+    "olmaliq:44678": 1797303118.5987988,
+    "olmaliq:44679": 1797303118.6054347,
+    "olmaliq:44680": 1797303124.5092828,
+    "olmaliq:44681": 1797303131.119306
   },
   "posted_articles": [
-    {
-      "title": "O‘zbekiston dunyoning eng xavfsiz davlatlari top-30 taligiga kirdi",
-      "summary": "\"CEOWORLD Magazine\" reytingida O‘zbekiston 198 ta mamlakat orasida 27-o‘rinni egallab, Markaziy Osiyoda yetakchilikni qo‘lga kiritdi.",
-      "norm_title": "ozbekiston dunyoning eng xavfsiz davlatlari top30 taligiga kirdi",
-      "topic_key": "uzbekiston-xavfsizlik-reytingi",
-      "stems": [
-        "zbekiston",
-        "eng",
-        "talig",
-        "kir",
-        "dunyo",
-        "davlat",
-        "xavfsiz",
-        "top"
-      ],
-      "posted_at": 1795634719.580147
-    },
-    {
-      "title": "OKMKda yirik investitsiya loyihalariga bag‘ishlangan press-tur o‘tkazildi",
-      "summary": "25-noyabr kuni Olmaliq KMKda OAV vakillari va jurnalistlar uchun kombinatning yirik investitsiya loyihalariga bag‘ishlangan press-tur hamda ochiq eshiklar kuni o‘tkazildi.",
-      "norm_title": "okmkda yirik investitsiya loyihalariga bagishlangan presstur otkazildi",
-      "topic_key": "okmk-press-tur-investitsiya",
-      "stems": [
-        "yirik",
-        "okmk",
-        "tkazil",
-        "bag",
-        "investitsiya",
-        "press",
-        "loyiha",
-        "ishlan",
-        "tur"
-      ],
-      "posted_at": 1795634763.3097107
-    },
-    {
-      "title": "OKMK rahbariyatining MTMZda sayyor qabuli bo‘lib o‘tdi",
-      "summary": "Markaziy ta'mirlash mexanika zavodida o‘tkazilgan sayyor qabulda ishchi-xodimlarning murojaatlari ko‘rib chiqilib, ularni hal etish bo‘yicha tegishli topshiriqlar berildi.",
-      "norm_title": "okmk rahbariyatining mtmzda sayyor qabuli bolib otdi",
-      "topic_key": "okmk-sayyor-qabul",
-      "stems": [
-        "tdi",
-        "mtmz",
-        "okmk",
-        "qabul",
-        "sayyor",
-        "rahbariyat",
-        "lib"
-      ],
-      "posted_at": 1795634775.3746355
-    },
-    {
-      "title": "Olmaliqda yangi rahbar tayinlandi",
-      "summary": "Yuldashev Akrom Akmalovich “Angren Bunyod fayz” MCHJning Olmaliq shahar filiali direktori lavozimiga tayinlandi. Ungacha u shahar FVB boshlig'i lavozimida ishlagan.",
-      "norm_title": "olmaliqda yangi rahbar tayinlandi",
-      "topic_key": "yuldashev-akrom-tayinlov",
-      "stems": [
-        "rahbar",
-        "tayinlan"
-      ],
-      "posted_at": 1795634823.9770713
-    },
     {
       "title": "Olmaliqda ajrim yoqasiga kelib qolgan oilalar yarashtirildi",
       "summary": "Olmaliq shahrida o'tkazilgan muhokama yig'ilishida mas'ullar va nuroniylar tashabbusi bilan ajrim yoqasidagi 2 ta oila tiklanib, 3 nafar farzandning yetim qolishining oldi olindi.",
@@ -3578,6 +3553,64 @@
         "prezident"
       ],
       "posted_at": 1797231052.4904087
+    },
+    {
+      "title": "Gaz plitasi alangasi rangi haqida FVV tavsiyasi",
+      "summary": "Favqulodda vaziyatlar vazirligi gaz plitasidagi konforka alangasining me'yoriy holatdagi rangi bo'yicha tavsiyalar berdi.",
+      "norm_title": "gaz plitasi alangasi rangi haqida fvv tavsiyasi",
+      "topic_key": "gaz-plitasi-alangasi-fvv",
+      "stems": [
+        "tavsiya",
+        "rang",
+        "alan",
+        "gaz",
+        "fvv",
+        "plita"
+      ],
+      "posted_at": 1797303094.587042
+    },
+    {
+      "title": "Qish mavsumida yong'in xavfsizligi qoidalariga rioya qiling",
+      "summary": "Yong'in xavfsizligi oyligi doirasida FVV fuqarolarni qish mavsumida yong'in xavfsizligi qoidalariga qat'iy rioya qilishga chaqirmoqda.",
+      "norm_title": "qish mavsumida yongin xavfsizligi qoidalariga rioya qiling",
+      "topic_key": "yongin-xavfsizligi-oyligi",
+      "stems": [
+        "qish",
+        "rioya",
+        "yong",
+        "qoi",
+        "xavfsiz",
+        "qiling",
+        "mavsum"
+      ],
+      "posted_at": 1797303103.6200995
+    },
+    {
+      "title": "Toshkent viloyati hokimligining gaz taʼminoti boʻyicha munosabati",
+      "summary": "Toshkent viloyati hokimligi Axborot xizmati ijtimoiy tarmoqlarda tabiiy gaz taʼminoti boʻyicha tarqalgan xabarlar yuzasidan rasmiy bayonot berdi.",
+      "norm_title": "toshkent viloyati hokimligining gaz taʼminoti boʻyicha munosabati",
+      "topic_key": "gaz-taaminoti-munosabat",
+      "stems": [
+        "gaz",
+        "taminot",
+        "munosabat",
+        "hokimlig"
+      ],
+      "posted_at": 1797303111.2451901
+    },
+    {
+      "title": "Olmaliqda işsiz fuqarolar uchun navbatdagi suhbat taşkil etildi",
+      "summary": "Kambag'allikni qisqartirish va bandlik bo'limi hamda Yoshlar ishlari agentligi hamkorligida o'tkazilgan tadbirda 48 nafar fuqaro ishtirok etib, ulardan 18 nafari doimiy ishga yo'naltirildi.",
+      "norm_title": "olmaliqda işsiz fuqarolar uchun navbatdagi suhbat taşkil etildi",
+      "topic_key": "bandlik-va-ish-bilan-taminlash",
+      "stems": [
+        "navbat",
+        "takil",
+        "isiz",
+        "suhbat",
+        "fuqaro"
+      ],
+      "posted_at": 1797303124.5132754
     }
   ]
 }
