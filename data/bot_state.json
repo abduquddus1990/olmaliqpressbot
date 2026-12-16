@@ -1,8 +1,8 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87418,
-    "ao_agmk": 51011,
-    "olmaliqshaharpressa": 13988,
+    "olmaliqhayoti": 87438,
+    "ao_agmk": 51052,
+    "olmaliqshaharpressa": 14024,
     "olmaliq": 44703
   },
   "processed_messages": {
@@ -665,77 +665,27 @@
     "olmaliq:44695": 1797373101.5499706,
     "olmaliq:44696": 1797373117.923243,
     "olmaliq:44697": 1797373127.264967,
-    "olmaliq:44703": 1797373127.271334
+    "olmaliq:44703": 1797373127.271334,
+    "olmaliqhayoti:87419": 1797414738.8094683,
+    "olmaliqhayoti:87420": 1797414833.8996756,
+    "olmaliqhayoti:87421": 1797414833.9057643,
+    "olmaliqhayoti:87422": 1797414905.71072,
+    "olmaliqhayoti:87423": 1797414905.716807,
+    "olmaliqhayoti:87424": 1797414947.229335,
+    "olmaliqhayoti:87432": 1797414950.238311,
+    "olmaliqhayoti:87433": 1797414983.685352,
+    "olmaliqhayoti:87437": 1797414994.3927839,
+    "olmaliqhayoti:87438": 1797414994.3988469,
+    "ao_agmk:51029": 1797415067.892745,
+    "ao_agmk:51039": 1797415098.0274954,
+    "ao_agmk:51043": 1797415101.036524,
+    "ao_agmk:51044": 1797415144.0078735,
+    "ao_agmk:51050": 1797415147.0173857,
+    "ao_agmk:51052": 1797415186.8149037,
+    "olmaliqshaharpressa:14023": 1797415224.360896,
+    "olmaliqshaharpressa:14024": 1797415279.7716122
   },
   "posted_articles": [
-    {
-      "title": "Toshkent yirik xalqaro aviatsiya xabiga aylantiriladi",
-      "summary": "O'zbekiston 2030 yilgacha Yevropa, Xitoy va Hindistonni bog'lovchi yirik aviatsiya xabiga aylanib, transit yo'nalishlarini Toshkent orqali amalga oshirishni rejalashtirmoqda.",
-      "norm_title": "toshkent yirik xalqaro aviatsiya xabiga aylantiriladi",
-      "topic_key": "toshkent-aviatsiya-xabi",
-      "stems": [
-        "xalqaro",
-        "aylan",
-        "xab",
-        "aviatsiya",
-        "yirik"
-      ],
-      "posted_at": 1795723559.9881954
-    },
-    {
-      "title": "Ozbekiston aholisining orta yoshi malum qilindi",
-      "summary": "2026 yil 1 yanvar holatiga Ozbekiston aholisining orta yoshi 29,6 yoshni tashkil etdi. Eng yuqori orta yosh Toshkent shahrida (33,6 yosh), eng pasti esa Surxondaryo viloyatida (27,4 yosh) qayd etildi.",
-      "norm_title": "ozbekiston aholisining orta yoshi malum qilindi",
-      "topic_key": "ozbekiston-aholisi-orta-yoshi",
-      "stems": [
-        "ozbekiston",
-        "yosh",
-        "orta",
-        "ahol"
-      ],
-      "posted_at": 1795723569.6425917
-    },
-    {
-      "title": "Germaniya delegatsiyasi OKMK faoliyati bilan tanishdi",
-      "summary": "25-noyabr kuni Germaniya ishbilarmon doiralari vakillari Olmaliq kon-metallurgiya kombinatiga tashrif buyurib, o'zaro hamkorlik aloqalarini muhokama qilishdi.",
-      "norm_title": "germaniya delegatsiyasi okmk faoliyati bilan tanishdi",
-      "topic_key": "germaniya-delegatsiyasi-okmk",
-      "stems": [
-        "delegatsiya",
-        "okmk",
-        "germaniya",
-        "faoliyat",
-        "tan"
-      ],
-      "posted_at": 1795723609.6512756
-    },
-    {
-      "title": "Qoʻriqlash xizmatlari sifati oshiriladi",
-      "summary": "Prezident Shavkat Mirziyoyev qoʻriqlash xizmatlari sifati va qamrovi darajasini oshirish yuzasidan oʻtkazilgan taqdimot bilan tanishdi.",
-      "norm_title": "qoʻriqlash xizmatlari sifati oshiriladi",
-      "topic_key": "prezident-quriqlash-xizmati",
-      "stems": [
-        "qoriqlash",
-        "sifat",
-        "xizmat",
-        "oshir"
-      ],
-      "posted_at": 1795723656.157109
-    },
-    {
-      "title": "Olmaliqda Rahbar va yoshlar uchrashuvi bo'lib o'tdi",
-      "summary": "Olmaliq shahar ta'lim bo'limi boshlig'i X. Turğunboyev boshchiligida maktablarda ochiq muloqotlar tashkil etilib, o'quvchilarning muammo va takliflari muhokama qilindi.",
-      "norm_title": "olmaliqda rahbar va yoshlar uchrashuvi bolib otdi",
-      "topic_key": "rahbar-va-yoshlar-uchrashuvi",
-      "stems": [
-        "tdi",
-        "lib",
-        "rahbar",
-        "uchrashuv",
-        "yosh"
-      ],
-      "posted_at": 1795723717.13604
-    },
     {
       "title": "Olmaliqda zo‘ravonlikka qarshi 16 kunlik aksiya boshlandi",
       "summary": "25-noyabrdan 10-dekabrgacha shahrimizda xotin-qizlar va bolalarga nisbatan zo‘ravonlikning oldini olishga qaratilgan targ‘ibot tadbirlari o‘tkazilmoqda.",
@@ -3654,6 +3604,86 @@
         "dunyo"
       ],
       "posted_at": 1797373101.5532742
+    },
+    {
+      "title": "Olmaliqda tadbirkorlar bilan navbatdagi ochiq muloqot o'tkazildi",
+      "summary": "Shahar hokimining birinchi o'rinbosari va prokuror raisligida o'tgan uchrashuvda 10 nafarga yaqin tadbirkorning kredit, ko'kalamzorlashtirish va boshqa masaladagi murojaatlari tinglandi.",
+      "norm_title": "olmaliqda tadbirkorlar bilan navbatdagi ochiq muloqot otkazildi",
+      "topic_key": "tadbirkorlar-muloqoti-olmaliq",
+      "stems": [
+        "tadbirkor",
+        "muloqot",
+        "ochiq",
+        "tkazil",
+        "navbat"
+      ],
+      "posted_at": 1797414947.2323937
+    },
+    {
+      "title": "7 nafar ibratli ayol “Mo‘tabar ayol” ko‘krak nishoni bilan taqdirlandi",
+      "summary": "“Yil ayoli — 2026” milliy tanlovi doirasida muvaffaqiyatli va iqtidorli farzandlarni tarbiyalagan 7 nafar ibratli ayol “Mo‘tabar ayol” ko‘krak nishoni bilan mukofotlandi.",
+      "norm_title": "7 nafar ibratli ayol motabar ayol kokrak nishoni bilan taqdirlandi",
+      "topic_key": "motabar-ayol-mukofoti",
+      "stems": [
+        "nafar",
+        "ayol",
+        "ibratl",
+        "tabar",
+        "taqdirlan",
+        "nisho",
+        "krak"
+      ],
+      "posted_at": 1797414983.688478
+    },
+    {
+      "title": "OKMKda Germaniya standartlari bo‘yicha dual ta’lim imtihonlari o‘tkazilmoqda",
+      "summary": "Olmaliq kon-metallurgiya kombinatida malakali kadrlar tayyorlash va yoshlarning amaliy ko‘nikmalarini oshirish maqsadida Germaniya tajribasiga asoslangan dual ta’lim tizimi imtihonlari bo‘lib o‘tmoqda.",
+      "norm_title": "okmkda germaniya standartlari boyicha dual talim imtihonlari otkazilmoqda",
+      "topic_key": "okmk-germaniya-dual-talim",
+      "stems": [
+        "lim",
+        "imtihon",
+        "okmk",
+        "germaniya",
+        "standart",
+        "dual",
+        "yicha",
+        "tkaz"
+      ],
+      "posted_at": 1797415098.0306242
+    },
+    {
+      "title": "OKMKda raqamlashtirish va korrupsiyaga qarshi kurash mavzusida matbuot anjumani o‘tkazilmoqda",
+      "summary": "Milliy matbuot markazida o‘tayotgan tadbirda kombinatda raqamlashtirish korrupsiyaga qarshi kurash quroli ekanligi va sun'iy intellektni joriy etish masalalari muhokama qilinmoqda.",
+      "norm_title": "okmkda raqamlashtirish va korrupsiyaga qarshi kurash mavzusida matbuot anjumani otkazilmoqda",
+      "topic_key": "okmk-matbuot-anjumani-raqamlashtirish",
+      "stems": [
+        "mavzu",
+        "korrupsiya",
+        "qarsh",
+        "raqamlash",
+        "okmk",
+        "anjuma",
+        "matbuot",
+        "kurash",
+        "tkaz"
+      ],
+      "posted_at": 1797415144.0114794
+    },
+    {
+      "title": "Isitish pechlarini xavfsiz o'rnatish bo'yicha tavsiyalar",
+      "summary": "Mutaxassislar isitish pechlarini to'g'ri o'rnatish va ulardan xavfsiz foydalanish bo'yicha videoqo'llanma taqdim etdi.",
+      "norm_title": "isitish pechlarini xavfsiz ornatish boyicha tavsiyalar",
+      "topic_key": "isitish-pechi-xavfsizlik",
+      "stems": [
+        "tavsiya",
+        "isit",
+        "xavfsiz",
+        "rnat",
+        "pech",
+        "yicha"
+      ],
+      "posted_at": 1797415224.3640642
     }
   ]
 }
