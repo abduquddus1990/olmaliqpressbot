@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87438,
-    "ao_agmk": 51052,
-    "olmaliqshaharpressa": 14024,
-    "olmaliq": 44703
+    "olmaliqhayoti": 87451,
+    "ao_agmk": 51064,
+    "olmaliqshaharpressa": 14070,
+    "olmaliq": 44745
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -683,188 +683,37 @@
     "ao_agmk:51050": 1797415147.0173857,
     "ao_agmk:51052": 1797415186.8149037,
     "olmaliqshaharpressa:14023": 1797415224.360896,
-    "olmaliqshaharpressa:14024": 1797415279.7716122
+    "olmaliqshaharpressa:14024": 1797415279.7716122,
+    "olmaliqhayoti:87439": 1797450138.8196263,
+    "olmaliqhayoti:87441": 1797450138.828183,
+    "olmaliqhayoti:87442": 1797450214.4068844,
+    "olmaliqhayoti:87443": 1797450245.705854,
+    "olmaliqhayoti:87444": 1797450254.9535446,
+    "olmaliqhayoti:87445": 1797450271.1891117,
+    "olmaliqhayoti:87446": 1797450308.1319044,
+    "olmaliqhayoti:87448": 1797450308.1396499,
+    "olmaliqhayoti:87449": 1797450310.5923612,
+    "olmaliqhayoti:87450": 1797450310.6000006,
+    "olmaliqhayoti:87451": 1797450347.541002,
+    "ao_agmk:51057": 1797450358.3627899,
+    "ao_agmk:51062": 1797450393.2274392,
+    "ao_agmk:51063": 1797450396.9551642,
+    "ao_agmk:51064": 1797450431.2740428,
+    "olmaliqshaharpressa:14036": 1797450450.8176613,
+    "olmaliqshaharpressa:14054": 1797450457.7048173,
+    "olmaliqshaharpressa:14055": 1797450503.2515554,
+    "olmaliqshaharpressa:14065": 1797450506.4416978,
+    "olmaliqshaharpressa:14066": 1797450510.7844937,
+    "olmaliqshaharpressa:14070": 1797450518.0966282,
+    "olmaliq:44718": 1797450521.6645818,
+    "olmaliq:44727": 1797450521.6727388,
+    "olmaliq:44728": 1797450558.1547356,
+    "olmaliq:44735": 1797450560.8836446,
+    "olmaliq:44736": 1797450568.7224119,
+    "olmaliq:44744": 1797450572.2111647,
+    "olmaliq:44745": 1797450584.5729258
   },
   "posted_articles": [
-    {
-      "title": "Olmaliqda zo‘ravonlikka qarshi 16 kunlik aksiya boshlandi",
-      "summary": "25-noyabrdan 10-dekabrgacha shahrimizda xotin-qizlar va bolalarga nisbatan zo‘ravonlikning oldini olishga qaratilgan targ‘ibot tadbirlari o‘tkazilmoqda.",
-      "norm_title": "olmaliqda zoravonlikka qarshi 16 kunlik aksiya boshlandi",
-      "topic_key": "zoravonlikka-qarshi-aksiya",
-      "stems": [
-        "ravon",
-        "aksiya",
-        "qarsh"
-      ],
-      "posted_at": 1795723724.5555644
-    },
-    {
-      "title": "1-dekabrdan pensiya turini onlayn o'zgartirish mumkin bo'ladi",
-      "summary": "Fuqarolar 1-dekabrdan boshlab pensiyaning boshqa turiga o'tish uchun onlayn ariza yuborish imkoniyatiga ega bo'ladilar.",
-      "norm_title": "1dekabrdan pensiya turini onlayn ozgartirish mumkin boladi",
-      "topic_key": "pensiya-turini-ozgartirish",
-      "stems": [
-        "onlayn",
-        "tur",
-        "pensiya",
-        "mumkin",
-        "zgar",
-        "lad",
-        "dekabr"
-      ],
-      "posted_at": 1795747578.3279123
-    },
-    {
-      "title": "Olmaliqda obodonlashtirish xodimlarining farzandlari bepul ta'lim oladi",
-      "summary": "Olmaliq shahar obodonlashtirish boshqarmasi xodimlarining farzandlari «Yoshlar daftari» hamda xususiy o'quv markazlari tashabbusi bilan bepul o'qitiladi.",
-      "norm_title": "olmaliqda obodonlashtirish xodimlarining farzandlari bepul talim oladi",
-      "topic_key": "obodonlashtirish-xodimlari-bepul-talim",
-      "stems": [
-        "farzand",
-        "xodim",
-        "lim",
-        "bepul",
-        "ola",
-        "obodonlash"
-      ],
-      "posted_at": 1795778858.3469117
-    },
-    {
-      "title": "OKMK FA U-10 jamoasi Tailanddagi xalqaro musobaqada qatnashadi",
-      "summary": "3-9-dekabr kunlari Bangkok shahrida o'tadigan \"Asian Youth Champions Cup\" xalqaro turnirida OKMK futbol akademiyasining U-10 jamoasi ham ishtirok etadi.",
-      "norm_title": "okmk fa u10 jamoasi tailanddagi xalqaro musobaqada qatnashadi",
-      "topic_key": "okmk-fa-u10-tailand",
-      "stems": [
-        "qatnash",
-        "tailand",
-        "musoba",
-        "xalqaro",
-        "jamoa",
-        "okmk"
-      ],
-      "posted_at": 1795778904.222353
-    },
-    {
-      "title": "Ohangaronlik ayolni Turkiyaga fohishalikka yubormoqchi bo'lgan olmaliqlik shaxs ushlandi",
-      "summary": "Ohangaronlik ayolni aldadib Turkiyaga intim xizmatlar ko'rsatishga yubormoqchi bo'lgan olmaliqlik ayol va uning sherigiga nisbatan Jinoyat kodeksining 135-moddasi bilan jinoyat ishi qo'zg'atildi.",
-      "norm_title": "ohangaronlik ayolni turkiyaga fohishalikka yubormoqchi bolgan olmaliqlik shaxs ushlandi",
-      "topic_key": "odam-savdosi-turkiya",
-      "stems": [
-        "turkiya",
-        "shaxs",
-        "ohangaron",
-        "yubormoqch",
-        "ayol",
-        "ushlan",
-        "lgan",
-        "fohisha"
-      ],
-      "posted_at": 1795778913.0198638
-    },
-    {
-      "title": "Angren – Pop yo'nalishida ikkinchi temir yo'l liniyasi qurilishi kutilmoqda",
-      "summary": "Kelgusi yildan Angren – Pop temir yo'li modernizatsiya qilinadi hamda apreldan To'qimachi – Angren yo'nalishida ikkinchi temir yo'l qurilishi boshlanadi.",
-      "norm_title": "angren  pop yonalishida ikkinchi temir yol liniyasi qurilishi kutilmoqda",
-      "topic_key": "angren-pop-temir-yol",
-      "stems": [
-        "pop",
-        "ikkinch",
-        "nal",
-        "angren",
-        "qur",
-        "liniya",
-        "temir",
-        "kut"
-      ],
-      "posted_at": 1795778922.668263
-    },
-    {
-      "title": "O‘zbekistonda tansoqchilik xizmati yo‘lga qo‘yiladi",
-      "summary": "Mamlakatda investorlar, sayyohlar va tadbirkorlarga tansoqchilik hamda dronlar yordamida kuzatuv olib borish kabi qo‘riqlash xizmatlarini yo‘lga qo‘yish rejalashtirilmoqda.",
-      "norm_title": "ozbekistonda tansoqchilik xizmati yolga qoyiladi",
-      "topic_key": "tansoqchilik-xizmati-yolga-qoyilishi",
-      "stems": [
-        "tansoqch",
-        "xizmat",
-        "zbekiston",
-        "lga"
-      ],
-      "posted_at": 1795778932.0328302
-    },
-    {
-      "title": "3-MBF rivojida zamonaviy temiryoʻl infratuzilmasining oʻrni",
-      "summary": "Kon-metallurgiya sanoati quvvatlarini kengaytirish va korxonalarni yagona texnologik zanjirga bogʻlash uchun 3-MBFda zamonaviy temiryoʻl hamda muhandislik tarmoqlari barpo etilmoqda.",
-      "norm_title": "3mbf rivojida zamonaviy temiryoʻl infratuzilmasining oʻrni",
-      "topic_key": "3-mbf-temiryol-infratuzilmasi",
-      "stems": [
-        "zamonaviy",
-        "temiryol",
-        "orn",
-        "rivoj",
-        "infratuzilma",
-        "mbf"
-      ],
-      "posted_at": 1795778975.0238414
-    },
-    {
-      "title": "Prezident transport-logistika sohasi investorlari bilan uchrashdi",
-      "summary": "Prezident Shavkat Mirziyoyev transport va logistika sohasida faoliyat yuritayotgan investorlar hamda tadbirkorlar bilan uchrashuv o'tkazdi.",
-      "norm_title": "prezident transportlogistika sohasi investorlari bilan uchrashdi",
-      "topic_key": "prezident-transport-investorlar",
-      "stems": [
-        "uchrash",
-        "prezident",
-        "transport",
-        "logist",
-        "investor",
-        "soha"
-      ],
-      "posted_at": 1795779000.2505083
-    },
-    {
-      "title": "2027-yil Xalqaro barqaror va yashovchan turizm yili deb e'lon qilindi",
-      "summary": "\"2027-yil – Xalqaro barqaror va yashovchan turizm yili\"ning rasmiy ochilish marosimi ishtirokchilariga tabriknoma yo'llandi.",
-      "norm_title": "2027yil xalqaro barqaror va yashovchan turizm yili deb elon qilindi",
-      "topic_key": "xalqaro-turizm-yili",
-      "stems": [
-        "barqaror",
-        "deb",
-        "turizm",
-        "yashovchan",
-        "2027",
-        "xalqaro",
-        "lon"
-      ],
-      "posted_at": 1795779029.1416736
-    },
-    {
-      "title": "Qarzini qaytarmaganlar 10 yilgacha qamalishi mumkin",
-      "summary": "Qarz olib uni qaytarmasdan yurgan shaxslarga nisbatan 10 yilgacha ozodlikdan mahrum etish jazosi belgilanishi mumkin.",
-      "norm_title": "qarzini qaytarmaganlar 10 yilgacha qamalishi mumkin",
-      "topic_key": "qarz-qaytarish-jazo",
-      "stems": [
-        "qarz",
-        "qaytarma",
-        "qamal",
-        "mumkin",
-        "yilgacha"
-      ],
-      "posted_at": 1795779065.9376018
-    },
-    {
-      "title": "Olmaliqda Xalqaro nogironligi bo'lgan shaxslar kuni nishonlandi",
-      "summary": "3-dekabr munosabati bilan Olmaliqdagi \"Imron\" restoranida 70 nafar inklyuziv ta'lim oluvchi o'quvchilar uchun \"Yangi O'zbekiston bunyodkorlari\" shiori ostida bayram tadbiri o'tkazildi.",
-      "norm_title": "olmaliqda xalqaro nogironligi bolgan shaxslar kuni nishonlandi",
-      "topic_key": "nogironlar-kuni-tadbiri",
-      "stems": [
-        "nogiron",
-        "shaxs",
-        "xalqaro",
-        "lgan",
-        "nishonlan"
-      ],
-      "posted_at": 1795810149.1294487
-    },
     {
       "title": "Javohir Sindarov jahon shaxmat toji uchun bahs olib bormoqda",
       "summary": "20 yoshli shaxmatchimiz Javohir Sindarov amaldagi jahon chempioni Gukesh D.ga qarshi jahon toji uchun bahsga kirishdi. U shaxmat tarixida ushbu unvon uchun kurashayotgan ilk o'zbekistonlik rasmiy da'vogar bo'ldi.",
@@ -3684,6 +3533,178 @@
         "yicha"
       ],
       "posted_at": 1797415224.3640642
+    },
+    {
+      "title": "Kommunal va ijara qarzdorligini undirish tartibi o‘zgardi",
+      "summary": "14-dekabrdan kuchga kirgan qonunga ko‘ra, 440 million so‘mgacha (BHMning 1 000 baravari) bo‘lgan kommunal va ijara qarzlari endi sud orqali emas, notariusning ijro xati asosida undiriladi.",
+      "norm_title": "kommunal va ijara qarzdorligini undirish tartibi ozgardi",
+      "topic_key": "kommunal-qarz-undirish",
+      "stems": [
+        "tartib",
+        "kommunal",
+        "ijara",
+        "zgar",
+        "undir",
+        "qarzdor"
+      ],
+      "posted_at": 1797450245.7097664
+    },
+    {
+      "title": "Maktablarda sun'iy intellekt darslari boshlanadi",
+      "summary": "Kelgusi o'quv yilidan boshlab maktablarda 1-sinfdan sun'iy intellekt asoslari o'rgatiladi, shuningdek, informatika o'qituvchilariga ustama va mukofotlar belgilanadi.",
+      "norm_title": "maktablarda suniy intellekt darslari boshlanadi",
+      "topic_key": "suniy-intellekt-maktab-talim",
+      "stems": [
+        "intellekt",
+        "boshlan",
+        "maktab",
+        "sun",
+        "dars"
+      ],
+      "posted_at": 1797450254.9576201
+    },
+    {
+      "title": "Ayrim hududlarda elektr ta'minoti vaqtincha to'xtatildi",
+      "summary": "Havo tarmog'idagi kabel shikastlanishi sababli \"Ximgororodok\", \"Quyi terassa\" va \"Uzumbog'\" hududlarida nosozlik bartaraf etilgunga qadar elektr energiyasi o'chirildi.",
+      "norm_title": "ayrim hududlarda elektr taminoti vaqtincha toxtatildi",
+      "topic_key": "elektr-taminoti-uzilishi",
+      "stems": [
+        "xtatil",
+        "ayrim",
+        "elektr",
+        "minot",
+        "vaqtincha",
+        "hudud"
+      ],
+      "posted_at": 1797450271.1937702
+    },
+    {
+      "title": "Qishki ta'til 21-dekabrdan boshlanadi",
+      "summary": "Barcha ta'lim muassasalarida qishki ta'til 2026-yil 21-dekabrdan 2027-yil 17-yanvargacha etib belgilandi. Shuningdek, talaba va o'quvchilar uchun transport chiptalariga 50 foizlik chegirma joriy etiladi.",
+      "norm_title": "qishki tatil 21dekabrdan boshlanadi",
+      "topic_key": "qishki-tatil-chegirma",
+      "stems": [
+        "til",
+        "qishk",
+        "boshlan",
+        "dekabr"
+      ],
+      "posted_at": 1797450347.5449405
+    },
+    {
+      "title": "AGMK qishloq xo'jaligi xodimlari taqdirlandi",
+      "summary": "Kasb bayrami munosabati bilan Iste'mol mollari ishlab chiqarish boshqarmasi xodimlari uchun \"Dilkash\" restoranida tantanali tadbir tashkil etildi.",
+      "norm_title": "agmk qishloq xojaligi xodimlari taqdirlandi",
+      "topic_key": "agmk-qishloq-xojaligi-bayrami",
+      "stems": [
+        "taqdirlan",
+        "jalig",
+        "xodim",
+        "agmk",
+        "qishloq"
+      ],
+      "posted_at": 1797450358.3667486
+    },
+    {
+      "title": "Shavkat Mirziyoyev AQShdagi G20 sammitida ishtirok etdi",
+      "summary": "O'zbekiston Prezidenti Shavkat Mirziyoyev Mayamida o'tkazilgan G20 sammitining ochilishida qatnashdi va dunyo yetakchilari bilan bir safda, eng oldingi qatorda suratga tushdi.",
+      "norm_title": "shavkat mirziyoyev aqshdagi g20 sammitida ishtirok etdi",
+      "topic_key": "mirziyoyev-g20-sammiti",
+      "stems": [
+        "g20",
+        "sammit",
+        "aqsh",
+        "etd",
+        "shavkat",
+        "mirziyoyev",
+        "ishtirok"
+      ],
+      "posted_at": 1797450393.231468
+    },
+    {
+      "title": "AGMKda Yosh HR xodimi tanlovi e'lon qilindi",
+      "summary": "Olmaliq KMKda 35 yoshgacha bo'lgan oliy ma'lumotli yoshlar o'rtasida HR xodimlari zaxirasini shakllantirish uchun tanlov o'tkaziladi. Arizalar 18-dekabrga qadar d.ganiev@agmk.uz pochtasi orqali qabul qilinadi.",
+      "norm_title": "agmkda yosh hr xodimi tanlovi elon qilindi",
+      "topic_key": "agmk-yosh-hr-tanlovi",
+      "stems": [
+        "yosh",
+        "xodim",
+        "agmk",
+        "tanlov",
+        "lon"
+      ],
+      "posted_at": 1797450431.278267
+    },
+    {
+      "title": "Olmaliqda bola huquqlari qonuni ijrosi o'rganildi",
+      "summary": "Olmaliq shahar Kengashi raisi Doniyor Karimov va komissiya mas’ullari “Inson” ijtimoiy xizmatlar markazida bolalar huquqlari to'g'risidagi qonun ijrosini nazorat-tahlil qilishdi.",
+      "norm_title": "olmaliqda bola huquqlari qonuni ijrosi organildi",
+      "topic_key": "bola-huquqlari-inson-markazi",
+      "stems": [
+        "huquq",
+        "ijro",
+        "qonu",
+        "rganil",
+        "bola"
+      ],
+      "posted_at": 1797450450.821698
+    },
+    {
+      "title": "Olmaliqda Yangi yil qahramonlari uchun ro‘yxatdan o‘tish boshlandi",
+      "summary": "Shahar madaniyat bo‘limi bayram kunlari Qorbobo va Qorqiz libosida xizmat ko‘rsatuvchi ijodiy guruhlarni bepul ro‘yxatdan o‘tkazib, maxsus guvohnoma berishini ma'lum qildi.",
+      "norm_title": "olmaliqda yangi yil qahramonlari uchun royxatdan otish boshlandi",
+      "topic_key": "yangi-yil-qahramonlari-royxat",
+      "stems": [
+        "tish",
+        "yxat",
+        "qahramon"
+      ],
+      "posted_at": 1797450457.7088282
+    },
+    {
+      "title": "Prezident Shavkat Mirziyoyevning Tramp marshruti deklaratsiyasini imzolashdagi nutqi",
+      "summary": "Prezident Shavkat Mirziyoyev “Xalqaro tinchlik va farovonlik yo'lidagi Tramp marshruti” loyihasi bo'yicha qo'shma deklaratsiyani imzolash marosimida nutq so'zladi va AQSh Prezidenti Donald Tramp bu chiqishga o'z munosabatini bildirdi.",
+      "norm_title": "prezident shavkat mirziyoyevning tramp marshruti deklaratsiyasini imzolashdagi nutqi",
+      "topic_key": "mirziyoyev-tramp-marshruti",
+      "stems": [
+        "tramp",
+        "prezident",
+        "imzolash",
+        "marshrut",
+        "shavkat",
+        "mirziyoyev",
+        "deklaratsiya",
+        "nutq"
+      ],
+      "posted_at": 1797450518.1006806
+    },
+    {
+      "title": "Olmaliq shahri uchun 16-dekabr kungi namoz vaqtlari",
+      "summary": "2026-yil 16-dekabr kuni Olmaliqda bomdod 06:13, peshin 12:19, asr 15:15, shom 17:00 va xufton 18:18 da o'qiladi.",
+      "norm_title": "olmaliq shahri uchun 16dekabr kungi namoz vaqtlari",
+      "topic_key": "namoz-vaqtlari-olmaliq",
+      "stems": [
+        "shahr",
+        "kung",
+        "dekabr",
+        "vaqt",
+        "namoz"
+      ],
+      "posted_at": 1797450572.2151313
+    },
+    {
+      "title": "Birjada benzin va propan narxi ko'tarildi",
+      "summary": "Birjada yoqilg'i narxi oshishi ortidan, AIn-92 benzinining tannarxi 12 421 so'mni, propan esa 9 745–10 720 so'mni tashkil etdi.",
+      "norm_title": "birjada benzin va propan narxi kotarildi",
+      "topic_key": "benzin-propan-narxi-birja",
+      "stems": [
+        "birja",
+        "taril",
+        "benzin",
+        "propan",
+        "narx"
+      ],
+      "posted_at": 1797450584.577353
     }
   ]
 }
