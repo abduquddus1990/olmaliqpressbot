@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87451,
-    "ao_agmk": 51064,
-    "olmaliqshaharpressa": 14070,
-    "olmaliq": 44745
+    "olmaliqhayoti": 87452,
+    "ao_agmk": 51070,
+    "olmaliqshaharpressa": 14071,
+    "olmaliq": 44749
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -711,39 +711,18 @@
     "olmaliq:44735": 1797450560.8836446,
     "olmaliq:44736": 1797450568.7224119,
     "olmaliq:44744": 1797450572.2111647,
-    "olmaliq:44745": 1797450584.5729258
+    "olmaliq:44745": 1797450584.5729258,
+    "olmaliqhayoti:87452": 1797491291.27988,
+    "ao_agmk:51065": 1797491324.1776037,
+    "ao_agmk:51066": 1797491330.4140995,
+    "ao_agmk:51070": 1797491345.0583742,
+    "olmaliqshaharpressa:14071": 1797491357.987563,
+    "olmaliq:44746": 1797491366.1967144,
+    "olmaliq:44747": 1797491404.5456305,
+    "olmaliq:44748": 1797491410.0381384,
+    "olmaliq:44749": 1797491417.6977105
   },
   "posted_articles": [
-    {
-      "title": "Javohir Sindarov jahon shaxmat toji uchun bahs olib bormoqda",
-      "summary": "20 yoshli shaxmatchimiz Javohir Sindarov amaldagi jahon chempioni Gukesh D.ga qarshi jahon toji uchun bahsga kirishdi. U shaxmat tarixida ushbu unvon uchun kurashayotgan ilk o'zbekistonlik rasmiy da'vogar bo'ldi.",
-      "norm_title": "javohir sindarov jahon shaxmat toji uchun bahs olib bormoqda",
-      "topic_key": "javohir-sindarov-shaxmat-toji",
-      "stems": [
-        "jahon",
-        "olib",
-        "toj",
-        "sindarov",
-        "bor",
-        "bahs",
-        "javohir",
-        "shaxmat"
-      ],
-      "posted_at": 1795810200.012446
-    },
-    {
-      "title": "Olmaliq shahar hokimiga yangi matbuot kotibi tayinlandi",
-      "summary": "Mahfuza Akbayeva Olmaliq shahar hokimining matbuot kotibi va axborot siyosati masalalari bo'yicha maslahatchisi lavozimiga tayinlandi.",
-      "norm_title": "olmaliq shahar hokimiga yangi matbuot kotibi tayinlandi",
-      "topic_key": "olmaliq-hokim-matbuot-kotibi",
-      "stems": [
-        "kotib",
-        "hokim",
-        "matbuot",
-        "tayinlan"
-      ],
-      "posted_at": 1795810219.500688
-    },
     {
       "title": "OKMK «Eng faol ish beruvchi tashkilot» deb topildi",
       "summary": "Toshkent shahrida bo'lib o'tgan Milliy malaka tizimi ishtirokchilari respublika tanlovida «Olmaliq KMK» AJ «Eng faol ish beruvchi tashkilot» nominatsiyasida g‘olib bo'ldi.",
@@ -3705,6 +3684,38 @@
         "narx"
       ],
       "posted_at": 1797450584.577353
+    },
+    {
+      "title": "3-Mis boyitish fabrikasida malaka oshirish kurslari o'tkazildi",
+      "summary": "Joriy yilning 14-16-dekabr kunlari 3-Mis boyitish fabrikasi xodimlari uchun maxsus malaka oshirish o'quv kurslari tashkil etildi.",
+      "norm_title": "3mis boyitish fabrikasida malaka oshirish kurslari otkazildi",
+      "topic_key": "3-mbf-malaka-oshirish",
+      "stems": [
+        "fabr",
+        "oshir",
+        "tkazil",
+        "mis",
+        "mala",
+        "kurs",
+        "boyit"
+      ],
+      "posted_at": 1797491330.4181492
+    },
+    {
+      "title": "Markaziy bank xorijiy valyutalar kursini e'lon qildi",
+      "summary": "Markaziy bank 17-dekabr sanasidan boshlab xorijiy valyutalarning o'zbek so'miga nisbatan yangi qiymatini belgiladi.",
+      "norm_title": "markaziy bank xorijiy valyutalar kursini elon qildi",
+      "topic_key": "valyuta-kursi-markaziy-bank",
+      "stems": [
+        "markaziy",
+        "valyuta",
+        "kur",
+        "bank",
+        "qil",
+        "xorijiy",
+        "lon"
+      ],
+      "posted_at": 1797491366.200808
     }
   ]
 }
