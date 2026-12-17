@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87452,
-    "ao_agmk": 51070,
-    "olmaliqshaharpressa": 14071,
-    "olmaliq": 44749
+    "olmaliqhayoti": 87459,
+    "ao_agmk": 51082,
+    "olmaliqshaharpressa": 14103,
+    "olmaliq": 44768
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -720,83 +720,31 @@
     "olmaliq:44746": 1797491366.1967144,
     "olmaliq:44747": 1797491404.5456305,
     "olmaliq:44748": 1797491410.0381384,
-    "olmaliq:44749": 1797491417.6977105
+    "olmaliq:44749": 1797491417.6977105,
+    "olmaliqhayoti:87453": 1797534188.8704875,
+    "olmaliqhayoti:87454": 1797534260.658977,
+    "olmaliqhayoti:87455": 1797534333.084977,
+    "olmaliqhayoti:87456": 1797534365.5529149,
+    "olmaliqhayoti:87457": 1797534365.5591273,
+    "olmaliqhayoti:87458": 1797534365.5650167,
+    "olmaliqhayoti:87459": 1797534397.9484136,
+    "ao_agmk:51078": 1797534440.007269,
+    "ao_agmk:51079": 1797534450.496222,
+    "ao_agmk:51080": 1797534453.2775528,
+    "ao_agmk:51081": 1797534487.2205658,
+    "ao_agmk:51082": 1797534502.5036168,
+    "olmaliqshaharpressa:14083": 1797534546.4552405,
+    "olmaliqshaharpressa:14091": 1797534549.0076337,
+    "olmaliqshaharpressa:14092": 1797534614.8677633,
+    "olmaliqshaharpressa:14093": 1797534625.0612915,
+    "olmaliqshaharpressa:14101": 1797534690.5177455,
+    "olmaliqshaharpressa:14102": 1797534723.743997,
+    "olmaliqshaharpressa:14103": 1797534755.7918868,
+    "olmaliq:44758": 1797534770.8687997,
+    "olmaliq:44767": 1797534775.0234082,
+    "olmaliq:44768": 1797534784.6260831
   },
   "posted_articles": [
-    {
-      "title": "OKMK «Eng faol ish beruvchi tashkilot» deb topildi",
-      "summary": "Toshkent shahrida bo'lib o'tgan Milliy malaka tizimi ishtirokchilari respublika tanlovida «Olmaliq KMK» AJ «Eng faol ish beruvchi tashkilot» nominatsiyasida g‘olib bo'ldi.",
-      "norm_title": "okmk eng faol ish beruvchi tashkilot deb topildi",
-      "topic_key": "okmk-eng-faol-ish-beruvchi",
-      "stems": [
-        "eng",
-        "beruvch",
-        "deb",
-        "faol",
-        "topil",
-        "ish",
-        "okmk",
-        "tashkilot"
-      ],
-      "posted_at": 1795810244.0094008
-    },
-    {
-      "title": "Olmaliqda yoshlar yetakchisi tayinlandi",
-      "summary": "Shahar hokimi bilan uchrashuvda o'z tashabbuslarini bildirgan Davronbek Furqat mahallasi yoshlar yetakchisi lavozimiga kirishdi.",
-      "norm_title": "olmaliqda yoshlar yetakchisi tayinlandi",
-      "topic_key": "yoshlar-yetakchisi-davronbek",
-      "stems": [
-        "yetakch",
-        "yosh",
-        "tayinlan"
-      ],
-      "posted_at": 1795810268.96802
-    },
-    {
-      "title": "3-maktab oldidagi bolalar o'yingohi xavfsiz hududga ko'chiriladi",
-      "summary": "\"Hilol\" MFY va maktab rahbariyati tashabbusi bilan serqatnov yo'l yoqasida joylashgan bolalar o'yingohi maktab hovlisiga ko'chirilmoqda.",
-      "norm_title": "3maktab oldidagi bolalar oyingohi xavfsiz hududga kochiriladi",
-      "topic_key": "bolalar-oyingohi-kochirilishi",
-      "stems": [
-        "chir",
-        "bola",
-        "yingoh",
-        "old",
-        "xavfsiz",
-        "maktab",
-        "hudud"
-      ],
-      "posted_at": 1795863155.1825018
-    },
-    {
-      "title": "Olmaliqda Yashil lot tizimi orqali 12 ta yer maydoni ajratilmoqda",
-      "summary": "Olmaliq shahrida yashil bog'lar va xiyobonlar barpo etish maqsadida 12 ta yer maydoni \"Yashil lot\" tizimi orqali foydalanishga taklif etilmoqda. Ushbu hududlarda qurilish qilish taqiqlanadi va ular xususiy mulk qilib berilmaydi.",
-      "norm_title": "olmaliqda yashil lot tizimi orqali 12 ta yer maydoni ajratilmoqda",
-      "topic_key": "yashil-lot-tanlovi",
-      "stems": [
-        "lot",
-        "yashil",
-        "yer",
-        "ajrat",
-        "maydo",
-        "tizim"
-      ],
-      "posted_at": 1795863163.6903594
-    },
-    {
-      "title": "Hilol MFYda obodonlashtirish hashari o'tkazilmoqda",
-      "summary": "Hilol MFYda maxsus texnikalar jalb etilgan holda yo'l bo'ylari va piyodalar yo'laklarini tozalash hamda obodonlashtirish ishlari olib borilmoqda.",
-      "norm_title": "hilol mfyda obodonlashtirish hashari otkazilmoqda",
-      "topic_key": "hilol-mfy-hashar",
-      "stems": [
-        "obodonlash",
-        "mfy",
-        "hashar",
-        "tkaz",
-        "hilol"
-      ],
-      "posted_at": 1795863205.247407
-    },
     {
       "title": "Havo ifloslanganda transport harakati cheklanishi mumkin",
       "summary": "Havo sifati yomonlashgan kunlarda yuk avtomobillari harakatini cheklash, juft va toq kunlar tartibini joriy etish hamda davlat tashkilotlarini masofaviy ishga o'tkazish bo'yicha hukumat qarori loyihasi muhokamaga qo'yildi.",
@@ -3716,6 +3664,85 @@
         "lon"
       ],
       "posted_at": 1797491366.200808
+    },
+    {
+      "title": "OKMK ishchi-xodimlarining farzandlariga Yangi yil sovg'alari tarqatilmoqda",
+      "summary": "Kombinat rahbariyati va kasaba uyushmasi Kengashi tomonidan ishchilarning farzandlariga bayramona shirinliklar ulashilmoqda. Sovg'alar barcha tarkibiy bo'linmalarga o'z vaqtida yetkazib berilmoqda.",
+      "norm_title": "okmk ishchixodimlarining farzandlariga yangi yil sovgalari tarqatilmoqda",
+      "topic_key": "okmk-yangi-yil-sovgasi",
+      "stems": [
+        "tarqat",
+        "ishch",
+        "xodim",
+        "farzand",
+        "sovg",
+        "okmk",
+        "alar"
+      ],
+      "posted_at": 1797534487.224006
+    },
+    {
+      "title": "OKMKning 4-MBF qurilishi AQSH Oq uyi axborotida qayd etildi",
+      "summary": "AQSH Oq uyining rasmiy veb-saytida OKMK va AQSHning \"Eldridge Industries\" kompaniyasi hamkorligida qiymati 2 milliard dollardan ortiq uskunalar yetkazilishi va 4-Mis boyitish fabrikasi qurilishi e'lon qilindi.",
+      "norm_title": "okmkning 4mbf qurilishi aqsh oq uyi axborotida qayd etildi",
+      "topic_key": "okmk-4-mbf-aqsh-oq-uyi",
+      "stems": [
+        "uyi",
+        "qur",
+        "qayd",
+        "axborot",
+        "okmk",
+        "aqsh",
+        "mbf"
+      ],
+      "posted_at": 1797534502.506877
+    },
+    {
+      "title": "Olmaliqlik yosh olimaning 1,2 milliard so‘mlik startapi hayotga tatbiq etilmoqda",
+      "summary": "Olmaliqlik Muqaddam Mirjamolova tomonidan ishlab chiqilgan ekologik “Ekoasfalt” startap loyihasi amaliyotga joriy etilmoqda. Mazkur loyiha avval davlat rahbariga ham taqdim etilgan edi.",
+      "norm_title": "olmaliqlik yosh olimaning 12 milliard somlik startapi hayotga tatbiq etilmoqda",
+      "topic_key": "ekoasfalt-startap-loyihasi",
+      "stems": [
+        "hayot",
+        "tatbiq",
+        "yosh",
+        "mlik",
+        "milliard",
+        "startap",
+        "etil",
+        "olima"
+      ],
+      "posted_at": 1797534723.74737
+    },
+    {
+      "title": "Qishki tatilda oqituvchilar maoshi saqlanib qoladi",
+      "summary": "Maktablarda qishki tatil davrida oqituvchilarning ish haqi toliq saqlanadi, qoldirilgan darslar keyingi choraklarda mavzularni tigizlashtirish evaziga otiladi.",
+      "norm_title": "qishki tatilda oqituvchilar maoshi saqlanib qoladi",
+      "topic_key": "qishki-tatil-oqituvchilar-maoshi",
+      "stems": [
+        "qol",
+        "oqituvch",
+        "qishk",
+        "saqlanib",
+        "maosh",
+        "tatil"
+      ],
+      "posted_at": 1797534755.7951882
+    },
+    {
+      "title": "Ota-onalarga qo'shimcha ta'til kunlari beriladi",
+      "summary": "O'zbekistonda Mehnat kodeksiga muvofiq, 12 yoshgacha ikki va undan ortiq farzandi bor yoki nogiron bolani tarbiyalayotgan ota-onalarga yiliga to'rtta qo'shimcha haq to'lanadigan ta'til beriladi. Shuningdek, 14 kungacha haq to'lanmaydigan ta'til olish huquqi ham mavjud.",
+      "norm_title": "otaonalarga qoshimcha tatil kunlari beriladi",
+      "topic_key": "ota-onalar-qoshimcha-tatil",
+      "stems": [
+        "til",
+        "kun",
+        "ota",
+        "ona",
+        "ber",
+        "shimcha"
+      ],
+      "posted_at": 1797534775.0266502
     }
   ]
 }
