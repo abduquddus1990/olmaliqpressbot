@@ -3,7 +3,7 @@
     "olmaliqhayoti": 87459,
     "ao_agmk": 51082,
     "olmaliqshaharpressa": 14103,
-    "olmaliq": 44768
+    "olmaliq": 44782
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -742,39 +742,14 @@
     "olmaliqshaharpressa:14103": 1797534755.7918868,
     "olmaliq:44758": 1797534770.8687997,
     "olmaliq:44767": 1797534775.0234082,
-    "olmaliq:44768": 1797534784.6260831
+    "olmaliq:44768": 1797534784.6260831,
+    "olmaliq:44769": 1797547444.0316696,
+    "olmaliq:44779": 1797547450.6717188,
+    "olmaliq:44780": 1797547483.0515106,
+    "olmaliq:44781": 1797547485.707655,
+    "olmaliq:44782": 1797547491.716581
   },
   "posted_articles": [
-    {
-      "title": "Havo ifloslanganda transport harakati cheklanishi mumkin",
-      "summary": "Havo sifati yomonlashgan kunlarda yuk avtomobillari harakatini cheklash, juft va toq kunlar tartibini joriy etish hamda davlat tashkilotlarini masofaviy ishga o'tkazish bo'yicha hukumat qarori loyihasi muhokamaga qo'yildi.",
-      "norm_title": "havo ifloslanganda transport harakati cheklanishi mumkin",
-      "topic_key": "havo-ifloslanishi-cheklovlar",
-      "stems": [
-        "mumkin",
-        "ifloslan",
-        "harakat",
-        "transport",
-        "cheklan",
-        "havo"
-      ],
-      "posted_at": 1795863213.8076286
-    },
-    {
-      "title": "AGMKda mis ishlab chiqarish istiqbollari yoritildi",
-      "summary": "\"Axborot 24\" telekanalida Olmaliq kon-metallurgiya kombinatida mis ishlab chiqarish istiqbollariga bag'ishlangan maxsus lavha namoyish etildi.",
-      "norm_title": "agmkda mis ishlab chiqarish istiqbollari yoritildi",
-      "topic_key": "agmk-mis-ishlab-chiqarish",
-      "stems": [
-        "agmk",
-        "mis",
-        "chiqar",
-        "ishlab",
-        "yoritil",
-        "istiqbol"
-      ],
-      "posted_at": 1795863230.1934927
-    },
     {
       "title": "Kiberfiribgarlarning soxta va'dalariga aldanmang",
       "summary": "Firibgarlar oz pul evaziga mo'may daromad va'da qilib, soxta cheklar orqali fuqarolarni aldamoqda. Pulingizni ko'paytirib berishni va'da qilgan shaxslarga ishonmang.",
@@ -3743,6 +3718,34 @@
         "shimcha"
       ],
       "posted_at": 1797534775.0266502
+    },
+    {
+      "title": "Raqqosa Muhabbat Qurbonova otasining vafoti haqida gapirdi",
+      "summary": "T taniqli raqqosa Muhabbat Qurbonova otasining koronavirus pandemiyasi davrida vafot etgani haqida xotirlab, bu uning uchun og'ir judo bo'lganini so'zlab berdi.",
+      "norm_title": "raqqosa muhabbat qurbonova otasining vafoti haqida gapirdi",
+      "topic_key": "muhabbat-qurbonova-ota-vafoti",
+      "stems": [
+        "raqqosa",
+        "muhabbat",
+        "gapir",
+        "ota",
+        "vafot",
+        "qurbonova"
+      ],
+      "posted_at": 1797547450.6749518
+    },
+    {
+      "title": "Tabiiy gaz eksporti to'xtatildi",
+      "summary": "Noyabr va dekabr oylarida tabiiy gaz eksporti to'xtatilib, barcha hajm ichki iste'molchilar hamda aholi xonadonlarini barqaror ta'minlashga yo'naltirildi.",
+      "norm_title": "tabiiy gaz eksporti toxtatildi",
+      "topic_key": "tabiiy-gaz-eksporti",
+      "stems": [
+        "xtatil",
+        "tabiiy",
+        "eksport",
+        "gaz"
+      ],
+      "posted_at": 1797547491.719736
     }
   ]
 }
