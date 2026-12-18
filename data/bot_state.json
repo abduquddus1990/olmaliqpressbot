@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87479,
-    "ao_agmk": 51108,
-    "olmaliqshaharpressa": 14130,
-    "olmaliq": 44807
+    "olmaliqhayoti": 87482,
+    "ao_agmk": 51110,
+    "olmaliqshaharpressa": 14156,
+    "olmaliq": 44813
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -787,25 +787,20 @@
     "olmaliqshaharpressa:14126": 1797602902.3516467,
     "olmaliqshaharpressa:14127": 1797602946.558698,
     "olmaliqshaharpressa:14130": 1797603046.0447068,
-    "olmaliq:44807": 1797603085.142288
+    "olmaliq:44807": 1797603085.142288,
+    "olmaliqhayoti:87481": 1797619510.0579598,
+    "olmaliqhayoti:87482": 1797619531.2723339,
+    "ao_agmk:51110": 1797619559.2953806,
+    "olmaliqshaharpressa:14134": 1797619597.5719056,
+    "olmaliqshaharpressa:14142": 1797619640.3123584,
+    "olmaliqshaharpressa:14152": 1797619676.4245665,
+    "olmaliqshaharpressa:14156": 1797619705.2236848,
+    "olmaliq:44808": 1797619716.55056,
+    "olmaliq:44809": 1797619724.3347135,
+    "olmaliq:44810": 1797619728.2679176,
+    "olmaliq:44813": 1797619761.284267
   },
   "posted_articles": [
-    {
-      "title": "Chirchiqda buyurtma asosida samosud qilgan guruh ushlandi",
-      "summary": "Chirchiq shahrida buyurtma asosida \"samosud\" o'tkazgan 6 kishi qamoqqa olindi. Guruhga 2004-yilda tug'ilgan, \"O'g'ri\" laqabli sportchi rahbarlik qilgan.",
-      "norm_title": "chirchiqda buyurtma asosida samosud qilgan guruh ushlandi",
-      "topic_key": "chirchiq-samosud-guruh",
-      "stems": [
-        "buyurtma",
-        "aso",
-        "guruh",
-        "qil",
-        "samosud",
-        "chirchiq",
-        "ushlan"
-      ],
-      "posted_at": 1795961550.7972894
-    },
     {
       "title": "Istanbulda o‘zbek ayollarini majburan ishlatgan guruhga 168 yilgacha qamoq jazosi so‘raldi",
       "summary": "Istanbulda o‘zbekistonlik ayollarning pasportlarini olib qo‘yib, ularni majburiy mehnatga jalb qilgan hamda daromadining 30–50 foizini olib qolgan guruh a’zolariga 168 yilgacha qamoq jazosi so‘ralmoqda.",
@@ -3788,6 +3783,19 @@
         "ahol"
       ],
       "posted_at": 1797602946.5615315
+    },
+    {
+      "title": "Toshkentda Yangi yil sayillari 18 ta manzilda bo'lib o'tadi",
+      "summary": "21-dekabrdan 10-yanvargacha Toshkent bo'ylab 18 ta manzilda Yangi yil sayillari o'tkaziladi. Bosh archa 21-dekabr kuni Milliy kutubxona oldida ochilib, 25-dekabrda katta bayram konserti beriladi.",
+      "norm_title": "toshkentda yangi yil sayillari 18 ta manzilda bolib otadi",
+      "topic_key": "toshkent-yangi-yil-sayillari",
+      "stems": [
+        "sayil",
+        "manzil",
+        "lib",
+        "tad"
+      ],
+      "posted_at": 1797619531.2763813
     }
   ]
 }
