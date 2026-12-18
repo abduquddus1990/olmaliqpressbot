@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87467,
-    "ao_agmk": 51092,
-    "olmaliqshaharpressa": 14123,
-    "olmaliq": 44806
+    "olmaliqhayoti": 87479,
+    "ao_agmk": 51108,
+    "olmaliqshaharpressa": 14130,
+    "olmaliq": 44807
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -767,71 +767,29 @@
     "olmaliq:44787": 1797578721.1344955,
     "olmaliq:44796": 1797578723.9373841,
     "olmaliq:44797": 1797578733.079144,
-    "olmaliq:44806": 1797578737.102559
+    "olmaliq:44806": 1797578737.102559,
+    "olmaliqhayoti:87468": 1797602612.6491883,
+    "olmaliqhayoti:87469": 1797602644.7746527,
+    "olmaliqhayoti:87470": 1797602682.5532627,
+    "olmaliqhayoti:87471": 1797602685.561652,
+    "olmaliqhayoti:87472": 1797602698.30694,
+    "olmaliqhayoti:87479": 1797602709.1912403,
+    "ao_agmk:51095": 1797602715.417044,
+    "ao_agmk:51096": 1797602715.4226532,
+    "ao_agmk:51097": 1797602715.427814,
+    "ao_agmk:51098": 1797602715.4329631,
+    "ao_agmk:51099": 1797602715.4381852,
+    "ao_agmk:51100": 1797602755.3891764,
+    "ao_agmk:51103": 1797602794.7883375,
+    "ao_agmk:51108": 1797602831.713665,
+    "olmaliqshaharpressa:14124": 1797602833.6100154,
+    "olmaliqshaharpressa:14125": 1797602865.7213893,
+    "olmaliqshaharpressa:14126": 1797602902.3516467,
+    "olmaliqshaharpressa:14127": 1797602946.558698,
+    "olmaliqshaharpressa:14130": 1797603046.0447068,
+    "olmaliq:44807": 1797603085.142288
   },
   "posted_articles": [
-    {
-      "title": "Aktrisa Muborak Abdullayeva oilaviy hayotga qadam qo'ymoqda",
-      "summary": "Mashhur aktrisa Muborak Abdullayeva turmushga chiqayotgani haqida ijtimoiy tarmoqlarda xabar tarqaldi.",
-      "norm_title": "aktrisa muborak abdullayeva oilaviy hayotga qadam qoymoqda",
-      "topic_key": "muborak-abdullayeva-turmushga-chiqmoqda",
-      "stems": [
-        "oilaviy",
-        "abdullayeva",
-        "qadam",
-        "hayot",
-        "ymoq",
-        "muborak",
-        "aktrisa"
-      ],
-      "posted_at": 1795890855.4445937
-    },
-    {
-      "title": "Olmaliq ta'lim muassasalarida hasharchilar faollik ko'rsatdi",
-      "summary": "Olmaliq shahar Ta'lim bo'limi boshchiligida barcha ta'lim muassasalarida keng ko'lamli obodonlashtirish hashari o'tkazildi. Unda hududlarni tozalash va ko'chatlarni parvarish qilish ishlari amalga oshirildi.",
-      "norm_title": "olmaliq talim muassasalarida hasharchilar faollik korsatdi",
-      "topic_key": "olmaliq-talim-hashar",
-      "stems": [
-        "lim",
-        "rsat",
-        "hasharch",
-        "muassasa",
-        "faol"
-      ],
-      "posted_at": 1795928902.9898798
-    },
-    {
-      "title": "Soliqdan ortiqcha to'langan pulni qaytarish muddati qisqartirildi",
-      "summary": "Endi ortiqcha soliq to'lovlari bank hisobiga 3 ish kunida qaytariladi, boshqa soliqlar bo'yicha qarzdorlikni qoplashga esa 1 ish kuni ajratiladi.",
-      "norm_title": "soliqdan ortiqcha tolangan pulni qaytarish muddati qisqartirildi",
-      "topic_key": "soliq-ortiqcha-tolov",
-      "stems": [
-        "soliq",
-        "muddat",
-        "pul",
-        "lan",
-        "qaytar",
-        "qisqartiril",
-        "ortiqcha"
-      ],
-      "posted_at": 1795928939.24265
-    },
-    {
-      "title": "Rux zavodida ekologik tizimlar va modernizatsiya jarayoni o‘rganildi",
-      "summary": "AGMK Atrof-muhitni muhofaza qilish bo‘limi hamda Rux zavodi rahbariyati korxonadagi tabiatni muhofaza qilish obyektlari va texnologik uskunalar holatini ko‘zdan kechirdi.",
-      "norm_title": "rux zavodida ekologik tizimlar va modernizatsiya jarayoni organildi",
-      "topic_key": "rux-zavodi-ekologiya",
-      "stems": [
-        "rux",
-        "zavod",
-        "rganil",
-        "tizim",
-        "modernizatsiya",
-        "jarayo",
-        "ekologik"
-      ],
-      "posted_at": 1795961528.3550951
-    },
     {
       "title": "Chirchiqda buyurtma asosida samosud qilgan guruh ushlandi",
       "summary": "Chirchiq shahrida buyurtma asosida \"samosud\" o'tkazgan 6 kishi qamoqqa olindi. Guruhga 2004-yilda tug'ilgan, \"O'g'ri\" laqabli sportchi rahbarlik qilgan.",
@@ -3774,6 +3732,62 @@
         "darajagacha"
       ],
       "posted_at": 1797578737.1053872
+    },
+    {
+      "title": "Qishda isitish va energiya xarajatlarini kamaytirish tavsiya etildi",
+      "summary": "Energetika vazirligi deraza va eshiklarni zichlash, radiator ortiga folga o'rnatish hamda oddiy tejamkorlik qoidalari orqali energiya sarfini sezilarli darajada kamaytirish mumkinligini eslatdi.",
+      "norm_title": "qishda isitish va energiya xarajatlarini kamaytirish tavsiya etildi",
+      "topic_key": "energiya-tejamkorlik-tavsiyalar",
+      "stems": [
+        "isit",
+        "qish",
+        "tavsiya",
+        "xarajat",
+        "energiya",
+        "kamay"
+      ],
+      "posted_at": 1797602682.556083
+    },
+    {
+      "title": "Saida Mirziyoyeva o'glining archa bayramida ishtirok etdi",
+      "summary": "Prezident Administratsiyasi rahbari Saida Mirziyoyeva farzandlariga doimo mehr ko'rsatib, yorug' xotiralar qoldirish muhimligini ta'kidladi.",
+      "norm_title": "saida mirziyoyeva oglining archa bayramida ishtirok etdi",
+      "topic_key": "saida-mirziyoyeva-archa-bayrami",
+      "stems": [
+        "mirziyoyeva",
+        "gli",
+        "bayram",
+        "ishtirok",
+        "archa",
+        "sai",
+        "etd"
+      ],
+      "posted_at": 1797602698.309826
+    },
+    {
+      "title": "Yoshlarning innovatsion salohiyati va yangi yutuqlar",
+      "summary": "Olmaliq shahri va viloyatda yoshlarning innovatsion tashabbuslarini qo'llab-quvvatlash hamda ularning ilmiy salohiyatini oshirishga qaratilgan yangi loyihalar amalga oshirilmoqda.",
+      "norm_title": "yoshlarning innovatsion salohiyati va yangi yutuqlar",
+      "topic_key": "yoshlar-innovatsion-salohiyat",
+      "stems": [
+        "innovatsion",
+        "yosh",
+        "salohiyat",
+        "yutuq"
+      ],
+      "posted_at": 1797602902.354539
+    },
+    {
+      "title": "Olmaliqda aholi xonadonlari o'rganilmoqda",
+      "summary": "O‘zbekiston mahallalari uyushmasi Olmaliq shahar bo‘limi boshlig‘i Navro‘zbek Alimov boshchiligida “O‘zbekiston” MFY aholisi holidan xabar olinib, ularning ijtimoiy-maishiy muammolari va qish mavsumiga tayyorgarligi o‘rganildi.",
+      "norm_title": "olmaliqda aholi xonadonlari organilmoqda",
+      "topic_key": "mahallalar-uyushmasi-olmaliq",
+      "stems": [
+        "rgan",
+        "xonadon",
+        "ahol"
+      ],
+      "posted_at": 1797602946.5615315
     }
   ]
 }
