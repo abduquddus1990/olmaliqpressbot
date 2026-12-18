@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87460,
-    "ao_agmk": 51082,
-    "olmaliqshaharpressa": 14103,
-    "olmaliq": 44782
+    "olmaliqhayoti": 87467,
+    "ao_agmk": 51092,
+    "olmaliqshaharpressa": 14123,
+    "olmaliq": 44806
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -748,80 +748,28 @@
     "olmaliq:44780": 1797547483.0515106,
     "olmaliq:44781": 1797547485.707655,
     "olmaliq:44782": 1797547491.716581,
-    "olmaliqhayoti:87460": 1797558480.8987615
+    "olmaliqhayoti:87460": 1797558480.8987615,
+    "olmaliqhayoti:87461": 1797578404.9819708,
+    "olmaliqhayoti:87462": 1797578442.5134258,
+    "olmaliqhayoti:87463": 1797578476.0791414,
+    "olmaliqhayoti:87464": 1797578476.0845177,
+    "olmaliqhayoti:87465": 1797578509.3050199,
+    "olmaliqhayoti:87466": 1797578545.4666657,
+    "olmaliqhayoti:87467": 1797578548.4750094,
+    "ao_agmk:51083": 1797578598.248498,
+    "ao_agmk:51084": 1797578636.6549993,
+    "ao_agmk:51092": 1797578641.1518946,
+    "olmaliqshaharpressa:14104": 1797578646.5229821,
+    "olmaliqshaharpressa:14108": 1797578680.026252,
+    "olmaliqshaharpressa:14109": 1797578693.7663698,
+    "olmaliqshaharpressa:14119": 1797578704.028046,
+    "olmaliqshaharpressa:14123": 1797578709.2495515,
+    "olmaliq:44787": 1797578721.1344955,
+    "olmaliq:44796": 1797578723.9373841,
+    "olmaliq:44797": 1797578733.079144,
+    "olmaliq:44806": 1797578737.102559
   },
   "posted_articles": [
-    {
-      "title": "Kiberfiribgarlarning soxta va'dalariga aldanmang",
-      "summary": "Firibgarlar oz pul evaziga mo'may daromad va'da qilib, soxta cheklar orqali fuqarolarni aldamoqda. Pulingizni ko'paytirib berishni va'da qilgan shaxslarga ishonmang.",
-      "norm_title": "kiberfiribgarlarning soxta vadalariga aldanmang",
-      "topic_key": "kiber-firibgarlik-ogohlantirish",
-      "stems": [
-        "dalar",
-        "soxta",
-        "aldanmang",
-        "kiberfiribgar"
-      ],
-      "posted_at": 1795863244.1204567
-    },
-    {
-      "title": "Xorazmda gaz quyish shoxobchasidan Damas olib qochildi",
-      "summary": "Xorazmda 26 yoshli fuqaro metan-zavod kutish maydonida qarovsiz qoldirgan Damas avtomobili noma'lum shaxs tomonidan olib qochib ketildi.",
-      "norm_title": "xorazmda gaz quyish shoxobchasidan damas olib qochildi",
-      "topic_key": "xorazm-damas-olib-qochish",
-      "stems": [
-        "xorazm",
-        "shoxobcha",
-        "gaz",
-        "damas",
-        "olib",
-        "quy",
-        "qochil"
-      ],
-      "posted_at": 1795863292.6344519
-    },
-    {
-      "title": "Angren kon boshqarmasiga 60 yil",
-      "summary": "1966-yilda tashkil topgan Angren kon boshqarmasi o'tgan davr mobaynida bosqichma-bosqich kengaytirilib, 2002-yildan boshlab AGMK tarkibiga kiritildi va bugungi kunda qimmatbaho hamda noyob metallar rudalarini qazib kelmoqda.",
-      "norm_title": "angren kon boshqarmasiga 60 yil",
-      "topic_key": "angren-kon-boshqarmasi-60-yil",
-      "stems": [
-        "angren",
-        "kon",
-        "boshqarma"
-      ],
-      "posted_at": 1795890777.0749824
-    },
-    {
-      "title": "Mehnat va ta'lim uyg'unlashgan tashabbus",
-      "summary": "Olmaliqda mehnat qadri va ta'lim imkoniyatlarini uyg'unlashtirishga qaratilgan yangi tashabbus ilgari surildi.",
-      "norm_title": "mehnat va talim uygunlashgan tashabbus",
-      "topic_key": "mehnat-va-talim-tashabbusi",
-      "stems": [
-        "tashabbus",
-        "lim",
-        "unla",
-        "uyg",
-        "mehnat"
-      ],
-      "posted_at": 1795890807.3744998
-    },
-    {
-      "title": "Noqonuniy ishlayotgan xorijliklar jarimaga tortilib, deportatsiya qilinadi",
-      "summary": "Senat ma'qullagan qonunga ko'ra, tegishli ruxsatnomasiz ishlayotgan chet el fuqarolari 10 BHM miqdorida jarimaga tortiladi va 3 yilgacha mamlakatga kirishi taqiqlangan holda deportatsiya qilinishi mumkin.",
-      "norm_title": "noqonuniy ishlayotgan xorijliklar jarimaga tortilib deportatsiya qilinadi",
-      "topic_key": "xorijliklar-noqonuniy-ish-deportatsiya",
-      "stems": [
-        "xorij",
-        "tortilib",
-        "noqonuniy",
-        "ishl",
-        "qilin",
-        "deportatsiya",
-        "jarima"
-      ],
-      "posted_at": 1795890833.010541
-    },
     {
       "title": "Aktrisa Muborak Abdullayeva oilaviy hayotga qadam qo'ymoqda",
       "summary": "Mashhur aktrisa Muborak Abdullayeva turmushga chiqayotgani haqida ijtimoiy tarmoqlarda xabar tarqaldi.",
@@ -3747,6 +3695,85 @@
         "gaz"
       ],
       "posted_at": 1797547491.719736
+    },
+    {
+      "title": "Behzot Nematov egallab turgan lavozimidan ozod etildi",
+      "summary": "Prezident farmoniga ko'ra, Behzot Nematov qish mavsumiga tayyorgarlikda yo'l qo'ygan kamchiliklari uchun yoqilg'i-energetika masalalari bo'yicha maslahatchi lavozimidan olindi.",
+      "norm_title": "behzot nematov egallab turgan lavozimidan ozod etildi",
+      "topic_key": "behzot-narmatov-lavozimidan-ozod",
+      "stems": [
+        "tur",
+        "egallab",
+        "lavozim",
+        "nematov",
+        "ozod",
+        "behzot"
+      ],
+      "posted_at": 1797578404.9847481
+    },
+    {
+      "title": "Ijtimoiy himoyaga muhtoj bolalarga 500 dollar beriladi",
+      "summary": "Prezident qaroriga ko'ra, Yangi yil bayrami munosabati bilan ehtiyojmand bolalarga 500 AQSh dollari miqdorida bir martalik pul mukofoti ajratildi. Mablag'lar bolalarning bankdagi omonat hisobvaraqlariga o'tkazilib, 18 yoshga to'lgach beriladi.",
+      "norm_title": "ijtimoiy himoyaga muhtoj bolalarga 500 dollar beriladi",
+      "topic_key": "yangiyil-imtiyoz-bolalar",
+      "stems": [
+        "bola",
+        "ijtimoiy",
+        "himoya",
+        "ber",
+        "dol",
+        "muhtoj",
+        "500"
+      ],
+      "posted_at": 1797578545.4695845
+    },
+    {
+      "title": "Gaz ta'minoti xodimlari kuchaytirilgan tartibda ishlamoqda",
+      "summary": "Olmaliq shahar gaz ta'minoti xodimlari sovuq kunlarda yuzaga kelayotgan nosozliklarni tezkor bartaraf etish uchun tunu kun xizmat olib bormoqda.",
+      "norm_title": "gaz taminoti xodimlari kuchaytirilgan tartibda ishlamoqda",
+      "topic_key": "olmaliq-gaz-taminoti",
+      "stems": [
+        "kuchay",
+        "gaz",
+        "ishla",
+        "tartib",
+        "minot",
+        "xodim"
+      ],
+      "posted_at": 1797578693.7692685
+    },
+    {
+      "title": "Samarqand viloyati rivojiga bag'ishlangan yig'ilish o'tkazildi",
+      "summary": "Prezident Shavkat Mirziyoyev Samarqand viloyatida amalga oshirilayotgan islohotlar natijadorligi va hududni ijtimoiy-iqtisodiy rivojlantirishning ustuvor vazifalari yuzasidan yigʻilish oʻtkazdi.",
+      "norm_title": "samarqand viloyati rivojiga bagishlangan yigilish otkazildi",
+      "topic_key": "prezident-samarqand-yigilish",
+      "stems": [
+        "bag",
+        "ilish",
+        "samarqand",
+        "ishlan",
+        "tkazil",
+        "yig",
+        "rivoj"
+      ],
+      "posted_at": 1797578704.0308783
+    },
+    {
+      "title": "Qozog'istonda qattiq sovuq: havo harorati -45 darajagacha tushdi",
+      "summary": "Sharqiy Qozog'iston viloyatining Shanag'ati qishlog'ida havo -45 darajagacha sovib, maktablar masofaviy ta'limga o'tkazildi.",
+      "norm_title": "qozogistonda qattiq sovuq havo harorati 45 darajagacha tushdi",
+      "topic_key": "qozogiston-qattiq-sovuq",
+      "stems": [
+        "iston",
+        "tush",
+        "havo",
+        "qozog",
+        "sovuq",
+        "harorat",
+        "qattiq",
+        "darajagacha"
+      ],
+      "posted_at": 1797578737.1053872
     }
   ]
 }
