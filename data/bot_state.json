@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87482,
-    "ao_agmk": 51110,
-    "olmaliqshaharpressa": 14156,
-    "olmaliq": 44813
+    "olmaliqhayoti": 87490,
+    "ao_agmk": 51126,
+    "olmaliqshaharpressa": 14161,
+    "olmaliq": 44829
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -798,120 +798,29 @@
     "olmaliq:44808": 1797619716.55056,
     "olmaliq:44809": 1797619724.3347135,
     "olmaliq:44810": 1797619728.2679176,
-    "olmaliq:44813": 1797619761.284267
+    "olmaliq:44813": 1797619761.284267,
+    "olmaliqhayoti:87483": 1797663012.631726,
+    "olmaliqhayoti:87484": 1797663046.3936725,
+    "olmaliqhayoti:87486": 1797663083.0237987,
+    "olmaliqhayoti:87488": 1797663083.0313559,
+    "olmaliqhayoti:87489": 1797663089.1394293,
+    "olmaliqhayoti:87490": 1797663095.4881566,
+    "ao_agmk:51111": 1797663107.0111341,
+    "ao_agmk:51117": 1797663107.0187502,
+    "ao_agmk:51118": 1797663107.0260878,
+    "ao_agmk:51126": 1797663110.779282,
+    "olmaliqshaharpressa:14157": 1797663116.9175627,
+    "olmaliqshaharpressa:14158": 1797663123.8315074,
+    "olmaliqshaharpressa:14159": 1797663159.6954703,
+    "olmaliqshaharpressa:14160": 1797663192.1835217,
+    "olmaliqshaharpressa:14161": 1797663194.3097126,
+    "olmaliq:44814": 1797663198.2088385,
+    "olmaliq:44815": 1797663201.015676,
+    "olmaliq:44816": 1797663208.4046147,
+    "olmaliq:44820": 1797663220.3687105,
+    "olmaliq:44829": 1797663285.9503934
   },
   "posted_articles": [
-    {
-      "title": "Istanbulda o‘zbek ayollarini majburan ishlatgan guruhga 168 yilgacha qamoq jazosi so‘raldi",
-      "summary": "Istanbulda o‘zbekistonlik ayollarning pasportlarini olib qo‘yib, ularni majburiy mehnatga jalb qilgan hamda daromadining 30–50 foizini olib qolgan guruh a’zolariga 168 yilgacha qamoq jazosi so‘ralmoqda.",
-      "norm_title": "istanbulda ozbek ayollarini majburan ishlatgan guruhga 168 yilgacha qamoq jazosi soraldi",
-      "topic_key": "istanbul-majburiy-mehnat",
-      "stems": [
-        "qamoq",
-        "zbek",
-        "ishlat",
-        "168",
-        "istanbul",
-        "guruh",
-        "majburan",
-        "ral",
-        "jazo",
-        "yilgacha",
-        "ayol"
-      ],
-      "posted_at": 1795961601.8354106
-    },
-    {
-      "title": "Olmaliq shahridagi ob-havo va namoz vaqtlari",
-      "summary": "Olmaliq shahrida kunduzi havo harorati +17°C, kechasi +10°C bo'lishi kutilmoqda. Valyuta kurslari: dollar 12017.70 so'm, rubl 146.39 so'mni tashkil etmoqda.",
-      "norm_title": "olmaliq shahridagi obhavo va namoz vaqtlari",
-      "topic_key": "olmaliq-ob-havo-namoz",
-      "stems": [
-        "shahr",
-        "namoz",
-        "havo",
-        "vaqt"
-      ],
-      "posted_at": 1795988593.2713141
-    },
-    {
-      "title": "Olmaliq shahar IIB boshlig'i sayyor qabul o'tkazdi",
-      "summary": "Olmaliq shahar IIB boshlig'i polkovnik Sh. Shermatov Abdulla Qahhor MFY fuqarolari uchun navbatdagi sayyor qabul o'tkazib, murojaatlarni tingladi. Shuningdek, «Yashil makon» loyihasi doirasida ko'chat ekish tadbirida ishtirok etdi.",
-      "norm_title": "olmaliq shahar iib boshligi sayyor qabul otkazdi",
-      "topic_key": "iib-boshligi-sayyor-qabul",
-      "stems": [
-        "iib",
-        "boshlig",
-        "sayyor",
-        "qabul",
-        "tkaz"
-      ],
-      "posted_at": 1795988662.64753
-    },
-    {
-      "title": "Soliq ilovasidagi oktyabr oyi keshbeklari kechikmoqda",
-      "summary": "Soliq qo'mitasi tizimlaridagi texnik ishlar sababli oktyabr oyi uchun keshbeklarni to'lash jarayoni kechikmoqda. Hozircha to'lovlar qachon to'liq yakunlanishi ma'lum qilinmagan.",
-      "norm_title": "soliq ilovasidagi oktyabr oyi keshbeklari kechikmoqda",
-      "topic_key": "soliq-keshbek-kechikish",
-      "stems": [
-        "keshbek",
-        "oktyabr",
-        "oyi",
-        "kechik",
-        "soliq",
-        "ilova"
-      ],
-      "posted_at": 1795988698.948399
-    },
-    {
-      "title": "Dunyo bo'yicha har 1000 chaqaloqning 7 nafari O'zbekistonda tug'ilmoqda",
-      "summary": "Demografik ma'lumotlarga ko'ra, butun dunyoda dunyoga kelayotgan har ming nafar bolaning 7 nafari O'zbekiston hissasiga to'g'ri kelmoqda.",
-      "norm_title": "dunyo boyicha har 1000 chaqaloqning 7 nafari ozbekistonda tugilmoqda",
-      "topic_key": "uzbekiston-tugilish-statistikasi",
-      "stems": [
-        "dunyo",
-        "har",
-        "yicha",
-        "zbekiston",
-        "nafar",
-        "ilmoq",
-        "chaqaloq",
-        "1000",
-        "tug"
-      ],
-      "posted_at": 1796007476.107687
-    },
-    {
-      "title": "10-dekabrdan issiqlik va issiq suv tariflari oshiriladi",
-      "summary": "Hukumat qaroriga ko‘ra, 10-dekabrdan respublika bo‘yicha issiqlik va issiq suv tariflari oshiriladi. Kelasi yil may oyidan e'tiboran tariflar har yili inflyatsiyadan kelib chiqib 10 foizgacha indeksatsiya qilib boriladi.",
-      "norm_title": "10dekabrdan issiqlik va issiq suv tariflari oshiriladi",
-      "topic_key": "issiqlik-tarifi-oshishi",
-      "stems": [
-        "suv",
-        "oshir",
-        "tarif",
-        "dekabr",
-        "issiq"
-      ],
-      "posted_at": 1796043833.0461571
-    },
-    {
-      "title": "Prezident dendrologiya bog'ida ko'chat ekish tadbirida qatnashdi",
-      "summary": "Shavkat Mirziyoyev Markaziy Osiyo atrof-muhit va iqlim o‘zgarishini o‘rganish universiteti qoshidagi dendrologiya bog‘ida ko‘chat ekdi.",
-      "norm_title": "prezident dendrologiya bogida kochat ekish tadbirida qatnashdi",
-      "topic_key": "prezident-kochat-ekish",
-      "stems": [
-        "tadbir",
-        "dendrologiya",
-        "prezident",
-        "ida",
-        "ekish",
-        "bog",
-        "qatnash",
-        "chat"
-      ],
-      "posted_at": 1796043860.0495746
-    },
     {
       "title": "Toshkentda \"Parvoz\" raqs tanlovining final bosqichi bo'lib o'tdi",
       "summary": "Toshkentda 800 nafardan ortiq yoshlar ishtirok etgan \"Parvoz\" xalqaro raqs tanlovining final bosqichi va g‘oliblarni taqdirlash marosimi bo'lib o'tdi. Unda AGMK rahbariyati ham qatnashib, g'oliblarga sovg'alar topshirdi.",
@@ -3796,6 +3705,110 @@
         "tad"
       ],
       "posted_at": 1797619531.2763813
+    },
+    {
+      "title": "Taksi va kuryerlarga 3 oygacha to'lov ta'tili beriladi",
+      "summary": "Markaziy bank daromadi kamaygan taksi va kuryerlarga avtokredit to'lovlari bo'yicha 1 oydan 3 oygacha tanaffus qilish imkoniyatini taqdim etdi.",
+      "norm_title": "taksi va kuryerlarga 3 oygacha tolov tatili beriladi",
+      "topic_key": "taksi-kuryer-tolov-tatili",
+      "stems": [
+        "tak",
+        "lov",
+        "oygacha",
+        "til",
+        "ber",
+        "kuryer"
+      ],
+      "posted_at": 1797663046.397726
+    },
+    {
+      "title": "Xorijda o'zbekistonliklar uchun mobil ilovalar orqali QR-to'lovlar joriy etiladi",
+      "summary": "2027 yildan O'zbekiston, Qozog'iston, Qirg'iziston, Tojikiston va Ozarbayjon o'rtasida xalqaro QR-to'lov tizimi sinov tariqasida ishga tushiriladi. Natijada fuqarolar chet elda o'z bank ilovalari orqali to'lov qilish imkoniyatiga ega bo'ladilar.",
+      "norm_title": "xorijda ozbekistonliklar uchun mobil ilovalar orqali qrtolovlar joriy etiladi",
+      "topic_key": "xalqaro-qr-tolov-tizimi",
+      "stems": [
+        "ilova",
+        "lov",
+        "xorij",
+        "zbekiston",
+        "joriy",
+        "mobil"
+      ],
+      "posted_at": 1797663089.1441183
+    },
+    {
+      "title": "Toshkent viloyatining bosh archasi chiroqlari yoqildi",
+      "summary": "Nurafshon shahrida balandligi 32 metr bo'lgan viloyat bosh archasini yoqish marosimi bo'lib o'tdi va Yangi yil shodiyonalariga start berildi. Bayram tantanalari 2027-yil 12-yanvarga qadar har kuni soat 10:00 dan 22:00 gacha davom etadi.",
+      "norm_title": "toshkent viloyatining bosh archasi chiroqlari yoqildi",
+      "topic_key": "viloyat-bosh-archasi-ochilishi",
+      "stems": [
+        "yoqil",
+        "archa",
+        "chiroq",
+        "bosh"
+      ],
+      "posted_at": 1797663095.4928324
+    },
+    {
+      "title": "AGMK tarixida ilk bor ayol olima texnika fanlari doktori darajasini oldi",
+      "summary": "Olmaliq kon-metallurgiya kombinati xodimi Nargiza Atakulova metallurgiya chiqindilaridan rux olish texnologiyasi bo'yicha dissertatsiyani muvaffaqiyatli himoya qildi. Bu kombinat tarixida ayol olimaning ilk DSc ilmiy darajasini olishidir.",
+      "norm_title": "agmk tarixida ilk bor ayol olima texnika fanlari doktori darajasini oldi",
+      "topic_key": "agmk-ilk-ayol-dsc",
+      "stems": [
+        "doktor",
+        "bor",
+        "old",
+        "fan",
+        "agmk",
+        "olima",
+        "tex",
+        "ayol",
+        "tarix",
+        "ilk",
+        "daraja"
+      ],
+      "posted_at": 1797663110.786813
+    },
+    {
+      "title": "Toshkent viloyatida noqonuniy pirotexnika vositalari musodara qilindi",
+      "summary": "Toshkent viloyatida o'tkazilgan reydlar davomida qariyb 199 million so'mlik pirotexnika vositalarining noqonuniy savdosiga chek qo'yildi.",
+      "norm_title": "toshkent viloyatida noqonuniy pirotexnika vositalari musodara qilindi",
+      "topic_key": "pirotexnika-noqonuniy-savdo",
+      "stems": [
+        "vosita",
+        "noqonuniy",
+        "pirotex",
+        "musodara"
+      ],
+      "posted_at": 1797663123.8354774
+    },
+    {
+      "title": "Olmaliqsoy mahallasida sayyor qabul o'tkazildi",
+      "summary": "Olmaliq shahar hokimi o'rinbosari Ergash Abdurayimov boshchiligida o'tkazilgan sayyor qabulda aholining murojaat va muammolari tinglanib, mas'ullarga ijro uchun aniq topshiriqlar berildi.",
+      "norm_title": "olmaliqsoy mahallasida sayyor qabul otkazildi",
+      "topic_key": "olmaliqsoy-sayyor-qabul",
+      "stems": [
+        "sayyor",
+        "tkazil",
+        "qabul",
+        "olmaliqsoy",
+        "mahalla"
+      ],
+      "posted_at": 1797663208.408583
+    },
+    {
+      "title": "Tayyor go'sht mahsulotlari salomatlikka zarar",
+      "summary": "Olimlarning ogohlantirishicha, kuniga 50 gramm kolbasali mahsulotlarni iste'mol qilish yurak kasalliklari xavfini 42 foizga, qandli diabetni esa 19 foizga oshiradi.",
+      "norm_title": "tayyor gosht mahsulotlari salomatlikka zarar",
+      "topic_key": "kolbasa-yurak-kasalligi",
+      "stems": [
+        "zarar",
+        "salomat",
+        "sht",
+        "mahsulot",
+        "tayyor"
+      ],
+      "posted_at": 1797663285.9542463
     }
   ]
 }
