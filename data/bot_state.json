@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87490,
-    "ao_agmk": 51126,
-    "olmaliqshaharpressa": 14161,
-    "olmaliq": 44829
+    "olmaliqhayoti": 87498,
+    "ao_agmk": 51136,
+    "olmaliqshaharpressa": 14163,
+    "olmaliq": 44830
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -818,25 +818,24 @@
     "olmaliq:44815": 1797663201.015676,
     "olmaliq:44816": 1797663208.4046147,
     "olmaliq:44820": 1797663220.3687105,
-    "olmaliq:44829": 1797663285.9503934
+    "olmaliq:44829": 1797663285.9503934,
+    "olmaliqhayoti:87491": 1797684602.3172805,
+    "olmaliqhayoti:87492": 1797684634.568378,
+    "olmaliqhayoti:87493": 1797684634.5747461,
+    "olmaliqhayoti:87494": 1797684699.5254245,
+    "olmaliqhayoti:87495": 1797684725.9179535,
+    "olmaliqhayoti:87496": 1797684725.924586,
+    "olmaliqhayoti:87497": 1797684758.5758286,
+    "olmaliqhayoti:87498": 1797684790.942353,
+    "ao_agmk:51127": 1797684816.006897,
+    "ao_agmk:51134": 1797684819.0166745,
+    "ao_agmk:51135": 1797684819.023255,
+    "ao_agmk:51136": 1797684819.029283,
+    "olmaliqshaharpressa:14162": 1797684824.275758,
+    "olmaliqshaharpressa:14163": 1797684827.3147938,
+    "olmaliq:44830": 1797684861.2590969
   },
   "posted_articles": [
-    {
-      "title": "Toshkentda \"Parvoz\" raqs tanlovining final bosqichi bo'lib o'tdi",
-      "summary": "Toshkentda 800 nafardan ortiq yoshlar ishtirok etgan \"Parvoz\" xalqaro raqs tanlovining final bosqichi va g‘oliblarni taqdirlash marosimi bo'lib o'tdi. Unda AGMK rahbariyati ham qatnashib, g'oliblarga sovg'alar topshirdi.",
-      "norm_title": "toshkentda parvoz raqs tanlovining final bosqichi bolib otdi",
-      "topic_key": "parvoz-raqs-tanlovi",
-      "stems": [
-        "final",
-        "lib",
-        "tanlov",
-        "parvoz",
-        "bosqich",
-        "raqs",
-        "tdi"
-      ],
-      "posted_at": 1796043902.8986585
-    },
     {
       "title": "AGMKda konstitutsiya kuniga bag'ishlangan chellenj boshlandi",
       "summary": "Olmaliq KMK ishchi-xodimlari uchun Konstitutsiya qabul qilingan kun munosabati bilan foto va videochellenj e'lon qilindi. Ishtirokchilar mavzuga oid ijodiy ishlarini #KONSTITUTSIYAM_FAXRIM heshtegi ostida taqdim etishlari mumkin.",
@@ -3809,6 +3808,19 @@
         "tayyor"
       ],
       "posted_at": 1797663285.9542463
+    },
+    {
+      "title": "Olmaliqda «Yilning eng yaxshi tarbiyachisi» aniqlandi",
+      "summary": "Ijtimoiy obyektlar boshqarmasi tasarrufidagi MTTlar o'rtasida o'tkazilgan tanlovda 35-sonli MTT tarbiyachisi Matluba Xudoyberdiyeva g'olib bo'ldi.",
+      "norm_title": "olmaliqda yilning eng yaxshi tarbiyachisi aniqlandi",
+      "topic_key": "yilning-eng-yaxshi-tarbiyachisi",
+      "stems": [
+        "aniqlan",
+        "tarbiyach",
+        "yaxsh",
+        "eng"
+      ],
+      "posted_at": 1797684816.0103
     }
   ]
 }
