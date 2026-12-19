@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87498,
+    "olmaliqhayoti": 87500,
     "ao_agmk": 51136,
-    "olmaliqshaharpressa": 14163,
-    "olmaliq": 44830
+    "olmaliqshaharpressa": 14175,
+    "olmaliq": 44832
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -833,38 +833,16 @@
     "ao_agmk:51136": 1797684819.029283,
     "olmaliqshaharpressa:14162": 1797684824.275758,
     "olmaliqshaharpressa:14163": 1797684827.3147938,
-    "olmaliq:44830": 1797684861.2590969
+    "olmaliq:44830": 1797684861.2590969,
+    "olmaliqhayoti:87499": 1797700886.6593306,
+    "olmaliqhayoti:87500": 1797700919.841967,
+    "olmaliqshaharpressa:14164": 1797700957.045355,
+    "olmaliqshaharpressa:14165": 1797701001.1861594,
+    "olmaliqshaharpressa:14175": 1797701036.2549014,
+    "olmaliq:44831": 1797701069.303244,
+    "olmaliq:44832": 1797701069.3090978
   },
   "posted_articles": [
-    {
-      "title": "AGMKda konstitutsiya kuniga bag'ishlangan chellenj boshlandi",
-      "summary": "Olmaliq KMK ishchi-xodimlari uchun Konstitutsiya qabul qilingan kun munosabati bilan foto va videochellenj e'lon qilindi. Ishtirokchilar mavzuga oid ijodiy ishlarini #KONSTITUTSIYAM_FAXRIM heshtegi ostida taqdim etishlari mumkin.",
-      "norm_title": "agmkda konstitutsiya kuniga bagishlangan chellenj boshlandi",
-      "topic_key": "agmk-konstitutsiya-chellenji",
-      "stems": [
-        "konstitutsiya",
-        "kun",
-        "agmk",
-        "ishlan",
-        "chellenj",
-        "bag"
-      ],
-      "posted_at": 1796043939.0202222
-    },
-    {
-      "title": "Prezident Qibraydagi \"Taskin\" markazida bo'ldi",
-      "summary": "Prezident Shavkat Mirziyoyev Toshkent viloyatining Qibray tumanidagi \"Taskin\" palliativ yordam metodologik markazi faoliyati bilan tanishdi.",
-      "norm_title": "prezident qibraydagi taskin markazida boldi",
-      "topic_key": "prezident-taskin-markazi",
-      "stems": [
-        "prezident",
-        "taskin",
-        "ldi",
-        "markaz",
-        "qibray"
-      ],
-      "posted_at": 1796044067.3922706
-    },
     {
       "title": "Javohir Sindarov Gukeshni yana mag'lub etdi",
       "summary": "Hamyurtimiz shaxmat bo'yicha kechayotgan bahsning 6-partiyasida ham g'alaba qozonib, Gukesh ustidan umumiy hisobni 4:2 ko'rinishiga keltirdi.",
@@ -3821,6 +3799,36 @@
         "eng"
       ],
       "posted_at": 1797684816.0103
+    },
+    {
+      "title": "Olmaliqdagi iqtisodiy rivojlanish va bandlik masalalari telekanalda yoritildi",
+      "summary": "Olmaliq shahrida iqtisodiyotni rivojlantirish, bandlik va tadbirkorlikni qo'llab-quvvatlash borasidagi ishlar “O'zbekiston 24” telekanalining “Yangilanish shiddati” ko'rsatuvida namoyish etildi.",
+      "norm_title": "olmaliqdagi iqtisodiy rivojlanish va bandlik masalalari telekanalda yoritildi",
+      "topic_key": "olmaliq-iqtisodiyot-yangilanish",
+      "stems": [
+        "rivojlan",
+        "band",
+        "yoritil",
+        "telekanal",
+        "masala",
+        "iqtisodiy"
+      ],
+      "posted_at": 1797700957.0484812
+    },
+    {
+      "title": "Hilol mahallasida xavfsizlik va obodonlashtirish ishlari o'rganildi",
+      "summary": "Olmaliq shahar IIB boshlig'i \"Hilol\" mahallasida bo'lib, aholi turmush sharoiti, mahalla yettiligi faoliyati va jamoat tartibini ta'minlash choralarini ko'zdan kechirdi. Aniqlangan kamchiliklarni bartaraf etish bo'yicha mas'ullarga ko'rsatmalar berildi.",
+      "norm_title": "hilol mahallasida xavfsizlik va obodonlashtirish ishlari organildi",
+      "topic_key": "hilol-mahalla-iib-boshligi",
+      "stems": [
+        "xavfsiz",
+        "obodonlash",
+        "rganil",
+        "ish",
+        "hilol",
+        "mahalla"
+      ],
+      "posted_at": 1797701001.1893737
     }
   ]
 }
