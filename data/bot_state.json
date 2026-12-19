@@ -3,7 +3,7 @@
     "olmaliqhayoti": 87500,
     "ao_agmk": 51136,
     "olmaliqshaharpressa": 14175,
-    "olmaliq": 44832
+    "olmaliq": 44833
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -840,24 +840,10 @@
     "olmaliqshaharpressa:14165": 1797701001.1861594,
     "olmaliqshaharpressa:14175": 1797701036.2549014,
     "olmaliq:44831": 1797701069.303244,
-    "olmaliq:44832": 1797701069.3090978
+    "olmaliq:44832": 1797701069.3090978,
+    "olmaliq:44833": 1797711739.3221307
   },
   "posted_articles": [
-    {
-      "title": "Javohir Sindarov Gukeshni yana mag'lub etdi",
-      "summary": "Hamyurtimiz shaxmat bo'yicha kechayotgan bahsning 6-partiyasida ham g'alaba qozonib, Gukesh ustidan umumiy hisobni 4:2 ko'rinishiga keltirdi.",
-      "norm_title": "javohir sindarov gukeshni yana maglub etdi",
-      "topic_key": "sindarov-gukesh-shaxmat",
-      "stems": [
-        "javohir",
-        "lub",
-        "mag",
-        "sindarov",
-        "gukesh",
-        "etd"
-      ],
-      "posted_at": 1796096118.207257
-    },
     {
       "title": "Olmaliqda ayrim ko'chalarda harakat vaqtincha cheklanadi",
       "summary": "Oydin MFY Ehtirom ko'chasida gastronomik ko'cha tashkil etilishi munosabati bilan 1-dekabr soat 05:00 dan 3-dekabr soat 23:00 ga qadar transport vositalari harakati vaqtincha to'xtatiladi.",
@@ -3829,6 +3815,19 @@
         "mahalla"
       ],
       "posted_at": 1797701001.1893737
+    },
+    {
+      "title": "Olmaliq shahri uchun 20-dekabr namoz vaqtlari",
+      "summary": "Yakshanba, 20-dekabr kuni Olmaliq shahri uchun namoz vaqtlari e'lon qilindi. Bomdod namozi 06:14 da, Shom namozi esa 17:01 da ado etiladi.",
+      "norm_title": "olmaliq shahri uchun 20dekabr namoz vaqtlari",
+      "topic_key": "namoz-vaqtlari-olmaliq",
+      "stems": [
+        "shahr",
+        "namoz",
+        "vaqt",
+        "dekabr"
+      ],
+      "posted_at": 1797711739.3258038
     }
   ]
 }
