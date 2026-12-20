@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87500,
-    "ao_agmk": 51136,
+    "olmaliqhayoti": 87504,
+    "ao_agmk": 51142,
     "olmaliqshaharpressa": 14175,
-    "olmaliq": 44833
+    "olmaliq": 44846
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -841,70 +841,19 @@
     "olmaliqshaharpressa:14175": 1797701036.2549014,
     "olmaliq:44831": 1797701069.303244,
     "olmaliq:44832": 1797701069.3090978,
-    "olmaliq:44833": 1797711739.3221307
+    "olmaliq:44833": 1797711739.3221307,
+    "olmaliqhayoti:87501": 1797751654.814689,
+    "olmaliqhayoti:87502": 1797751654.8224328,
+    "olmaliqhayoti:87503": 1797751664.3969054,
+    "olmaliqhayoti:87504": 1797751686.659338,
+    "ao_agmk:51137": 1797751698.8995607,
+    "ao_agmk:51142": 1797751707.0541518,
+    "olmaliq:44834": 1797751713.9037647,
+    "olmaliq:44835": 1797751719.6911747,
+    "olmaliq:44837": 1797751729.7579381,
+    "olmaliq:44846": 1797751751.1316698
   },
   "posted_articles": [
-    {
-      "title": "Olmaliqda ayrim ko'chalarda harakat vaqtincha cheklanadi",
-      "summary": "Oydin MFY Ehtirom ko'chasida gastronomik ko'cha tashkil etilishi munosabati bilan 1-dekabr soat 05:00 dan 3-dekabr soat 23:00 ga qadar transport vositalari harakati vaqtincha to'xtatiladi.",
-      "norm_title": "olmaliqda ayrim kochalarda harakat vaqtincha cheklanadi",
-      "topic_key": "gastronomik-kucha-harakat-cheklash",
-      "stems": [
-        "cha",
-        "ayrim",
-        "harakat",
-        "vaqtincha",
-        "cheklan"
-      ],
-      "posted_at": 1796096130.4774094
-    },
-    {
-      "title": "Olmaliqda zo'ravonlikka qarshi targ'ibot tadbiri o'tkazildi",
-      "summary": "Olmaliq shahridagi 20-sonli maktabda \"Zo'ravonlikka qarshi 16 kunlik faol harakat\" aksiyasi doirasida o'quvchilar ishtirokida targ'ibot tadbiri tashkil etildi.",
-      "norm_title": "olmaliqda zoravonlikka qarshi targibot tadbiri otkazildi",
-      "topic_key": "zoravonlikka-qarshi-tadbirlar",
-      "stems": [
-        "ibot",
-        "ravon",
-        "qarsh",
-        "tadbir",
-        "targ",
-        "tkazil"
-      ],
-      "posted_at": 1796096147.6449292
-    },
-    {
-      "title": "Olmaliqda fanlar integratsiyasiga bag‘ishlangan tadbir o‘tkaziladi",
-      "summary": "30-noyabr kuni Olmaliq shahrida barqaror rivojlanishni ta’minlashda gumanitar va texnik fanlar integratsiyasiga bag‘ishlangan tadbir bo‘lib o‘tadi.",
-      "norm_title": "olmaliqda fanlar integratsiyasiga bagishlangan tadbir otkaziladi",
-      "topic_key": "fanlar-integratsiyasi-tadbiri",
-      "stems": [
-        "bag",
-        "tadbir",
-        "integratsiya",
-        "ishlan",
-        "fan",
-        "tkaz"
-      ],
-      "posted_at": 1796096168.7313743
-    },
-    {
-      "title": "Elektr poyezdi yo'lovchilariga metro va avtobusda bepul yurish imkoniyati berildi",
-      "summary": "1-dekabrdan boshlab elektr poyezdlari yo'lovchilari ATTO, Uzcard yoki Baraka kartalari orqali to'lov qilsa, 120 daqiqa davomida metro va avtobusga bir martalik bepul o'tishlari mumkin.",
-      "norm_title": "elektr poyezdi yolovchilariga metro va avtobusda bepul yurish imkoniyati berildi",
-      "topic_key": "elektr-poyezd-bepul-transfet",
-      "stems": [
-        "poyez",
-        "yur",
-        "elektr",
-        "avtobus",
-        "bepul",
-        "metro",
-        "imkoniyat",
-        "lovch"
-      ],
-      "posted_at": 1796162131.409525
-    },
     {
       "title": "Olmaliqlik o'quvchi kimyo fanidan viloyat olimpiadasi g'olibi bo'ldi",
       "summary": "Olmaliq shahridagi \"Buxoro maktabi\"ning 11-sinf o'quvchisi Po'lat Ne'matullayev kimyo fanidan o'tkazilgan viloyat olimpiadasida faxrli 1-o'rinni qo'lga kiritdi.",
@@ -3828,6 +3777,65 @@
         "dekabr"
       ],
       "posted_at": 1797711739.3258038
+    },
+    {
+      "title": "Qog'oz shaklidagi pensiya hujjatlari bekor qilinadi",
+      "summary": "2027 yil 1 yanvardan boshlab pensiya tayinlashda qog'oz shaklidagi hujjatlarni qabul qilish amaliyoti bekor qilinib, barcha ma'lumotlar elektron tarzda olinadi.",
+      "norm_title": "qogoz shaklidagi pensiya hujjatlari bekor qilinadi",
+      "topic_key": "pensiya-hujjatlari-elektron",
+      "stems": [
+        "hujjat",
+        "qilin",
+        "bekor",
+        "qog",
+        "pensiya",
+        "shakl"
+      ],
+      "posted_at": 1797751664.4010508
+    },
+    {
+      "title": "'Oltin olma' xiyobonida Yangi yil archasi bezatildi",
+      "summary": "Olmaliq shahridagi 'Oltin olma' xiyobonida bayram kayfiyatini ulashuvchi Bosh Yangi yil archasi bezatib yakunlandi.",
+      "norm_title": "oltin olma xiyobonida yangi yil archasi bezatildi",
+      "topic_key": "oltin-olma-yangi-yil-archasi",
+      "stems": [
+        "archa",
+        "xiyobon",
+        "olma",
+        "oltin",
+        "bezatil"
+      ],
+      "posted_at": 1797751686.6635015
+    },
+    {
+      "title": "Mis boyitish fabrikasida reja muddatidan avval bajarildi",
+      "summary": "Mis boyitish fabrikasida mis konsentrati tarkibidagi mis miqdori bo‘yicha 2026-yil uchun rejaviy vazifa 18-dekabr holatiga to‘liq bajarildi.",
+      "norm_title": "mis boyitish fabrikasida reja muddatidan avval bajarildi",
+      "topic_key": "mbf-reja-bajarildi",
+      "stems": [
+        "mis",
+        "bajaril",
+        "muddat",
+        "avval",
+        "reja",
+        "fabr",
+        "boyit"
+      ],
+      "posted_at": 1797751698.9035528
+    },
+    {
+      "title": "Toshkentga yana 500 ta BYD avtobusi olib kelinadi",
+      "summary": "Toshkent shahri jamoat transportini yanada yaxshilash maqsadida Xitoydan qo'shimcha 500 ta BYD rusumli zamonaviy avtobuslar olib kelinishi rejalashtirildi.",
+      "norm_title": "toshkentga yana 500 ta byd avtobusi olib kelinadi",
+      "topic_key": "toshkent-byd-avtobuslari",
+      "stems": [
+        "byd",
+        "olib",
+        "500",
+        "avtobu",
+        "kelin"
+      ],
+      "posted_at": 1797751713.9077837
     }
   ]
 }
