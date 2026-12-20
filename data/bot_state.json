@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87504,
+    "olmaliqhayoti": 87507,
     "ao_agmk": 51142,
-    "olmaliqshaharpressa": 14175,
-    "olmaliq": 44846
+    "olmaliqshaharpressa": 14176,
+    "olmaliq": 44856
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -851,24 +851,15 @@
     "olmaliq:44834": 1797751713.9037647,
     "olmaliq:44835": 1797751719.6911747,
     "olmaliq:44837": 1797751729.7579381,
-    "olmaliq:44846": 1797751751.1316698
+    "olmaliq:44846": 1797751751.1316698,
+    "olmaliqhayoti:87505": 1797773884.3197622,
+    "olmaliqhayoti:87506": 1797773916.893282,
+    "olmaliqhayoti:87507": 1797773949.2479558,
+    "olmaliqshaharpressa:14176": 1797773971.303092,
+    "olmaliq:44855": 1797774005.7646108,
+    "olmaliq:44856": 1797774039.0739758
   },
   "posted_articles": [
-    {
-      "title": "Olmaliqlik o'quvchi kimyo fanidan viloyat olimpiadasi g'olibi bo'ldi",
-      "summary": "Olmaliq shahridagi \"Buxoro maktabi\"ning 11-sinf o'quvchisi Po'lat Ne'matullayev kimyo fanidan o'tkazilgan viloyat olimpiadasida faxrli 1-o'rinni qo'lga kiritdi.",
-      "norm_title": "olmaliqlik oquvchi kimyo fanidan viloyat olimpiadasi golibi boldi",
-      "topic_key": "kimyo-olimpiadasi-galaba",
-      "stems": [
-        "ldi",
-        "fan",
-        "kimyo",
-        "olimpia",
-        "quvch",
-        "olib"
-      ],
-      "posted_at": 1796162171.1446052
-    },
     {
       "title": "Ta'limdagi muammolar yuzasidan QR-kod orqali murojaat qilish imkoniyati yaratildi",
       "summary": "Ta'lim vazirligi \"Ta'lim ovozi\" loyihasi orqali ta'lim muassasalari faoliyatiga oid taklif va e'tirozlarni QR-kod orqali qabul qilmoqda. Murojaat qiluvchilar o'z fikrlarini rasm, video va hujjatlar bilan birga yuborishlari mumkin.",
@@ -3836,6 +3827,21 @@
         "kelin"
       ],
       "posted_at": 1797751713.9077837
+    },
+    {
+      "title": "Mo'may daromad va'da qiluvchi firibgarlardan ogoh bo'ling",
+      "summary": "Firibgarlar soxta chek va yolg'on izohlar orqali pulni 2-3 barobar ko'paytirishni va'da qilib, treyding bahonasida bor mablag'ingizni egallab olishi mumkin.",
+      "norm_title": "momay daromad vada qiluvchi firibgarlardan ogoh boling",
+      "topic_key": "firibgarlik-treyding-ogohlantirish",
+      "stems": [
+        "daromad",
+        "may",
+        "ling",
+        "firibgar",
+        "ogoh",
+        "qiluvch"
+      ],
+      "posted_at": 1797773971.3072991
     }
   ]
 }
