@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87507,
+    "olmaliqhayoti": 87512,
     "ao_agmk": 51142,
-    "olmaliqshaharpressa": 14176,
-    "olmaliq": 44856
+    "olmaliqshaharpressa": 14177,
+    "olmaliq": 44858
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -857,41 +857,17 @@
     "olmaliqhayoti:87507": 1797773949.2479558,
     "olmaliqshaharpressa:14176": 1797773971.303092,
     "olmaliq:44855": 1797774005.7646108,
-    "olmaliq:44856": 1797774039.0739758
+    "olmaliq:44856": 1797774039.0739758,
+    "olmaliqhayoti:87508": 1797789375.0126505,
+    "olmaliqhayoti:87509": 1797789407.954839,
+    "olmaliqhayoti:87510": 1797789432.0583487,
+    "olmaliqhayoti:87511": 1797789465.7844362,
+    "olmaliqhayoti:87512": 1797789487.9913778,
+    "olmaliqshaharpressa:14177": 1797789501.3650289,
+    "olmaliq:44857": 1797789529.7166116,
+    "olmaliq:44858": 1797789537.1478899
   },
   "posted_articles": [
-    {
-      "title": "Ta'limdagi muammolar yuzasidan QR-kod orqali murojaat qilish imkoniyati yaratildi",
-      "summary": "Ta'lim vazirligi \"Ta'lim ovozi\" loyihasi orqali ta'lim muassasalari faoliyatiga oid taklif va e'tirozlarni QR-kod orqali qabul qilmoqda. Murojaat qiluvchilar o'z fikrlarini rasm, video va hujjatlar bilan birga yuborishlari mumkin.",
-      "norm_title": "talimdagi muammolar yuzasidan qrkod orqali murojaat qilish imkoniyati yaratildi",
-      "topic_key": "talim-ovozi-murojaat-qr",
-      "stems": [
-        "murojaat",
-        "yaratil",
-        "kod",
-        "muammo",
-        "lim",
-        "imkoniyat",
-        "yuza"
-      ],
-      "posted_at": 1796162209.1850474
-    },
-    {
-      "title": "O‘zbekiston xalq shoiri Usmon Azim vafot etdi",
-      "summary": "O‘zbekiston xalq shoiri, taniqli adib Usmon Azim 76 yoshida hayotdan ko‘z yumdi.",
-      "norm_title": "ozbekiston xalq shoiri usmon azim vafot etdi",
-      "topic_key": "usmon-azim-vafoti",
-      "stems": [
-        "shoir",
-        "usmon",
-        "azim",
-        "etd",
-        "xalq",
-        "vafot",
-        "zbekiston"
-      ],
-      "posted_at": 1796162251.6795325
-    },
     {
       "title": "Qalmoqqir konida temiryo'l infratuzilmasi yangilanmoqda",
       "summary": "AGMKga qarashli 'Qalmoqqir' konida temiryo'l infratuzilmasini takomillashtirish và modernizatsiya qilish ishlari amalga oshirilmoqda.",
@@ -3842,6 +3818,35 @@
         "qiluvch"
       ],
       "posted_at": 1797773971.3072991
+    },
+    {
+      "title": "Javohir Sindorovga bag'ishlangan qo'shiq",
+      "summary": "San'atkor Bahrom Babajonov shaxmat tochini O'zbekistonga olib kelgan Javohir Sindorov sharafiga maxsus qo'shiq yaratdi.",
+      "norm_title": "javohir sindorovga bagishlangan qoshiq",
+      "topic_key": "javohir-sindorov-qoshiq",
+      "stems": [
+        "ishlan",
+        "bag",
+        "sindorov",
+        "javohir",
+        "shiq"
+      ],
+      "posted_at": 1797789407.9601068
+    },
+    {
+      "title": "Foydalanilmagan mehnat ta'tili uchun kompensatsiya to'lanishi shart",
+      "summary": "Mehnat shartnomasi bekor qilinayotganda xodim foydalanmagan barcha ta'til kunlari uchun tashkilot pul kompensatsiyasini to'lab berishi shart.",
+      "norm_title": "foydalanilmagan mehnat tatili uchun kompensatsiya tolanishi shart",
+      "topic_key": "foydalanilmagan-tatil-kompensatsiyasi",
+      "stems": [
+        "foydalanilma",
+        "shart",
+        "lan",
+        "kompensatsiya",
+        "til",
+        "mehnat"
+      ],
+      "posted_at": 1797789529.7219448
     }
   ]
 }
