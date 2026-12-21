@@ -1,7 +1,7 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87515,
-    "ao_agmk": 51149,
+    "olmaliqhayoti": 87532,
+    "ao_agmk": 51152,
     "olmaliqshaharpressa": 14179,
     "olmaliq": 44859
   },
@@ -873,41 +873,18 @@
     "ao_agmk:51149": 1797832038.7964916,
     "olmaliqshaharpressa:14178": 1797832066.3660154,
     "olmaliqshaharpressa:14179": 1797832075.3152504,
-    "olmaliq:44859": 1797832082.2789276
+    "olmaliq:44859": 1797832082.2789276,
+    "olmaliqhayoti:87522": 1797860141.0108368,
+    "olmaliqhayoti:87523": 1797860141.0159898,
+    "olmaliqhayoti:87524": 1797860181.94749,
+    "olmaliqhayoti:87525": 1797860219.4716249,
+    "olmaliqhayoti:87526": 1797860254.7636914,
+    "olmaliqhayoti:87531": 1797860299.284729,
+    "olmaliqhayoti:87532": 1797860355.8897684,
+    "ao_agmk:51151": 1797860356.5761857,
+    "ao_agmk:51152": 1797860366.7750576
   },
   "posted_articles": [
-    {
-      "title": "Gaz hisoblagich batareyasi o'chishi qarzdorlikka sabab bo'lishi mumkin",
-      "summary": "Gaz hisoblagichlarining batareyasi o'chishi ma'lumotlar almashinuvini to'xtatib, kutilmagan qarzdorliklar kelib chiqishiga olib kelmoqda. Mutaxassislar ma'lumotlarni mobil ilova orqali muntazam tekshirib borishni tavsiya qilmoqda.",
-      "norm_title": "gaz hisoblagich batareyasi ochishi qarzdorlikka sabab bolishi mumkin",
-      "topic_key": "gaz-hisoblagich-batareya-qarz",
-      "stems": [
-        "qarzdor",
-        "chish",
-        "gaz",
-        "hisoblagich",
-        "lish",
-        "batareya",
-        "sabab",
-        "mumkin"
-      ],
-      "posted_at": 1796162493.5681093
-    },
-    {
-      "title": "O'zbekistonda YTHlar keskin ko'paydi va jarimalar kuchaytirildi",
-      "summary": "Joriy yilning 9 oyida YTH oqibatida 1569 kishi halok bo'ldi. Shu munosabat bilan Senat yo'l harakati qoidabuzarliklari, jumladan tezlikni oshirganlik uchun jarimalarni keskin oshirishni ma'qulladi.",
-      "norm_title": "ozbekistonda ythlar keskin kopaydi va jarimalar kuchaytirildi",
-      "topic_key": "yth-statistika-jarima-kuchaytirish",
-      "stems": [
-        "yth",
-        "pay",
-        "jarima",
-        "kuchaytiril",
-        "zbekiston",
-        "keskin"
-      ],
-      "posted_at": 1796231318.0792704
-    },
     {
       "title": "24 noyabr – O'zbekiston ziyolilari kuni etib belgilanmoqda",
       "summary": "Prezident tashabbusi bilan 24 noyabr O'zbekiston ziyolilari kuni deb e'lon qilindi va Yangi Toshkentda «Ziyochilar shaharchasi» barpo etilib, faol ziyolilarga uy-joy berilishi belgilandi.",
@@ -3857,6 +3834,36 @@
         "robototex"
       ],
       "posted_at": 1797832075.3185906
+    },
+    {
+      "title": "Qimmatbaho metallar bozorini nazorat qiluvchi yangi agentlik tashkil etiladi",
+      "summary": "O'zbekistonda Prezident farmoniga asosan Qimmatbaho metallar va qimmatbaho toshlar bozorini nazorat qilish agentligi hamda Milliy kengash tuziladi. Shuningdek, 2027 yilgacha sohani raqamlashtirish va kadrlar tayyorlash uchun yuzlab grantlar ajratilishi belgilandi.",
+      "norm_title": "qimmatbaho metallar bozorini nazorat qiluvchi yangi agentlik tashkil etiladi",
+      "topic_key": "qimmatbaho-metallar-agentligi",
+      "stems": [
+        "metal",
+        "tashkil",
+        "nazorat",
+        "qimmatbaho",
+        "qiluvch",
+        "agent",
+        "bozor"
+      ],
+      "posted_at": 1797860181.950114
+    },
+    {
+      "title": "Olmaliqdagi 31-sonli MTTda xavfsizlik darslari tashkil etildi",
+      "summary": "AGMK Ijtimoiy obyektlar boshqarmasi tashabbusi bilan bog‘cha tarbiyalanuvchilariga yong‘in xavfsizligi va favqulodda vaziyatlarda harakatlanish qoidalari o‘rgatildi.",
+      "norm_title": "olmaliqdagi 31sonli mttda xavfsizlik darslari tashkil etildi",
+      "topic_key": "mtt-xavfsizlik-darsi-agmk",
+      "stems": [
+        "xavfsiz",
+        "mtt",
+        "dars",
+        "tashkil",
+        "sonl"
+      ],
+      "posted_at": 1797860366.777799
     }
   ]
 }
