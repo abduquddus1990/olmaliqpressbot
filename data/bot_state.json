@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87532,
-    "ao_agmk": 51152,
-    "olmaliqshaharpressa": 14179,
-    "olmaliq": 44859
+    "olmaliqhayoti": 87544,
+    "ao_agmk": 51170,
+    "olmaliqshaharpressa": 14240,
+    "olmaliq": 44885
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -882,96 +882,31 @@
     "olmaliqhayoti:87531": 1797860299.284729,
     "olmaliqhayoti:87532": 1797860355.8897684,
     "ao_agmk:51151": 1797860356.5761857,
-    "ao_agmk:51152": 1797860366.7750576
+    "ao_agmk:51152": 1797860366.7750576,
+    "olmaliqhayoti:87542": 1797889790.6538022,
+    "olmaliqhayoti:87543": 1797889790.662682,
+    "olmaliqhayoti:87544": 1797889801.0571387,
+    "ao_agmk:51158": 1797889801.5769475,
+    "ao_agmk:51159": 1797889817.1637921,
+    "ao_agmk:51169": 1797889830.420037,
+    "ao_agmk:51170": 1797889895.9792397,
+    "olmaliqshaharpressa:14192": 1797889896.547762,
+    "olmaliqshaharpressa:14204": 1797889896.555889,
+    "olmaliqshaharpressa:14228": 1797889921.855063,
+    "olmaliqshaharpressa:14229": 1797889933.9214292,
+    "olmaliqshaharpressa:14230": 1797889942.0178745,
+    "olmaliqshaharpressa:14236": 1797889976.065679,
+    "olmaliqshaharpressa:14239": 1797889986.5986955,
+    "olmaliqshaharpressa:14240": 1797889997.4466803,
+    "olmaliq:44864": 1797889998.1716545,
+    "olmaliq:44873": 1797889998.1799667,
+    "olmaliq:44874": 1797890014.470582,
+    "olmaliq:44882": 1797890021.286361,
+    "olmaliq:44883": 1797890029.8448217,
+    "olmaliq:44884": 1797890056.2481906,
+    "olmaliq:44885": 1797890060.114518
   },
   "posted_articles": [
-    {
-      "title": "24 noyabr – O'zbekiston ziyolilari kuni etib belgilanmoqda",
-      "summary": "Prezident tashabbusi bilan 24 noyabr O'zbekiston ziyolilari kuni deb e'lon qilindi va Yangi Toshkentda «Ziyochilar shaharchasi» barpo etilib, faol ziyolilarga uy-joy berilishi belgilandi.",
-      "norm_title": "24 noyabr  ozbekiston ziyolilari kuni etib belgilanmoqda",
-      "topic_key": "uzbekiston-ziyolilari-kuni",
-      "stems": [
-        "ziyol",
-        "belgilan",
-        "etib",
-        "noyabr",
-        "zbekiston"
-      ],
-      "posted_at": 1796231388.3878047
-    },
-    {
-      "title": "OKMK vakillari xalqaro tog'-kon kongressida qatnashmoqda",
-      "summary": "Toshkent shahrida o'tkazilayotgan V xalqaro \"O'zbekiston va Markaziy Osiyo tog'-kon sanoati\" kongressida Olmaliq kon-metallurgiya kombinati vakillari faol ishtirok etmoqda.",
-      "norm_title": "okmk vakillari xalqaro togkon kongressida qatnashmoqda",
-      "topic_key": "okmk-tog-kon-kongress",
-      "stems": [
-        "vakil",
-        "kon",
-        "kongres",
-        "okmk",
-        "xalqaro",
-        "tog",
-        "qatnash"
-      ],
-      "posted_at": 1796231464.732859
-    },
-    {
-      "title": "OKMKda Yangi yil bayrami munosabati bilan videoroliklar tanlovi e'lon qilindi",
-      "summary": "Kombinat mehnat jamoalari o'rtasida o'tkaziladigan tanlovga Yangi O'zbekiston davridagi islohotlar va yutuqlar aks etgan ijodiy ishlar 2026-yil 24-dekabrgacha qabul qilinadi.",
-      "norm_title": "okmkda yangi yil bayrami munosabati bilan videoroliklar tanlovi elon qilindi",
-      "topic_key": "agmk-yangi-yil-videorolik-tanlovi",
-      "stems": [
-        "munosabat",
-        "lon",
-        "okmk",
-        "videoro",
-        "tanlov",
-        "bayram"
-      ],
-      "posted_at": 1796231538.6047432
-    },
-    {
-      "title": "Prezident ziyolilar kengashi bilan uchrashdi",
-      "summary": "Prezident Shavkat Mirziyoyev Ko'ksaroy qarorgohida O'zbekiston ziyolilari kengashi a'zolari bilan muloqot o'tkazdi.",
-      "norm_title": "prezident ziyolilar kengashi bilan uchrashdi",
-      "topic_key": "prezident-ziyolilar-kengashi",
-      "stems": [
-        "prezident",
-        "kengash",
-        "uchrash",
-        "ziyol"
-      ],
-      "posted_at": 1796231584.2749062
-    },
-    {
-      "title": "“O‘z” g‘oyasining mazmuni va uning ahamiyati",
-      "summary": "Prezident “O‘z” g‘oyasining mazmun-mohiyatiga to‘xtalib, inson o‘zligini anglagan joyda mas’uliyat va fidoyilik namoyon bo‘lishini ta’kidladi. O‘zMU va Faylasuflar milliy jamiyatiga bu g‘oyaning falsafiy negizlarini asoslantirish vazifasi yuklatildi.",
-      "norm_title": "oz goyasining mazmuni va uning ahamiyati",
-      "topic_key": "oz-goyasi-prezident",
-      "stems": [
-        "mazmu",
-        "uning",
-        "oya",
-        "ahamiyat"
-      ],
-      "posted_at": 1796231687.4538047
-    },
-    {
-      "title": "Olmaliq shahar IIB boshlig'i kubogi uchun voleybol musobaqasi bo'lib o'tadi",
-      "summary": "3-dekabr kuni soat 14:00 da 17-maktabda voleybol bo'yicha Olmaliq shahar IIB boshlig'i kubogi musobaqasi o'tkaziladi. Barcha sport ixlosmandlari taklif etiladi.",
-      "norm_title": "olmaliq shahar iib boshligi kubogi uchun voleybol musobaqasi bolib otadi",
-      "topic_key": "iib-boshligi-kubogi-voleybol",
-      "stems": [
-        "boshlig",
-        "lib",
-        "iib",
-        "kubog",
-        "musoba",
-        "tad",
-        "voleybol"
-      ],
-      "posted_at": 1796231742.8928833
-    },
     {
       "title": "Yosh nikohlanuvchilar uchun o'quv mashg'uloti o'tkazildi",
       "summary": "Olmaliq shahar Oila va xotin-qizlar bo'limi tomonidan yosh nikohlanuvchilar uchun \"Baxtli oila sari\" mavzusida ma'naviy-ma'rifiy o'quv mashg'uloti tashkil etilib, faol ishtirokchilarga sertifikatlar topshirildi.",
@@ -3864,6 +3799,86 @@
         "sonl"
       ],
       "posted_at": 1797860366.777799
+    },
+    {
+      "title": "Toshkent viloyatida \"Prezident archasi\" bayram tomoshalari boshlandi",
+      "summary": "Viloyatning barcha shahar va tumanlarida bolajonlar uchun Yangi yilning \"Prezident archasi\" teatrlashtirilgan bayram tomoshalari start oldi.",
+      "norm_title": "toshkent viloyatida prezident archasi bayram tomoshalari boshlandi",
+      "topic_key": "prezident-archasi-bayram",
+      "stems": [
+        "tomosha",
+        "prezident",
+        "archa",
+        "bayram"
+      ],
+      "posted_at": 1797889817.1678803
+    },
+    {
+      "title": "Olmaliqda xavfsizlik bo'yicha brifing o'tkazildi",
+      "summary": "Olmaliq shahar FVB mas'ullari isitish mavsumida yong'in va is gazidan zaharlanishning oldini olish hamda Yangi yil bayramida xavfsizlik qoidalariga rioya qilish bo'yicha tavsiyalar berdi.",
+      "norm_title": "olmaliqda xavfsizlik boyicha brifing otkazildi",
+      "topic_key": "olmaliq-fvb-brifing-xavfsizlik",
+      "stems": [
+        "yicha",
+        "tkazil",
+        "xavfsiz",
+        "brifing"
+      ],
+      "posted_at": 1797889921.8592362
+    },
+    {
+      "title": "Prezident Rossiyaga tashrif buyuradi",
+      "summary": "Oʻzbekiston Prezidenti Shavkat Mirziyoyev Vladimir Putinning taklifiga binoan 21-22-dekabr kunlari amaliy tashrif bilan Sankt-Peterburg shahrida bo‘ladi.",
+      "norm_title": "prezident rossiyaga tashrif buyuradi",
+      "topic_key": "prezident-rossiya-tashrifi",
+      "stems": [
+        "rossiya",
+        "prezident",
+        "tashrif",
+        "buyur"
+      ],
+      "posted_at": 1797889933.925696
+    },
+    {
+      "title": "Toshkent viloyatida arzonlashtirilgan bayram yarmarkalari ochildi",
+      "summary": "Yangi yil bayrami munosabati bilan viloyatning barcha hududlarida qishloq xo'jaligi mahsulotlari 20-30 foiz arzon narxlarda sotiladigan savdo yarmarkalari yo'lga qo'yildi.",
+      "norm_title": "toshkent viloyatida arzonlashtirilgan bayram yarmarkalari ochildi",
+      "topic_key": "yangi-yil-yarmarkasi",
+      "stems": [
+        "arzonlash",
+        "yarmar",
+        "ochil",
+        "bayram"
+      ],
+      "posted_at": 1797889986.6030095
+    },
+    {
+      "title": "Oydin bozorida deputatlar nazorati o'tkazildi",
+      "summary": "Olmaliq shahridagi \"Oydin\" dehqon bozorida deputatlar va jamoatchilik vakillari yangi yil bayrami arafasida narxlar barqarorligi, mahsulotlar sifati hamda sanitariya holatini o'rganishdi.",
+      "norm_title": "oydin bozorida deputatlar nazorati otkazildi",
+      "topic_key": "oydin-bozor-deputat-nazorati",
+      "stems": [
+        "tkazil",
+        "deputat",
+        "nazorat",
+        "bozor",
+        "oydin"
+      ],
+      "posted_at": 1797890014.474766
+    },
+    {
+      "title": "Rajab oyining nafl ro'zalari boshlanmoqda",
+      "summary": "Ertadan, 22 dekabrdan boshlab Rajab oyining 3 kunlik nafl ro'zasini tutish tavsiya etiladi. Toshkent vaqti bo'yicha saharlik va iftorlik vaqtlari e'lon qilindi.",
+      "norm_title": "rajab oyining nafl rozalari boshlanmoqda",
+      "topic_key": "rajab-oyi-ro'za",
+      "stems": [
+        "oyi",
+        "rajab",
+        "zalar",
+        "boshlan",
+        "nafl"
+      ],
+      "posted_at": 1797890060.1190145
     }
   ]
 }
