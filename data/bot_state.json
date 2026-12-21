@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87513,
-    "ao_agmk": 51142,
-    "olmaliqshaharpressa": 14177,
-    "olmaliq": 44858
+    "olmaliqhayoti": 87515,
+    "ao_agmk": 51149,
+    "olmaliqshaharpressa": 14179,
+    "olmaliq": 44859
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -866,81 +866,16 @@
     "olmaliqshaharpressa:14177": 1797789501.3650289,
     "olmaliq:44857": 1797789529.7166116,
     "olmaliq:44858": 1797789537.1478899,
-    "olmaliqhayoti:87513": 1797812133.6656146
+    "olmaliqhayoti:87513": 1797812133.6656146,
+    "olmaliqhayoti:87514": 1797831924.7456279,
+    "olmaliqhayoti:87515": 1797831967.876642,
+    "ao_agmk:51148": 1797832001.4499419,
+    "ao_agmk:51149": 1797832038.7964916,
+    "olmaliqshaharpressa:14178": 1797832066.3660154,
+    "olmaliqshaharpressa:14179": 1797832075.3152504,
+    "olmaliq:44859": 1797832082.2789276
   },
   "posted_articles": [
-    {
-      "title": "Qalmoqqir konida temiryo'l infratuzilmasi yangilanmoqda",
-      "summary": "AGMKga qarashli 'Qalmoqqir' konida temiryo'l infratuzilmasini takomillashtirish và modernizatsiya qilish ishlari amalga oshirilmoqda.",
-      "norm_title": "qalmoqqir konida temiryol infratuzilmasi yangilanmoqda",
-      "topic_key": "qalmoqqir-kon-temir-yol",
-      "stems": [
-        "qalmoqqir",
-        "infratuzilma",
-        "kon",
-        "temiryo",
-        "yangilan"
-      ],
-      "posted_at": 1796162287.874841
-    },
-    {
-      "title": "Angrendagi oltin koni Nega Qizil olma deb nomlangan",
-      "summary": "Angren kon boshqarmasining 60 yilligi munosabati bilan hududdagi oltin konining 'Qizil olma' deb nomlanish tarixi haqida ma'lumot berildi.",
-      "norm_title": "angrendagi oltin koni nega qizil olma deb nomlangan",
-      "topic_key": "angren-qizil-olma-koni",
-      "stems": [
-        "nega",
-        "angren",
-        "qizil",
-        "olma",
-        "deb",
-        "oltin",
-        "nomlan",
-        "kon"
-      ],
-      "posted_at": 1796162294.104271
-    },
-    {
-      "title": "Yangi Toshkentga sarmoya kiritish istagidagi investorlar bilan muloqot o'tkazildi",
-      "summary": "Prezident Yangi Toshkent loyihasiga sarmoya kiritish niyatidagi yirik investorlar va xorijdagi vatandoshlar bilan muloqot qildi.",
-      "norm_title": "yangi toshkentga sarmoya kiritish istagidagi investorlar bilan muloqot otkazildi",
-      "topic_key": "yangi-toshkent-investorlar",
-      "stems": [
-        "investor",
-        "istag",
-        "tkazil",
-        "muloqot",
-        "sarmoya",
-        "kirit"
-      ],
-      "posted_at": 1796162374.4136684
-    },
-    {
-      "title": "Olmaliqda yong‘in xavfsizligi oyligi boshlandi",
-      "summary": "Respublika bo‘ylab yong‘inlar va is gazidan zaharlanishning oldini olishga qaratilgan profilaktik oylik boshlandi. Olmaliq shahar FVB fuqarolarni xavfsizlik qoidalariga qat'iy rioya qilishga chaqiradi.",
-      "norm_title": "olmaliqda yongin xavfsizligi oyligi boshlandi",
-      "topic_key": "yongin-xavfsizligi-oyligi",
-      "stems": [
-        "yong",
-        "oylig",
-        "xavfsiz"
-      ],
-      "posted_at": 1796162410.5089545
-    },
-    {
-      "title": "Yirik stadion qurilishi ko'zdan kechirildi",
-      "summary": "Davlat rahbari mamlakatimizdagi eng yirik stadion qurilish jarayonlari bilan tanishdi.",
-      "norm_title": "yirik stadion qurilishi kozdan kechirildi",
-      "topic_key": "yirik-stadion-qurilishi",
-      "stems": [
-        "yirik",
-        "stadion",
-        "qur",
-        "zdan",
-        "kechiril"
-      ],
-      "posted_at": 1796162452.3550348
-    },
     {
       "title": "Gaz hisoblagich batareyasi o'chishi qarzdorlikka sabab bo'lishi mumkin",
       "summary": "Gaz hisoblagichlarining batareyasi o'chishi ma'lumotlar almashinuvini to'xtatib, kutilmagan qarzdorliklar kelib chiqishiga olib kelmoqda. Mutaxassislar ma'lumotlarni mobil ilova orqali muntazam tekshirib borishni tavsiya qilmoqda.",
@@ -3848,6 +3783,80 @@
         "mehnat"
       ],
       "posted_at": 1797789529.7219448
+    },
+    {
+      "title": "Gaz hisoblagichni Telegram orqali blokdan chiqarish imkoniyati yaratildi",
+      "summary": "Hududgazta'minot qarzdorlik yopilgandan so'ng gaz hisoblagich klapanini Telegramdagi maxsus bot orqali onlayn ochish xizmatini ishga tushirdi.",
+      "norm_title": "gaz hisoblagichni telegram orqali blokdan chiqarish imkoniyati yaratildi",
+      "topic_key": "gaz-hisoblagich-telegram-bot",
+      "stems": [
+        "chiqar",
+        "yaratil",
+        "telegram",
+        "imkoniyat",
+        "blok",
+        "hisoblagich",
+        "gaz"
+      ],
+      "posted_at": 1797831924.7489028
+    },
+    {
+      "title": "OKMKning haftalik muhim yangiliklari dayjesti e'lon qilindi",
+      "summary": "Olmaliq kon-metallurgiya kombinatida o'tgan haftada ishlab chiqarish marralari muddatidan avval zabt etildi, 4-MBF qurilishi AQSH Oq uyi e'tirofiga sazovor bo'ldi va bir qator muhim tadbirlar o'tkazildi.",
+      "norm_title": "okmkning haftalik muhim yangiliklari dayjesti elon qilindi",
+      "topic_key": "okmk-haftalik-dayjest",
+      "stems": [
+        "lon",
+        "hafta",
+        "yang",
+        "dayjest",
+        "muhim",
+        "okmk"
+      ],
+      "posted_at": 1797832001.453298
+    },
+    {
+      "title": "OKMK polvonlari O‘zbekiston kubogini qo‘lga kiritishdi",
+      "summary": "Andijon viloyatida o‘tkazilgan belbog‘li kurash bo‘yicha O‘zbekiston kubogida OKMKlik Amirxon Amanbayev va Feruzbek Ismoilov o‘z vazn toifalarida 1-o‘rinni egallab, chempion bo‘lishdi.",
+      "norm_title": "okmk polvonlari ozbekiston kubogini qolga kiritishdi",
+      "topic_key": "okmk-kurash-ozbekiston-kubogi",
+      "stems": [
+        "kubog",
+        "zbekiston",
+        "kirit",
+        "lga",
+        "polvon",
+        "okmk"
+      ],
+      "posted_at": 1797832038.7999299
+    },
+    {
+      "title": "Is gazidan ehtiyot bo'ling",
+      "summary": "Is gazi hidsiz va rangsiz bo'lib, inson hayoti uchun o'ta xavflidir. Ehtiyotkorlik choralariga qat'iy rioya qiling.",
+      "norm_title": "is gazidan ehtiyot boling",
+      "topic_key": "is-gazi-ogohlantirish",
+      "stems": [
+        "ehtiyot",
+        "ling",
+        "gaz"
+      ],
+      "posted_at": 1797832066.3694406
+    },
+    {
+      "title": "ODTI talabalari xalqaro robototexnika musobaqasiga yo'llanma oldi",
+      "summary": "Olmaliq davlat texnika institutining \"ASTRYX\" jamoasi \"Tashkent Uçqun FIRST Regional 2026\" musobaqasida 2-o'rinni egallab, Qozog'istonda bo'lib o'tadigan xalqaro FTC bosqichida qatnashish huquqini qo'lga kiritdi.",
+      "norm_title": "odti talabalari xalqaro robototexnika musobaqasiga yollanma oldi",
+      "topic_key": "odti-robototexnika-yutuq",
+      "stems": [
+        "musoba",
+        "xalqaro",
+        "odt",
+        "talaba",
+        "old",
+        "llanma",
+        "robototex"
+      ],
+      "posted_at": 1797832075.3185906
     }
   ]
 }
