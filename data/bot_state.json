@@ -1,6 +1,6 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87544,
+    "olmaliqhayoti": 87545,
     "ao_agmk": 51170,
     "olmaliqshaharpressa": 14240,
     "olmaliq": 44885
@@ -904,24 +904,10 @@
     "olmaliq:44882": 1797890021.286361,
     "olmaliq:44883": 1797890029.8448217,
     "olmaliq:44884": 1797890056.2481906,
-    "olmaliq:44885": 1797890060.114518
+    "olmaliq:44885": 1797890060.114518,
+    "olmaliqhayoti:87545": 1797908052.6722844
   },
   "posted_articles": [
-    {
-      "title": "Yosh nikohlanuvchilar uchun o'quv mashg'uloti o'tkazildi",
-      "summary": "Olmaliq shahar Oila va xotin-qizlar bo'limi tomonidan yosh nikohlanuvchilar uchun \"Baxtli oila sari\" mavzusida ma'naviy-ma'rifiy o'quv mashg'uloti tashkil etilib, faol ishtirokchilarga sertifikatlar topshirildi.",
-      "norm_title": "yosh nikohlanuvchilar uchun oquv mashguloti otkazildi",
-      "topic_key": "yosh-nikohlanuvchilar-oqish",
-      "stems": [
-        "nikohlanuvch",
-        "tkazil",
-        "quv",
-        "mashg",
-        "yosh",
-        "ulot"
-      ],
-      "posted_at": 1796231821.7613928
-    },
     {
       "title": "Olmaliqda nogironligi bo'lgan shaxslar uchun bayram dasturxoni yozildi",
       "summary": "3-dekabr — Xalqaro nogironligi bo'lgan shaxslar kuni munosabati bilan Olmaliq shahridagi «Oltin igna» tikuv cehi rahbari tashabbusi bilan bayram dasturxoni tashkil etilib, esdalik sovg'alari tarqatildi.",
@@ -3879,6 +3865,21 @@
         "nafl"
       ],
       "posted_at": 1797890060.1190145
+    },
+    {
+      "title": "Mobil aloqada ortiqcha xarajatlarga chek qo'yilishi mumkin",
+      "summary": "Raqobat qo'mitasi mobil aloqa abonentlariga o'ziga kerakli internet va daqiqalarni mustaqil tanlash hamda faqat o'zi ehtiyoj sezgan xizmatlar uchun haq to'lash imkonini beruvchi yangi takliflarni tayyorlamoqda.",
+      "norm_title": "mobil aloqada ortiqcha xarajatlarga chek qoyilishi mumkin",
+      "topic_key": "raqobat-qomitasi-mobil-tariflar",
+      "stems": [
+        "chek",
+        "xarajat",
+        "ortiqcha",
+        "alo",
+        "mumkin",
+        "mobil"
+      ],
+      "posted_at": 1797908052.6763031
     }
   ]
 }
