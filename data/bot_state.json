@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87545,
-    "ao_agmk": 51170,
-    "olmaliqshaharpressa": 14240,
-    "olmaliq": 44885
+    "olmaliqhayoti": 87563,
+    "ao_agmk": 51210,
+    "olmaliqshaharpressa": 14277,
+    "olmaliq": 44903
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -905,101 +905,32 @@
     "olmaliq:44883": 1797890029.8448217,
     "olmaliq:44884": 1797890056.2481906,
     "olmaliq:44885": 1797890060.114518,
-    "olmaliqhayoti:87545": 1797908052.6722844
+    "olmaliqhayoti:87545": 1797908052.6722844,
+    "olmaliqhayoti:87546": 1797932429.436856,
+    "olmaliqhayoti:87547": 1797932469.8841462,
+    "olmaliqhayoti:87553": 1797932502.07472,
+    "olmaliqhayoti:87554": 1797932502.0846725,
+    "olmaliqhayoti:87555": 1797932536.0233324,
+    "olmaliqhayoti:87556": 1797932574.0348551,
+    "olmaliqhayoti:87561": 1797932574.0417242,
+    "olmaliqhayoti:87562": 1797932606.7097166,
+    "olmaliqhayoti:87563": 1797932639.1889362,
+    "ao_agmk:51191": 1797932642.0306396,
+    "ao_agmk:51194": 1797932667.5750184,
+    "ao_agmk:51203": 1797932680.128028,
+    "ao_agmk:51210": 1797932683.14029,
+    "olmaliqshaharpressa:14258": 1797932690.068688,
+    "olmaliqshaharpressa:14265": 1797932698.4054606,
+    "olmaliqshaharpressa:14266": 1797932709.8243406,
+    "olmaliqshaharpressa:14276": 1797932715.92059,
+    "olmaliqshaharpressa:14277": 1797932718.851435,
+    "olmaliq:44886": 1797932722.47035,
+    "olmaliq:44887": 1797932731.7361531,
+    "olmaliq:44893": 1797932743.3599799,
+    "olmaliq:44902": 1797932780.138727,
+    "olmaliq:44903": 1797932780.14708
   },
   "posted_articles": [
-    {
-      "title": "Olmaliqda nogironligi bo'lgan shaxslar uchun bayram dasturxoni yozildi",
-      "summary": "3-dekabr — Xalqaro nogironligi bo'lgan shaxslar kuni munosabati bilan Olmaliq shahridagi «Oltin igna» tikuv cehi rahbari tashabbusi bilan bayram dasturxoni tashkil etilib, esdalik sovg'alari tarqatildi.",
-      "norm_title": "olmaliqda nogironligi bolgan shaxslar uchun bayram dasturxoni yozildi",
-      "topic_key": "nogironlar-kuni-bayram-olmaliq",
-      "stems": [
-        "shaxs",
-        "nogiron",
-        "bayram",
-        "lgan",
-        "yozil",
-        "dasturxo"
-      ],
-      "posted_at": 1796323649.7040834
-    },
-    {
-      "title": "Tibbiyot birlashmasi boshlig'idan korrupsiya bo'yicha murojaat",
-      "summary": "Olmaliq shahar tibbiyot birlashmasi boshlig'i Laziz Xojinazarov aholini tibbiyot tizimidagi korrupsiya va ortiqcha to'lovlarga qarshi kurashishga chaqirib, huquqbuzarliklar uchun 1103 va 1203 ishonch telefonlariga murojaat qilishni so'radi.",
-      "norm_title": "tibbiyot birlashmasi boshligidan korrupsiya boyicha murojaat",
-      "topic_key": "tibbiyot-korrupsiya-murojaat",
-      "stems": [
-        "yicha",
-        "murojaat",
-        "idan",
-        "birlashma",
-        "boshlig",
-        "tibbiyot",
-        "korrupsiya"
-      ],
-      "posted_at": 1796323692.6997824
-    },
-    {
-      "title": "O‘zbekistonda 11 ta yangi orden va mukofotlar ta'sis etilmoqda",
-      "summary": "Oliy Majlis Qonunchilik palatasi mamlakatda 11 ta yangi orden, Prezident nishoni va “Millat oydini” faxriy unvonini ta'sis etishga oid qonunlarni qabul qildi.",
-      "norm_title": "ozbekistonda 11 ta yangi orden va mukofotlar tasis etilmoqda",
-      "topic_key": "yangi-davlat-mukofotlari",
-      "stems": [
-        "orden",
-        "zbekiston",
-        "etil",
-        "sis",
-        "mukofot"
-      ],
-      "posted_at": 1796323731.59499
-    },
-    {
-      "title": "Olmaliq shahridagi ob-havo, namoz vaqtlari va valyuta kurslari",
-      "summary": "Olmaliq shahrida 4-dekabr kuni kunduzi havo harorati +4°C, kechasi 0°C bo'lib, yog'ingarchilik ehtimoli 94% ni tashkil etadi. 1 AQSh dollari 12057.03 so'mga teng.",
-      "norm_title": "olmaliq shahridagi obhavo namoz vaqtlari va valyuta kurslari",
-      "topic_key": "olmaliq-ob-havo-namoz",
-      "stems": [
-        "vaqt",
-        "kurs",
-        "havo",
-        "valyuta",
-        "namoz",
-        "shahr"
-      ],
-      "posted_at": 1796323847.0949936
-    },
-    {
-      "title": "Chodak kon boshqarmasida ko‘chat ekish tadbirlari o‘tkazildi",
-      "summary": "“Yashil makon” loyihasi doirasida AGMK Chodak kon boshqarmasi hududida 1000 tupdan ortiq manzarali daraxt ko‘chatlari o‘tqazildi.",
-      "norm_title": "chodak kon boshqarmasida kochat ekish tadbirlari otkazildi",
-      "topic_key": "yashil-makon-chodak-kon",
-      "stems": [
-        "tkazil",
-        "boshqarma",
-        "chodak",
-        "ekish",
-        "tadbir",
-        "kon",
-        "chat"
-      ],
-      "posted_at": 1796323893.746857
-    },
-    {
-      "title": "OKMKda yangi kon texnikalarini ta'mirlash zavodi ishga tushirildi",
-      "summary": "\"Yoshlik I\" konini o'zlashtirish loyihasi doirasida og'ir texnikalarga xizmat ko'rsatishga mo'ljallangan zamonaviy ta'mirlash zavodi foydalanishga topshirildi.",
-      "norm_title": "okmkda yangi kon texnikalarini tamirlash zavodi ishga tushirildi",
-      "topic_key": "okmk-texnika-zavodi",
-      "stems": [
-        "okmk",
-        "zavo",
-        "ish",
-        "mirlash",
-        "tushiril",
-        "kon",
-        "tex"
-      ],
-      "posted_at": 1796323982.481459
-    },
     {
       "title": "5-dekabr — Butunjahon raqobat kuni va Raqobat qo‘mitasining 30 yilligi",
       "summary": "5-dekabr kuni Butunjahon raqobat kuni hamda O‘zbekiston Raqobatni rivojlantirish va iste’molchilar huquqlarini himoya qilish qo‘mitasi tashkil etilganining 30 yilligi nishonlanmoqda.",
@@ -3880,6 +3811,95 @@
         "mobil"
       ],
       "posted_at": 1797908052.6763031
+    },
+    {
+      "title": "Olmaliqda kuz-qish mavsumi uchun shahar shtabi tashkil etildi",
+      "summary": "Olmaliq shahrida kommunal muammolarni tezkor bartaraf etish maqsadida 24/7 ishlaydigan shahar shtabi va favqulodda bog'lanish telefon raqamlari e'lon qilindi.",
+      "norm_title": "olmaliqda kuzqish mavsumi uchun shahar shtabi tashkil etildi",
+      "topic_key": "olmaliq-kuz-qish-shtabi",
+      "stems": [
+        "tashkil",
+        "kuz",
+        "mavsum",
+        "shtab",
+        "qish"
+      ],
+      "posted_at": 1797932536.0270128
+    },
+    {
+      "title": "Qalmoqqir konida qishki mavsumda ishlar izchil davom etmoqda",
+      "summary": "Qalmoqqir konida noqulay ob-havo sharoitiga qaramay, ishlab chiqarish jarayonlari va xodimlar xavfsizligi to'liq ta'minlangan holda davom etmoqda.",
+      "norm_title": "qalmoqqir konida qishki mavsumda ishlar izchil davom etmoqda",
+      "topic_key": "qalmoqqir-kon-qishki-ishlar",
+      "stems": [
+        "qishk",
+        "kon",
+        "izchil",
+        "ish",
+        "qalmoqqir",
+        "etmoq",
+        "davom",
+        "mavsum"
+      ],
+      "posted_at": 1797932667.5786564
+    },
+    {
+      "title": "OKMKda yil sarhisobi: Yanvar-mart oylarining eng muhim voqealari",
+      "summary": "AGMK kanalining verifikatsiyadan o'tishi, Qalmoqqirda raqamlashtirish, sun'iy intellekt bo'limining tashkil etilishi va Prezident tashrifi bilan bog'liq muhim voqealar sarhisob qilindi.",
+      "norm_title": "okmkda yil sarhisobi yanvarmart oylarining eng muhim voqealari",
+      "topic_key": "okmk-yil-sarhisobi",
+      "stems": [
+        "sarhisob",
+        "mart",
+        "muhim",
+        "okmk",
+        "oylar",
+        "yanvar",
+        "eng",
+        "voqea"
+      ],
+      "posted_at": 1797932680.1327083
+    },
+    {
+      "title": "Olmaliqda ko'p qavatli uylar yo'laklari qordan tozalanmoqda",
+      "summary": "Boshqaruv servis kompaniyalari xodimlari tomonidan ko'p qavatli uylar atrofi qor va muzdan tozalanib, aholi uchun xavfsiz harakatlanish sharoiti yaratilmoqda.",
+      "norm_title": "olmaliqda kop qavatli uylar yolaklari qordan tozalanmoqda",
+      "topic_key": "qor-tozalash-ishlari",
+      "stems": [
+        "lak",
+        "qor",
+        "qavatl",
+        "tozalan",
+        "uylar"
+      ],
+      "posted_at": 1797932690.0725482
+    },
+    {
+      "title": "Olmaliqda gaz taqsimlash punktlari kuchaytirilgan tartibda ishlamoqda",
+      "summary": "Havo sovishi sababli gaz sarfi oshgani bois \"Olmaliqshahargaz\" xodimlari GTN larni tunu kun nazoratga oldi. Aholidan tabiiy gazni tejab ishlatish so'ralmoqda.",
+      "norm_title": "olmaliqda gaz taqsimlash punktlari kuchaytirilgan tartibda ishlamoqda",
+      "topic_key": "olmaliq-tabiiy-gaz-nazorati",
+      "stems": [
+        "kuchay",
+        "gaz",
+        "tartib",
+        "ishla",
+        "punkt",
+        "taqsimlash"
+      ],
+      "posted_at": 1797932709.8300676
+    },
+    {
+      "title": "Olmaliqda qor tozalash ishlari boshlandi",
+      "summary": "Shaharda qor yog'ishi munosabati bilan Obodonlashtirish boshqarmasi xodimlari tomonidan yo'llar va piyodalar yo'laklari qordan tozalanib, qum sepilmoqda.",
+      "norm_title": "olmaliqda qor tozalash ishlari boshlandi",
+      "topic_key": "olmaliq-qor-tozalash-ishlari",
+      "stems": [
+        "ish",
+        "qor",
+        "tozalash"
+      ],
+      "posted_at": 1797932731.7398937
     }
   ]
 }
