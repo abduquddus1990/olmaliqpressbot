@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87563,
-    "ao_agmk": 51210,
-    "olmaliqshaharpressa": 14277,
-    "olmaliq": 44903
+    "olmaliqhayoti": 87569,
+    "ao_agmk": 51214,
+    "olmaliqshaharpressa": 14313,
+    "olmaliq": 44910
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -928,130 +928,25 @@
     "olmaliq:44887": 1797932731.7361531,
     "olmaliq:44893": 1797932743.3599799,
     "olmaliq:44902": 1797932780.138727,
-    "olmaliq:44903": 1797932780.14708
+    "olmaliq:44903": 1797932780.14708,
+    "olmaliqhayoti:87564": 1797959689.2636578,
+    "olmaliqhayoti:87565": 1797959719.6284657,
+    "olmaliqhayoti:87566": 1797959760.0903115,
+    "olmaliqhayoti:87567": 1797959763.09905,
+    "olmaliqhayoti:87568": 1797959763.104589,
+    "olmaliqhayoti:87569": 1797959769.1771255,
+    "ao_agmk:51211": 1797959812.584912,
+    "ao_agmk:51214": 1797959843.2289252,
+    "olmaliqshaharpressa:14303": 1797959853.8603854,
+    "olmaliqshaharpressa:14304": 1797959860.8792539,
+    "olmaliqshaharpressa:14305": 1797959906.6992846,
+    "olmaliqshaharpressa:14313": 1797959926.3020198,
+    "olmaliq:44904": 1797959944.2478905,
+    "olmaliq:44905": 1797959948.0829732,
+    "olmaliq:44909": 1797959950.9982986,
+    "olmaliq:44910": 1797959966.6293533
   },
   "posted_articles": [
-    {
-      "title": "5-dekabr — Butunjahon raqobat kuni va Raqobat qo‘mitasining 30 yilligi",
-      "summary": "5-dekabr kuni Butunjahon raqobat kuni hamda O‘zbekiston Raqobatni rivojlantirish va iste’molchilar huquqlarini himoya qilish qo‘mitasi tashkil etilganining 30 yilligi nishonlanmoqda.",
-      "norm_title": "5dekabr  butunjahon raqobat kuni va raqobat qomitasining 30 yilligi",
-      "topic_key": "raqobat-kuni-30-yillik",
-      "stems": [
-        "butunjahon",
-        "dekabr",
-        "mita",
-        "raqobat"
-      ],
-      "posted_at": 1796324031.6458673
-    },
-    {
-      "title": "Olmaliq shahar IIB boshlig'i sayyor qabul o'tkazdi",
-      "summary": "3-dekabr kuni Abdulla Avloniy MFY binosida shahar IIB boshlig'i Sherzod Shermatov fuqarolar murojaatlarini tinglab, ularning yechimi yuzasidan ko'rsatmalar berdi.",
-      "norm_title": "olmaliq shahar iib boshligi sayyor qabul otkazdi",
-      "topic_key": "iib-boshligi-sayyor-qabul",
-      "stems": [
-        "qabul",
-        "boshlig",
-        "sayyor",
-        "iib",
-        "tkaz"
-      ],
-      "posted_at": 1796324076.7444541
-    },
-    {
-      "title": "AT va sun'iy intellekt bo'yicha ekspert guruhlari tuziladi",
-      "summary": "Vazirlik va hududlarda IT hamda sun'iy intellekt ekspert guruhlari tashkil etilib, ishlab chiqarish xarajatlarini 15-20 foizga kamaytirish va mutaxassislarni Silikon vodiysiga yuborish choralari ko'riladi.",
-      "norm_title": "at va suniy intellekt boyicha ekspert guruhlari tuziladi",
-      "topic_key": "suniy-intellekt-ekspertlar",
-      "stems": [
-        "yicha",
-        "intellekt",
-        "ekspert",
-        "tuz",
-        "sun",
-        "guruh"
-      ],
-      "posted_at": 1796324130.7585483
-    },
-    {
-      "title": "O‘zbekiston maktablarida sun’iy intellekt 1-sinfdan o‘rgatiladi",
-      "summary": "Kelgusi o‘quv yilidan maktab va texnikumlarda sun’iy intellekt bo‘yicha 4–8 soatlik darslar joriy etiladi. Milliy sertifikatga ega informatika o‘qituvchilariga 50 foiz ustama to‘lanadi.",
-      "norm_title": "ozbekiston maktablarida suniy intellekt 1sinfdan orgatiladi",
-      "topic_key": "suniy-intellekt-taelim",
-      "stems": [
-        "rgat",
-        "zbekiston",
-        "maktab",
-        "intellekt",
-        "sun",
-        "sinf"
-      ],
-      "posted_at": 1796377796.3083568
-    },
-    {
-      "title": "1 foizlik keshbek o‘rniga elektron lotereya joriy etilishi kutilmoqda",
-      "summary": "2027-yil 1-apreldan boshlab xarid cheklari uchun 1 foizli keshbek qaytarish o‘rniga qimmatbaho sovrinlar o‘ynaladigan elektron lotereya tizimiga o‘tish rejalashtirilmoqda.",
-      "norm_title": "1 foizlik keshbek orniga elektron lotereya joriy etilishi kutilmoqda",
-      "topic_key": "keshbek-elektron-lotereya",
-      "stems": [
-        "lotereya",
-        "kut",
-        "elektron",
-        "etil",
-        "foiz",
-        "rni",
-        "keshbek",
-        "joriy"
-      ],
-      "posted_at": 1796377811.8042436
-    },
-    {
-      "title": "Olmaliqda uy hayvonlarini ro'yxatdan o'tkazish va identifikatsiya qilish ishlari boshlandi",
-      "summary": "Yangi qonunga muvofiq, Oziq-ovqat mahsulotlari xavfsizligi Olmaliq shahar inspeksiyasi tomonidan chorva va uy hayvonlarini belgilangan muddatlarda majburiy ro'yxatga olish ishlari olib borilmoqda.",
-      "norm_title": "olmaliqda uy hayvonlarini royxatdan otkazish va identifikatsiya qilish ishlari boshlandi",
-      "topic_key": "hayvonlarni-identifikatsiya-qilish",
-      "stems": [
-        "yxat",
-        "ish",
-        "hayvon",
-        "identifikatsiya",
-        "tkaz"
-      ],
-      "posted_at": 1796377819.129823
-    },
-    {
-      "title": "Prezident IT sohasi investor va tadbirkorlari bilan uchrashuv o'tkazdi",
-      "summary": "Shavkat Mirziyoyev raqamli texnologiyalar sohasidagi investorlar hamda tadbirkorlar bilan muloqot qildi.",
-      "norm_title": "prezident it sohasi investor va tadbirkorlari bilan uchrashuv otkazdi",
-      "topic_key": "mirziyoyev-raqamli-texnologiyalar-uchrashuv",
-      "stems": [
-        "uchrashuv",
-        "prezident",
-        "tadbirkor",
-        "soha",
-        "investor",
-        "tkaz"
-      ],
-      "posted_at": 1796377833.1551855
-    },
-    {
-      "title": "Xondiza kon boshqarmasida korrupsiyaga qarshi davra suhbati bo'lib o'tdi",
-      "summary": "9-dekabr — Xalqaro korrupsiyaga qarshi kurashish kuni munosabati bilan \"Xondiza\" kon boshqarmasida ma'rifiy davra suhbati o'tkazildi.",
-      "norm_title": "xondiza kon boshqarmasida korrupsiyaga qarshi davra suhbati bolib otdi",
-      "topic_key": "xondiza-korrupsiyaga-qarshi-suhbat",
-      "stems": [
-        "qarsh",
-        "boshqarma",
-        "tdi",
-        "kon",
-        "korrupsiya",
-        "lib",
-        "suhbat",
-        "xondiza",
-        "davra"
-      ],
-      "posted_at": 1796377848.1044567
-    },
     {
       "title": "OKMK Avtomobil transporti boshqarmasidan navbatdagi zafar",
       "summary": "OKMK Avtomobil transporti boshqarmasi mehnat jamoasi belgilangan vazifalarni muddatidan oldin bajardi.",
@@ -3900,6 +3795,120 @@
         "tozalash"
       ],
       "posted_at": 1797932731.7398937
+    },
+    {
+      "title": "\"Oydin\" bozori ertaga o'z faoliyatini qayta boshlaydi",
+      "summary": "30-avgustdagi yirik yong'indan so'ng ta'mirlangan \"Oydin\" bozori 23-dekabr kuni rasman qayta ochiladi.",
+      "norm_title": "oydin bozori ertaga oz faoliyatini qayta boshlaydi",
+      "topic_key": "oydin-bozori-ochilishi",
+      "stems": [
+        "boshla",
+        "faoliyat",
+        "bozor",
+        "erta",
+        "oydin"
+      ],
+      "posted_at": 1797959719.6314235
+    },
+    {
+      "title": "Toshkent viloyatida elektr ta'minotidagi uzilishlar sabablari",
+      "summary": "Viloyatda elektr energiyasi iste'moli oshgani va tarmoqlar eskirgani qish mavsumida uzilishlarga sabab bo'lmoqda. Muammoni bartaraf etish uchun minglab kilometr tarmoqlar va yuzlab transformatorlar yangilanmoqda.",
+      "norm_title": "toshkent viloyatida elektr taminotidagi uzilishlar sabablari",
+      "topic_key": "elektr-taminoti-uzilishlar",
+      "stems": [
+        "minot",
+        "sabab",
+        "elektr",
+        "uzil"
+      ],
+      "posted_at": 1797959760.0932782
+    },
+    {
+      "title": "AGMKda xavfsizlik qoidalariga rioya etish muhokama qilindi",
+      "summary": "Markaziy ta'mirlash-mexanika zavodida AGMK tarkibiy bo'linmalarida mehnat muhofazasi, sanoat va yong'in xavfsizligini kuchaytirishga bag'ishlangan yig'ilish o'tkazildi.",
+      "norm_title": "agmkda xavfsizlik qoidalariga rioya etish muhokama qilindi",
+      "topic_key": "agmk-mehnat-xavfsizligi",
+      "stems": [
+        "etish",
+        "agmk",
+        "qoi",
+        "rioya",
+        "xavfsiz"
+      ],
+      "posted_at": 1797959812.5878825
+    },
+    {
+      "title": "Tog‘-kon va geologiya sohasidagi faol ayollar uchun TOP-30 loyihasi yo‘lga qo‘yildi",
+      "summary": "Tog‘-kon sanoati va geologiya vazirligi sohada mehnat qilayotgan 19 mingdan ortiq xotin-qizlar muvaffaqiyatini e'tirof etish va ommalashtirish maqsadida TOP-30 loyihasini e'lon qildi.",
+      "norm_title": "togkon va geologiya sohasidagi faol ayollar uchun top30 loyihasi yolga qoyildi",
+      "topic_key": "tog-kon-faol-ayollar",
+      "stems": [
+        "tog",
+        "kon",
+        "faol",
+        "lga",
+        "ayol",
+        "geologiya",
+        "soha",
+        "loyiha",
+        "top"
+      ],
+      "posted_at": 1797959843.2319102
+    },
+    {
+      "title": "Prezident MDH norasmiy sammitida qatnashdi",
+      "summary": "O'zbekiston Respublikasi Prezidenti Mustaqil Davlatlar Hamdo'stligining norasmiy sammitida ishtirok etdi.",
+      "norm_title": "prezident mdh norasmiy sammitida qatnashdi",
+      "topic_key": "prezident-mdh-sammiti",
+      "stems": [
+        "sammit",
+        "mdh",
+        "qatnash",
+        "prezident",
+        "norasmiy"
+      ],
+      "posted_at": 1797959853.8632932
+    },
+    {
+      "title": "O‘zbekistonda Butunjahon arab tili kuni nishonlandi",
+      "summary": "O‘zbekistondagi Islom sivilizatsiyasi markazida 18 dekabr — Butunjahon arab tili kuniga bag‘ishlangan tantanali tadbir bo‘lib o‘tdi. Unda arab tilining madaniy merosni o‘rganishdagi o‘rni muhokama qilinib, 2027-yilda Saudiya Arabistonida markaz taqdimotini o‘tkazish rejalashtirilgani ma’lum qilindi.",
+      "norm_title": "ozbekistonda butunjahon arab tili kuni nishonlandi",
+      "topic_key": "arab-tili-kuni-tadbir",
+      "stems": [
+        "arab",
+        "zbekiston",
+        "butunjahon",
+        "til",
+        "nishonlan"
+      ],
+      "posted_at": 1797959906.7022362
+    },
+    {
+      "title": "Olmaliqda suv tarmoqlaridagi nosozliklar bartaraf etilmoqda",
+      "summary": "Shahar suv ta'minoti korxonasi xodimlari Böston-8, A.Qodiriy, Metallurglar va Ulug'bek ko'chalarida aniqlangan avariya hamda nosozliklarni tezkorlik bilan bartaraf etdi.",
+      "norm_title": "olmaliqda suv tarmoqlaridagi nosozliklar bartaraf etilmoqda",
+      "topic_key": "suv-taminoti-tamirlash",
+      "stems": [
+        "tarmoq",
+        "bartaraf",
+        "nosoz",
+        "etil",
+        "suv"
+      ],
+      "posted_at": 1797959926.30501
+    },
+    {
+      "title": "Olmaliqda isitish tizimlari nazoratdan o'tkazilmoqda",
+      "summary": "Olmaliqda ko'p qavatli uylarning isitish tizimlari texnik holati o'rganilib, tarmoqdan noqonuniy suv to'kish holatlari bartaraf etilmoqda. Mutasaddilar aholini issiqlik energiyasidan oqilona foydalanishga chaqirmoqda.",
+      "norm_title": "olmaliqda isitish tizimlari nazoratdan otkazilmoqda",
+      "topic_key": "olmaliq-isitish-tizimi-reyd",
+      "stems": [
+        "isit",
+        "tkaz",
+        "nazorat",
+        "tizim"
+      ],
+      "posted_at": 1797959951.0012417
     }
   ]
 }
