@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87588,
+    "olmaliqhayoti": 87589,
     "ao_agmk": 51248,
-    "olmaliqshaharpressa": 14351,
-    "olmaliq": 44933
+    "olmaliqshaharpressa": 14352,
+    "olmaliq": 44939
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -988,7 +988,11 @@
     "olmaliqshaharpressa:14351": 1798041746.3867593,
     "olmaliq:44923": 1798041787.3844411,
     "olmaliq:44932": 1798041796.7943757,
-    "olmaliq:44933": 1798041800.6452787
+    "olmaliq:44933": 1798041800.6452787,
+    "olmaliqhayoti:87589": 1798059972.0201664,
+    "olmaliqshaharpressa:14352": 1798059976.5334044,
+    "olmaliq:44934": 1798059984.0751176,
+    "olmaliq:44939": 1798059984.0839555
   },
   "posted_articles": [
     {
