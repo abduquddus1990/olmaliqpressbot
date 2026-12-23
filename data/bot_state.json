@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87570,
-    "ao_agmk": 51214,
-    "olmaliqshaharpressa": 14313,
-    "olmaliq": 44910
+    "olmaliqhayoti": 87580,
+    "ao_agmk": 51232,
+    "olmaliqshaharpressa": 14342,
+    "olmaliq": 44922
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -945,74 +945,33 @@
     "olmaliq:44905": 1797959948.0829732,
     "olmaliq:44909": 1797959950.9982986,
     "olmaliq:44910": 1797959966.6293533,
-    "olmaliqhayoti:87570": 1797991200.1653168
+    "olmaliqhayoti:87570": 1797991200.1653168,
+    "olmaliqhayoti:87571": 1798014823.0417433,
+    "olmaliqhayoti:87572": 1798014827.5548801,
+    "olmaliqhayoti:87573": 1798014834.7035773,
+    "olmaliqhayoti:87577": 1798014858.804981,
+    "olmaliqhayoti:87578": 1798014865.9230719,
+    "olmaliqhayoti:87579": 1798014865.9313588,
+    "olmaliqhayoti:87580": 1798014873.6049485,
+    "ao_agmk:51215": 1798014915.8532186,
+    "ao_agmk:51225": 1798014929.130368,
+    "ao_agmk:51226": 1798014929.1387374,
+    "ao_agmk:51227": 1798014929.146632,
+    "ao_agmk:51228": 1798014931.9367647,
+    "ao_agmk:51232": 1798014942.1442182,
+    "olmaliqshaharpressa:14323": 1798014946.3454452,
+    "olmaliqshaharpressa:14324": 1798015011.769996,
+    "olmaliqshaharpressa:14325": 1798015016.0565405,
+    "olmaliqshaharpressa:14326": 1798015053.0907803,
+    "olmaliqshaharpressa:14332": 1798015063.325562,
+    "olmaliqshaharpressa:14341": 1798015083.4539268,
+    "olmaliqshaharpressa:14342": 1798015117.5025835,
+    "olmaliq:44911": 1798015127.0568495,
+    "olmaliq:44912": 1798015141.5621798,
+    "olmaliq:44921": 1798015152.3466823,
+    "olmaliq:44922": 1798015152.3550413
   },
   "posted_articles": [
-    {
-      "title": "OKMK Avtomobil transporti boshqarmasidan navbatdagi zafar",
-      "summary": "OKMK Avtomobil transporti boshqarmasi mehnat jamoasi belgilangan vazifalarni muddatidan oldin bajardi.",
-      "norm_title": "okmk avtomobil transporti boshqarmasidan navbatdagi zafar",
-      "topic_key": "okmk-avtotransport-zafar",
-      "stems": [
-        "transport",
-        "zafar",
-        "okmk",
-        "boshqarma",
-        "avtomobil",
-        "navbat"
-      ],
-      "posted_at": 1796377866.1843896
-    },
-    {
-      "title": "Butunjahon vatandoshlar qurultoyi ishtirokchilariga tabrik yo'llandi",
-      "summary": "Butunjahon vatandoshlar qurultoyining barcha ishtirokchilariga rasmiy tabriknoma yo'llandi.",
-      "norm_title": "butunjahon vatandoshlar qurultoyi ishtirokchilariga tabrik yollandi",
-      "topic_key": "vatandoshlar-qurultoyi-tabrik",
-      "stems": [
-        "qurultoy",
-        "vatandosh",
-        "butunjahon",
-        "tabrik",
-        "ishtirokch",
-        "llan"
-      ],
-      "posted_at": 1796377878.8328054
-    },
-    {
-      "title": "Olmaliqda “Zo'ravonlikka qarshi 16 kunlik” targ'ibot tadbiri o'tkazildi",
-      "summary": "Olmaliq shahridagi “Oltin” mahallasi va Texnika institutida xotin-qizlarga nisbatan zo'ravonlikning oldini olish hamda ularning huquqlarini himoya qilishga qaratilgan targ'ibot tadbiri bo'lib o'tdi.",
-      "norm_title": "olmaliqda zoravonlikka qarshi 16 kunlik targibot tadbiri otkazildi",
-      "topic_key": "zoravonlikka-qarshi-tadbirlar",
-      "stems": [
-        "tadbir",
-        "qarsh",
-        "ravon",
-        "tkazil",
-        "targ",
-        "ibot"
-      ],
-      "posted_at": 1796377953.3044145
-    },
-    {
-      "title": "Olmaliqda davlat tili nufuzini oshirish va lotin yozuvini keng joriy etish choralari ko'riladi",
-      "summary": "Olmaliq shahar hokimi maslahatchisi Shavkat Alimov Prezident uchrashuvida belgilangan davlat tili nufuzini oshirish, ish yuritishda lotin alifbosini keng qo'llash va raqamli makonda o'zbek tilini rivojlantirish vazifalarini ta'kidlab o'tdi.",
-      "norm_title": "olmaliqda davlat tili nufuzini oshirish va lotin yozuvini keng joriy etish choralari koriladi",
-      "topic_key": "davlat-tili-islohotlar",
-      "stems": [
-        "chora",
-        "etish",
-        "ril",
-        "til",
-        "yozuv",
-        "davlat",
-        "oshir",
-        "joriy",
-        "lotin",
-        "keng",
-        "nufuz"
-      ],
-      "posted_at": 1796377962.036071
-    },
     {
       "title": "Olmaliqda OAV va blogerlar uchun press-tur o'tkazilmoqda",
       "summary": "Olmaliq shahrida OAV vakillari va blogerlar ishtirokida shahardagi bunyodkorlik, obodonlashtirish ishlari hamda mahallalar faoliyati bilan tanishishga qaratilgan press-tur bo'lib o'tmoqda.",
@@ -3910,6 +3869,65 @@
         "tizim"
       ],
       "posted_at": 1797959951.0012417
+    },
+    {
+      "title": "Kamalak mahallasidagi transformator ko'zdan kechirildi",
+      "summary": "Olmaliq shahar hokimi Barhayot Meliyev ishtirokida \"Kamalak\" mahallasini elektr energiyasi bilan ta'minlovchi 242-sonli transformator punktida rejadab tashqari texnik ko'rik o'tkazildi.",
+      "norm_title": "kamalak mahallasidagi transformator kozdan kechirildi",
+      "topic_key": "kamalak-transformator-korik",
+      "stems": [
+        "kamalak",
+        "mahalla",
+        "kechiril",
+        "zdan",
+        "transformator"
+      ],
+      "posted_at": 1798014834.7197664
+    },
+    {
+      "title": "Bayramoldi chegirmalarda qoidabuzarliklar aniqlandi",
+      "summary": "Raqobat qo'mitasi yangi yil arafasida o'tkazilgan chegirmalarning 56 foizida qoidabuzarliklar aniqladi va iste'molchilar foydasiga 250 mln so'm qayta hisob-kitob qildi.",
+      "norm_title": "bayramoldi chegirmalarda qoidabuzarliklar aniqlandi",
+      "topic_key": "raqobat-qomitasi-chegirmalar",
+      "stems": [
+        "aniqlan",
+        "qoidabuzar",
+        "bayramol",
+        "chegirma"
+      ],
+      "posted_at": 1798014873.6092892
+    },
+    {
+      "title": "Toshkent viloyatida 136 nafar xotin-qizning kontrakt pullari to'lab beriladi",
+      "summary": "Viloyat hokimining farmoyishiga asosan, ehtiyojmand oilalar vakili bo'lgan 136 nafar talaba qizning oliy ta'lim uchun to'lov-kontrakt mablag'lari qoplab beriladi. Buning uchun mahalliy byudjetdan 1,37 milliard so'mdan ortiq mablag' ajratildi.",
+      "norm_title": "toshkent viloyatida 136 nafar xotinqizning kontrakt pullari tolab beriladi",
+      "topic_key": "xotin-qizlar-kontrakt-tollovi",
+      "stems": [
+        "kontrakt",
+        "lab",
+        "qiz",
+        "nafar",
+        "xotin",
+        "pul",
+        "ber",
+        "136"
+      ],
+      "posted_at": 1798015117.5070195
+    },
+    {
+      "title": "O'zbekistonda gripp va O'RVI bilan kasallanish holatlari ko'paydi",
+      "summary": "Mamlakatda kasallanish ko'rsatkichi oshgan bo'lsa-da, epidemik chegaradan 4,2 foiz past. Eng yuqori holatlar Toshkent shahri va bog'cha yoshidagi bolalar o'rtasida qayd etilmoqda.",
+      "norm_title": "ozbekistonda gripp va orvi bilan kasallanish holatlari kopaydi",
+      "topic_key": "gripp-orvi-kasallanish",
+      "stems": [
+        "rvi",
+        "holat",
+        "kasallan",
+        "pay",
+        "gripp",
+        "zbekiston"
+      ],
+      "posted_at": 1798015127.0612094
     }
   ]
 }
