@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87580,
-    "ao_agmk": 51232,
-    "olmaliqshaharpressa": 14342,
-    "olmaliq": 44922
+    "olmaliqhayoti": 87588,
+    "ao_agmk": 51248,
+    "olmaliqshaharpressa": 14351,
+    "olmaliq": 44933
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -969,80 +969,28 @@
     "olmaliq:44911": 1798015127.0568495,
     "olmaliq:44912": 1798015141.5621798,
     "olmaliq:44921": 1798015152.3466823,
-    "olmaliq:44922": 1798015152.3550413
+    "olmaliq:44922": 1798015152.3550413,
+    "olmaliqhayoti:87581": 1798041471.8006768,
+    "olmaliqhayoti:87582": 1798041564.7197006,
+    "olmaliqhayoti:87583": 1798041572.3453228,
+    "olmaliqhayoti:87584": 1798041594.1719666,
+    "olmaliqhayoti:87585": 1798041598.4310315,
+    "olmaliqhayoti:87588": 1798041604.821743,
+    "ao_agmk:51236": 1798041624.778735,
+    "ao_agmk:51237": 1798041666.162182,
+    "ao_agmk:51241": 1798041678.978539,
+    "ao_agmk:51247": 1798041686.8436787,
+    "ao_agmk:51248": 1798041686.848665,
+    "olmaliqshaharpressa:14343": 1798041722.7021263,
+    "olmaliqshaharpressa:14344": 1798041727.959675,
+    "olmaliqshaharpressa:14345": 1798041735.2438514,
+    "olmaliqshaharpressa:14350": 1798041743.08514,
+    "olmaliqshaharpressa:14351": 1798041746.3867593,
+    "olmaliq:44923": 1798041787.3844411,
+    "olmaliq:44932": 1798041796.7943757,
+    "olmaliq:44933": 1798041800.6452787
   },
   "posted_articles": [
-    {
-      "title": "Olmaliqda OAV va blogerlar uchun press-tur o'tkazilmoqda",
-      "summary": "Olmaliq shahrida OAV vakillari va blogerlar ishtirokida shahardagi bunyodkorlik, obodonlashtirish ishlari hamda mahallalar faoliyati bilan tanishishga qaratilgan press-tur bo'lib o'tmoqda.",
-      "norm_title": "olmaliqda oav va blogerlar uchun presstur otkazilmoqda",
-      "topic_key": "olmaliq-press-tur",
-      "stems": [
-        "oav",
-        "tur",
-        "bloger",
-        "press",
-        "tkaz"
-      ],
-      "posted_at": 1796377977.117788
-    },
-    {
-      "title": "Bugun — Xalqaro banklar kuni",
-      "summary": "4-dekabr kuni butun dunyoda Xalqaro banklar kuni nishonlanadi va ushbu soha xodimlarining mamlakat moliya tizimidagi o'rni e'tirof etiladi.",
-      "norm_title": "bugun  xalqaro banklar kuni",
-      "topic_key": "xalqaro-banklar-kuni",
-      "stems": [
-        "bank",
-        "xalqaro"
-      ],
-      "posted_at": 1796377991.7913747
-    },
-    {
-      "title": "Avtomobil egalariga ob-havo bo'yicha muhim tavsiya",
-      "summary": "Kutilayotgan sovuq ob-havo sababli avtomobil oynasini yuvish bakiga muzlamaydigan suyuqlik yoki spirt quyish tavsiya etiladi, aks holda bak yorilishi mumkin.",
-      "norm_title": "avtomobil egalariga obhavo boyicha muhim tavsiya",
-      "topic_key": "avto-bak-sovuk-tavsiya",
-      "stems": [
-        "yicha",
-        "avtomobil",
-        "havo",
-        "muhim",
-        "tavsiya",
-        "ega"
-      ],
-      "posted_at": 1796378112.8357334
-    },
-    {
-      "title": "Toshkent viloyatida metan shoxobchalari faoliyatiga vaqtincha cheklov kiritilishi mumkin",
-      "summary": "Havo sovushi munosabati bilan gaz birinchi navbatda aholi va ijtimoiy ob'ektlarga yo'naltiriladi hamda AGTKSHlar faoliyatiga cheklov kiritilishi mumkin. Shu sababli \"O'zbekneftgaz\" kunlik benzin hajmini 6 ming tonnagacha oshirdi.",
-      "norm_title": "toshkent viloyatida metan shoxobchalari faoliyatiga vaqtincha cheklov kiritilishi mumkin",
-      "topic_key": "metan-shoxobchalari-cheklov",
-      "stems": [
-        "faoliyat",
-        "mumkin",
-        "vaqtincha",
-        "kirit",
-        "cheklov",
-        "shoxobcha",
-        "metan"
-      ],
-      "posted_at": 1796408866.799797
-    },
-    {
-      "title": "Saida Mirziyoyeva bildirilgan ishonchni oqlashga va'da berdi",
-      "summary": "Saida Mirziyoyeva o'z Telegram kanalida xalq topshirgan ishonchni oqlash hamda insonlar hayotini yaxshilash asosiy mezon ekanini ta'kidladi.",
-      "norm_title": "saida mirziyoyeva bildirilgan ishonchni oqlashga vada berdi",
-      "topic_key": "saida-mirziyoyeva-bayonot",
-      "stems": [
-        "ishonch",
-        "mirziyoyeva",
-        "sai",
-        "bildir",
-        "oqlash",
-        "ber"
-      ],
-      "posted_at": 1796408876.0789046
-    },
     {
       "title": "AGMK zahmatkashlari ilk qorda ham o'z ishini davom ettirmoqda",
       "summary": "Olmaliqqa tushgan qishning ilk qori kombinatdagi texnologik jarayonlarni to'xtata olmadi. Sanoat qudratini yuksaltirayotgan ishchilar sovuqqa qaramay o'z vazifalarini bajarishda davom etmoqda.",
@@ -3928,6 +3876,79 @@
         "zbekiston"
       ],
       "posted_at": 1798015127.0612094
+    },
+    {
+      "title": "Olmaliqda ichimlik suvi va kanalizatsiya bo'yicha sayyor qabul o'tkaziladi",
+      "summary": "24-dekabr kuni soat 11:00 da 'Mustaqillik' MFY binosida 'Toshkent viloyati suv ta'minoti' AJ rahbariyati ijtimoiy-kommunal masalalar bo'yicha aholi uchun sayyor qabul o'tkazadi.",
+      "norm_title": "olmaliqda ichimlik suvi va kanalizatsiya boyicha sayyor qabul otkaziladi",
+      "topic_key": "olmaliq-suv-ta-minoti-sayyor-qabul",
+      "stems": [
+        "yicha",
+        "tkaz",
+        "kanalizatsiya",
+        "suv",
+        "ichim",
+        "qabul",
+        "sayyor"
+      ],
+      "posted_at": 1798041564.7224388
+    },
+    {
+      "title": "3-Mis boyitish fabrikasida Energetiklar kuni munosabati bilan tanlov o'tkazildi",
+      "summary": "Energetiklar kuni munosabati bilan o'tkazilgan 'Eng yaxshi energetik' kasb mahorati tanlovida 3-MBF elektromontyori Diyorbek Tursunsaidov 1-o'rinni egalladi.",
+      "norm_title": "3mis boyitish fabrikasida energetiklar kuni munosabati bilan tanlov otkazildi",
+      "topic_key": "3-mbf-energetiklar-tanlovi",
+      "stems": [
+        "fabr",
+        "energetik",
+        "tanlov",
+        "boyit",
+        "tkazil",
+        "mis",
+        "munosabat"
+      ],
+      "posted_at": 1798041624.78147
+    },
+    {
+      "title": "OKMKda eng yaxshi mehnat muhofazasi mutaxassisi aniqlandi",
+      "summary": "Kombinatda o‘tkazilgan tanlab olish bosqichlari yakuniga ko‘ra, 3-Mis boyitish fabrikasi muhandisi Jamshidbek Maxamadinov g‘olib deb topildi va pul mukofotlari bilan taqdirlandi.",
+      "norm_title": "okmkda eng yaxshi mehnat muhofazasi mutaxassisi aniqlandi",
+      "topic_key": "agmk-mehnat-muhofazasi-tanlov",
+      "stems": [
+        "mutaxas",
+        "eng",
+        "okmk",
+        "muhofaza",
+        "aniqlan",
+        "mehnat",
+        "yaxsh"
+      ],
+      "posted_at": 1798041678.9816494
+    },
+    {
+      "title": "Olmaliqda deputatlar banklar faoliyatini o'rganmoqda",
+      "summary": "Olmaliq shahar Kengashi deputatlari shahar filialidagi \"Ozsanoat-qurilish banki\" faoliyatini o'rganib, qonun ijrosi va mijozlarga xizmat ko'rsatish sifatini nazorat qilishdi.",
+      "norm_title": "olmaliqda deputatlar banklar faoliyatini organmoqda",
+      "topic_key": "olmaliq-banklar-nazorati",
+      "stems": [
+        "bank",
+        "rgan",
+        "deputat",
+        "faoliyat"
+      ],
+      "posted_at": 1798041735.2464702
+    },
+    {
+      "title": "Olmaliq shahri uchun namoz vaqtlari",
+      "summary": "24-dekabr, payshanba kuni Olmaliq shahri uchun kunlik namoz vaqtlari taqdim etildi.",
+      "norm_title": "olmaliq shahri uchun namoz vaqtlari",
+      "topic_key": "namoz-vaqtlari-olmaliq",
+      "stems": [
+        "namoz",
+        "shahr",
+        "vaqt"
+      ],
+      "posted_at": 1798041800.648125
     }
   ]
 }
