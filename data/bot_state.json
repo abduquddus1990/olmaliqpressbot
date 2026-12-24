@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87590,
-    "ao_agmk": 51248,
-    "olmaliqshaharpressa": 14352,
-    "olmaliq": 44939
+    "olmaliqhayoti": 87597,
+    "ao_agmk": 51267,
+    "olmaliqshaharpressa": 14356,
+    "olmaliq": 44960
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -993,97 +993,33 @@
     "olmaliqshaharpressa:14352": 1798059976.5334044,
     "olmaliq:44934": 1798059984.0751176,
     "olmaliq:44939": 1798059984.0839555,
-    "olmaliqhayoti:87590": 1798075327.2038825
+    "olmaliqhayoti:87590": 1798075327.2038825,
+    "olmaliqhayoti:87591": 1798097549.474792,
+    "olmaliqhayoti:87592": 1798097552.4836698,
+    "olmaliqhayoti:87593": 1798097552.4893641,
+    "olmaliqhayoti:87594": 1798097552.4947011,
+    "olmaliqhayoti:87595": 1798097588.7864208,
+    "olmaliqhayoti:87596": 1798097598.275746,
+    "olmaliqhayoti:87597": 1798097604.8415926,
+    "ao_agmk:51254": 1798097615.8709393,
+    "ao_agmk:51259": 1798097629.3677258,
+    "ao_agmk:51267": 1798097642.887855,
+    "olmaliqshaharpressa:14353": 1798097652.2979732,
+    "olmaliqshaharpressa:14354": 1798097687.4214382,
+    "olmaliqshaharpressa:14355": 1798097691.2893715,
+    "olmaliqshaharpressa:14356": 1798097726.0869982,
+    "olmaliq:44941": 1798097734.9535985,
+    "olmaliq:44942": 1798097742.0495274,
+    "olmaliq:44943": 1798097749.5646636,
+    "olmaliq:44945": 1798097749.5706456,
+    "olmaliq:44946": 1798097758.8774583,
+    "olmaliq:44948": 1798097806.0009131,
+    "olmaliq:44949": 1798097809.0097826,
+    "olmaliq:44950": 1798097843.1481972,
+    "olmaliq:44951": 1798097855.326849,
+    "olmaliq:44960": 1798097860.6757357
   },
   "posted_articles": [
-    {
-      "title": "AGMK zahmatkashlari ilk qorda ham o'z ishini davom ettirmoqda",
-      "summary": "Olmaliqqa tushgan qishning ilk qori kombinatdagi texnologik jarayonlarni to'xtata olmadi. Sanoat qudratini yuksaltirayotgan ishchilar sovuqqa qaramay o'z vazifalarini bajarishda davom etmoqda.",
-      "norm_title": "agmk zahmatkashlari ilk qorda ham oz ishini davom ettirmoqda",
-      "topic_key": "agmk-ilk-qor-ishchilar",
-      "stems": [
-        "ish",
-        "qor",
-        "ettir",
-        "ilk",
-        "davom",
-        "zahmatkash",
-        "agmk"
-      ],
-      "posted_at": 1796408909.7252543
-    },
-    {
-      "title": "Olmaliqdagi ta'lim muassasalariga planshet va havo sovutgichlar topshirildi",
-      "summary": "Shahar hokimligi tashabbusi bilan 14 ta bog'chaga 28 dona planshet hamda 3 ta maktabga havo sovutgichlar xarid qilib berildi.",
-      "norm_title": "olmaliqdagi talim muassasalariga planshet va havo sovutgichlar topshirildi",
-      "topic_key": "talim-moddiy-texnik-baza",
-      "stems": [
-        "topshiril",
-        "lim",
-        "planshet",
-        "muassasa",
-        "havo",
-        "sovutgich"
-      ],
-      "posted_at": 1796409000.7695205
-    },
-    {
-      "title": "O‘zLiDeP «Yangi O‘zbekiston» partiyasiga o‘zgardi",
-      "summary": "O‘tkazilgan II Kongress qaroriga ko‘ra, O‘zLiDeP o‘z nomini «Yangi O‘zbekiston» deb o‘zgartirdi. Yangi dastur turli kasb egalari va tadbirkorlar manfaatlarini ifoda etishga qaratilgan.",
-      "norm_title": "ozlidep yangi ozbekiston partiyasiga ozgardi",
-      "topic_key": "uzlidep-yangi-ozbekiston-partiyasi",
-      "stems": [
-        "zgar",
-        "zbekiston",
-        "partiya",
-        "zlidep"
-      ],
-      "posted_at": 1796409043.743746
-    },
-    {
-      "title": "Olmaliqda iissqlik ta'minoti tunda nazorat qilindi",
-      "summary": "Shahar hokimi o'rinbosari E. Abdurayimov tuni bilan ta'lim va tibbiyot muassasalaridagi isitish tizimlari hamda yaratilgan sharoitlarni o'rgandi.",
-      "norm_title": "olmaliqda iissqlik taminoti tunda nazorat qilindi",
-      "topic_key": "issiqlik-taminoti-nazorat",
-      "stems": [
-        "iissq",
-        "tun",
-        "minot",
-        "nazorat"
-      ],
-      "posted_at": 1796461328.7607863
-    },
-    {
-      "title": "10 yoshga to'lgan bolaning roziligi qaysi holatlarda talab etiladi?",
-      "summary": "Qonunchilikka ko'ra, 10 yoshga to'lgan bolaning ism-familiyasini o'zgartirish, uni farzandlikka olish hamda ota-onalik huquqini tiklash kabi masalalarda uning roziligi olinishi shart.",
-      "norm_title": "10 yoshga tolgan bolaning roziligi qaysi holatlarda talab etiladi",
-      "topic_key": "bola-roziligi-qonunchilik",
-      "stems": [
-        "talab",
-        "bola",
-        "holat",
-        "roz",
-        "yosh",
-        "qay",
-        "lgan"
-      ],
-      "posted_at": 1796461434.4435804
-    },
-    {
-      "title": "Olmaliqlik o'quvchi fan olimpiadasining viloyat bosqichida 1-o'rinni egalladi",
-      "summary": "Olmaliq shahridagi 16-maktabning 10-sinf o'quvchisi Samira Mustafayeva rus tili fanidan viloyat olimpiadasida 93.4 ball to'plab, faxrli 1-o'rinni qo'lga kiritdi.",
-      "norm_title": "olmaliqlik oquvchi fan olimpiadasining viloyat bosqichida 1orinni egalladi",
-      "topic_key": "olmaliq-maktab-olimpiada-galabasi",
-      "stems": [
-        "quvch",
-        "egall",
-        "rin",
-        "bosqich",
-        "olimpia",
-        "fan"
-      ],
-      "posted_at": 1796461515.7975528
-    },
     {
       "title": "Olmaliqda gʻijjak va maqom kechasi boʻlib oʻtadi",
       "summary": "4-dekabr kuni soat 18:00 da Olmaliq shahrida \"Gʻijjak sehri va maqom jozibasi\" nomli madaniy tadbir oʻtkaziladi.",
@@ -3954,6 +3890,86 @@
         "vaqt"
       ],
       "posted_at": 1798041800.648125
+    },
+    {
+      "title": "Suvsozlar mehnati e'tirof etildi",
+      "summary": "Olmaliq shahar \"Suv ta'minoti\" MChJ xodimlarining kundalik mashaqqatli mehnati va uning har bir xonadon uchun muhimligi tasvirlangan video e'lon qilindi.",
+      "norm_title": "suvsozlar mehnati etirof etildi",
+      "topic_key": "olmaliq-suv-taiminoti",
+      "stems": [
+        "mehnat",
+        "suvsoz",
+        "tirof"
+      ],
+      "posted_at": 1798097549.4777505
+    },
+    {
+      "title": "Prezident murojaati jonli efirda namoyish etiladi",
+      "summary": "Prezident Shavkat Mirziyoev 25 dekabr kuni Oliy Majlis va O'zbekiston xalqiga murojaatnoma yo'llaydi. Tadbir respublikaning 26 ta telekanalida, jumladan internet tarmoqlarida jonli efirga uzatiladi.",
+      "norm_title": "prezident murojaati jonli efirda namoyish etiladi",
+      "topic_key": "prezident-murojaati-25-dekabr",
+      "stems": [
+        "efir",
+        "prezident",
+        "jonl",
+        "murojaat",
+        "namoy"
+      ],
+      "posted_at": 1798097604.8446248
+    },
+    {
+      "title": "MISiS Olmaliq filialida AGMK uchun sinov jarayonlari boshlandi",
+      "summary": "MTTU MISiS Olmaliq filialining tog‘-kon yo‘nalishi talabalarini AGMKdagi bo‘sh ish o‘rinlariga qabul qilish uchun ochiq sinov jarayonlari o‘tkazilmoqda.",
+      "norm_title": "misis olmaliq filialida agmk uchun sinov jarayonlari boshlandi",
+      "topic_key": "misis-olmaliq-agmk-imtihon",
+      "stems": [
+        "agmk",
+        "misis",
+        "filial",
+        "jarayon",
+        "sinov"
+      ],
+      "posted_at": 1798097629.371184
+    },
+    {
+      "title": "Energetika vaziriga yangi o'rinbosar tayinlandi",
+      "summary": "Prezident qaroriga muvofiq, Alisher Artikmuratovich Zahidov energetika vazirining iqtisodiyot va finaslar masalalari bo'yicha o'rinbosari lavozimiga tayinlandi.",
+      "norm_title": "energetika vaziriga yangi orinbosar tayinlandi",
+      "topic_key": "energetika-vaziri-orinbosari",
+      "stems": [
+        "vazir",
+        "rinbosar",
+        "energet",
+        "tayinlan"
+      ],
+      "posted_at": 1798097734.9566646
+    },
+    {
+      "title": "Olmaliqda avtobuslar harakatini xarita orqali kuzatish mumkin",
+      "summary": "Endilikda Olmaliq shahrida ham Yandex Maps va Yandex Go ilovalari yordamida jamoat transportlarining qayerda ekanligi va bekatga kelish vaqtini onlayn kuzatish imkoniyati yaratildi.",
+      "norm_title": "olmaliqda avtobuslar harakatini xarita orqali kuzatish mumkin",
+      "topic_key": "olmaliq-avtobus-yandex-maps",
+      "stems": [
+        "avtobus",
+        "harakat",
+        "kuzat",
+        "xarita",
+        "mumkin"
+      ],
+      "posted_at": 1798097758.8804712
+    },
+    {
+      "title": "27-dekabrdan havo ilishi kutilmoqda",
+      "summary": "26-dekabrgacha sovuq ob-havo saqlanib qoladi, 27-dekabrdan boshlab esa havo asta-sekin iliqlashishi kutilmoqda.",
+      "norm_title": "27dekabrdan havo ilishi kutilmoqda",
+      "topic_key": "ob-havo-ishishi",
+      "stems": [
+        "dekabr",
+        "kut",
+        "ilish",
+        "havo"
+      ],
+      "posted_at": 1798097806.004008
     }
   ]
 }
