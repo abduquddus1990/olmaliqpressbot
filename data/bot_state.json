@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87599,
+    "olmaliqhayoti": 87610,
     "ao_agmk": 51301,
-    "olmaliqshaharpressa": 14371,
-    "olmaliq": 44973
+    "olmaliqshaharpressa": 14381,
+    "olmaliq": 44976
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -1031,24 +1031,15 @@
     "olmaliq:44961": 1798125004.9320521,
     "olmaliq:44962": 1798125028.9537451,
     "olmaliq:44972": 1798125028.9594755,
-    "olmaliq:44973": 1798125049.5122108
+    "olmaliq:44973": 1798125049.5122108,
+    "olmaliqhayoti:87600": 1798144436.7743702,
+    "olmaliqhayoti:87610": 1798144448.596509,
+    "olmaliqshaharpressa:14381": 1798144470.9990215,
+    "olmaliq:44974": 1798144486.890099,
+    "olmaliq:44975": 1798144517.5309815,
+    "olmaliq:44976": 1798144532.6453655
   },
   "posted_articles": [
-    {
-      "title": "Toshkent viloyatidagi 100 dan ortiq korxonaga filtrlar o'rnatildi",
-      "summary": "Toshkent viloyati hokimi Zoyir Mirzayev o'tgan yili hududdagi ekologik vaziyatni yaxshilash maqsadida yuzdan ziyod korxonaga chang va gaz tutuvchi filtrlar o'rnatilganini ta'kidladi.",
-      "norm_title": "toshkent viloyatidagi 100 dan ortiq korxonaga filtrlar ornatildi",
-      "topic_key": "ekologiya-korxona-filtrlar",
-      "stems": [
-        "100",
-        "ortiq",
-        "korxona",
-        "rnatil",
-        "filtr",
-        "dan"
-      ],
-      "posted_at": 1796563892.7362583
-    },
     {
       "title": "Olmaliqda IIB boshlig‘i kubogi g‘oliblari aniqlandi",
       "summary": "Olmaliq shahrida yoshlar o‘rtasida o‘tkazilgan voleybol musobaqasida 17-maktab jamoasi 1-o‘rinni egalladi. 2-o‘rin 16-maktabga, 3-o‘rin 1-texnikumga nasib etdi.",
@@ -3989,6 +3980,20 @@
         "fuqaro"
       ],
       "posted_at": 1798124963.186584
+    },
+    {
+      "title": "Saida Mirziyoyeva Umra ziyoratini amalga oshirmoqda",
+      "summary": "Prezident Administratsiyasi vakili Saida Mirziyoyeva Saudiya Arabistonida Umra ziyoratini bajarib, O'zbekiston tinchligi va farovonligini so'rab duo qildi.",
+      "norm_title": "saida mirziyoyeva umra ziyoratini amalga oshirmoqda",
+      "topic_key": "saida-mirziyoyeva-umra-ziyorati",
+      "stems": [
+        "umra",
+        "sai",
+        "oshir",
+        "mirziyoyeva",
+        "ziyorat"
+      ],
+      "posted_at": 1798144436.779455
     }
   ]
 }
