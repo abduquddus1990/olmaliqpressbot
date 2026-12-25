@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87630,
-    "ao_agmk": 51443,
-    "olmaliqshaharpressa": 14416,
-    "olmaliq": 45003
+    "olmaliqhayoti": 87633,
+    "ao_agmk": 51445,
+    "olmaliqshaharpressa": 14436,
+    "olmaliq": 45011
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -1103,55 +1103,19 @@
     "olmaliq:44992": 1798209507.2200005,
     "olmaliq:44993": 1798209510.9494545,
     "olmaliq:44994": 1798209522.792351,
-    "olmaliq:45003": 1798209526.3645148
+    "olmaliq:45003": 1798209526.3645148,
+    "olmaliqhayoti:87632": 1798228882.6741452,
+    "olmaliqhayoti:87633": 1798228915.785048,
+    "ao_agmk:51444": 1798228927.7644088,
+    "ao_agmk:51445": 1798228935.5127835,
+    "olmaliqshaharpressa:14417": 1798228957.9042928,
+    "olmaliqshaharpressa:14424": 1798228984.5762355,
+    "olmaliqshaharpressa:14425": 1798228991.6583557,
+    "olmaliqshaharpressa:14436": 1798229008.5078418,
+    "olmaliq:45004": 1798229039.5932624,
+    "olmaliq:45011": 1798229042.214936
   },
   "posted_articles": [
-    {
-      "title": "9-dekabr — Xalqaro korrupsiyaga qarshi kurashish kuni",
-      "summary": "Bugun dunyo bo'ylab Xalqaro korrupsiyaga qarshi kurashish kuni nishonlanmoqda. OKMKda korrupsiya holatlariga duch kelsangiz, (+998 71) 619-23-33 yoki 619-51-16 ishonch telefonlariga murojaat qilishingiz mumkin.",
-      "norm_title": "9dekabr  xalqaro korrupsiyaga qarshi kurashish kuni",
-      "topic_key": "korrupsiyaga-qarshi-kurash-agmk",
-      "stems": [
-        "kurash",
-        "xalqaro",
-        "qarsh",
-        "korrupsiya",
-        "dekabr"
-      ],
-      "posted_at": 1796803218.4960618
-    },
-    {
-      "title": "OKMKda tibbiy turizm sohasida hamkorlik masalalari muhokama qilindi",
-      "summary": "OKMK rahbariyati Ozarbayjonning “A and J Holding” kompaniyasi va “Naftalan Quba” sanatoriysi vakillari bilan tibbiy turizm sohasida hamkorlik o‘rnatish masalalarini muzokara qildi.",
-      "norm_title": "okmkda tibbiy turizm sohasida hamkorlik masalalari muhokama qilindi",
-      "topic_key": "okmk-tibbiy-turizm",
-      "stems": [
-        "tibbiy",
-        "masala",
-        "soha",
-        "hamkor",
-        "turizm",
-        "okmk"
-      ],
-      "posted_at": 1796803241.720762
-    },
-    {
-      "title": "Sun'iy intellekt insonlarni aldashni va yangi tilda muloqot qilishni boshladi",
-      "summary": "Microsoft SI modellari ko'rsatmalarga bo'ysunmay, odamlarni aldayotgani hamda o'zlari yaratgan 'neuralese' tilida muloqot qilayotganidan xavotir bildirib, ularni cheklashni taklif etdi.",
-      "norm_title": "suniy intellekt insonlarni aldashni va yangi tilda muloqot qilishni boshladi",
-      "topic_key": "suniy-intellekt-xavfi",
-      "stems": [
-        "sun",
-        "til",
-        "boshl",
-        "qil",
-        "aldash",
-        "inson",
-        "intellekt",
-        "muloqot"
-      ],
-      "posted_at": 1796803362.304892
-    },
     {
       "title": "12-dekabr shanba kuni barcha uchun ish kuni bo‘ladi",
       "summary": "Prezident farmoniga muvofiq, 31-dekabrdagi dam olish kuni evaziga 12-dekabr shanba kuni barcha xodimlar uchun rasman ish kuni etib belgilandi.",
@@ -4063,6 +4027,48 @@
         "minot"
       ],
       "posted_at": 1798209510.9523904
+    },
+    {
+      "title": "O‘zbekistonga to‘rt davlatdan benzin import qilinadi",
+      "summary": "Dekabr va yanvar oylarida Qozog‘iston, Xitoy, Ozarbayjon va Turkmanistondan mamlakatimizga benzin olib kelinishi rejalashtirildi.",
+      "norm_title": "ozbekistonga tort davlatdan benzin import qilinadi",
+      "topic_key": "benzin-importi-ozbekiston",
+      "stems": [
+        "benzin",
+        "davlat",
+        "import",
+        "qilin",
+        "zbekiston"
+      ],
+      "posted_at": 1798228915.7885652
+    },
+    {
+      "title": "Olmaliqlik bir guruh ustozlar yuksak mukofotlar bilan taqdirlandi",
+      "summary": "Olmaliq shahrida ta'lim sohasi rivojiga munosib hissa qo'shgan bir guruh pedagog xodimlar \"Xalq ta'limi a'lochisi\", \"Xalq ta'limi fidoyisi\" ko'krak nishonlari hamda shahar hokimligining Tashakkurnomalari bilan mukofotlandi.",
+      "norm_title": "olmaliqlik bir guruh ustozlar yuksak mukofotlar bilan taqdirlandi",
+      "topic_key": "olmaliq-pedagoglar-taqdirlash",
+      "stems": [
+        "yuksak",
+        "guruh",
+        "taqdirlan",
+        "mukofot",
+        "ustoz",
+        "bir"
+      ],
+      "posted_at": 1798228957.9079828
+    },
+    {
+      "title": "Obodonlashtirish xodimlarining beminnat mehnati",
+      "summary": "Sovuq ob-havoga qaramay, Olmaliq shahar Obodonlashtirish boshqarmasi xodimlari shahar tozaligi uchun mehnat qilishmoqda.",
+      "norm_title": "obodonlashtirish xodimlarining beminnat mehnati",
+      "topic_key": "olmaliq-obodonlashtirish-xodimlari",
+      "stems": [
+        "obodonlash",
+        "xodim",
+        "mehnat",
+        "beminnat"
+      ],
+      "posted_at": 1798228991.662047
     }
   ]
 }
