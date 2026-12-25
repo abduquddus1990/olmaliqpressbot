@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87610,
-    "ao_agmk": 51301,
+    "olmaliqhayoti": 87618,
+    "ao_agmk": 51327,
     "olmaliqshaharpressa": 14381,
-    "olmaliq": 44976
+    "olmaliq": 44990
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -1037,63 +1037,30 @@
     "olmaliqshaharpressa:14381": 1798144470.9990215,
     "olmaliq:44974": 1798144486.890099,
     "olmaliq:44975": 1798144517.5309815,
-    "olmaliq:44976": 1798144532.6453655
+    "olmaliq:44976": 1798144532.6453655,
+    "olmaliqhayoti:87611": 1798181808.2947733,
+    "olmaliqhayoti:87612": 1798181829.4106233,
+    "olmaliqhayoti:87613": 1798181832.937294,
+    "olmaliqhayoti:87614": 1798181881.8018608,
+    "olmaliqhayoti:87615": 1798181918.9421768,
+    "olmaliqhayoti:87617": 1798181918.94722,
+    "olmaliqhayoti:87618": 1798181918.9519053,
+    "ao_agmk:51302": 1798181930.1118438,
+    "ao_agmk:51310": 1798181940.787164,
+    "ao_agmk:51320": 1798181940.7920394,
+    "ao_agmk:51321": 1798181976.6416242,
+    "ao_agmk:51322": 1798181976.6503143,
+    "ao_agmk:51325": 1798181979.3089893,
+    "ao_agmk:51326": 1798181982.821663,
+    "ao_agmk:51327": 1798181991.3369346,
+    "olmaliq:44977": 1798182021.6315978,
+    "olmaliq:44978": 1798182025.1759484,
+    "olmaliq:44979": 1798182031.002293,
+    "olmaliq:44980": 1798182066.8850212,
+    "olmaliq:44981": 1798182076.6025255,
+    "olmaliq:44990": 1798182083.6877992
   },
   "posted_articles": [
-    {
-      "title": "Olmaliqda IIB boshlig‘i kubogi g‘oliblari aniqlandi",
-      "summary": "Olmaliq shahrida yoshlar o‘rtasida o‘tkazilgan voleybol musobaqasida 17-maktab jamoasi 1-o‘rinni egalladi. 2-o‘rin 16-maktabga, 3-o‘rin 1-texnikumga nasib etdi.",
-      "norm_title": "olmaliqda iib boshligi kubogi goliblari aniqlandi",
-      "topic_key": "iib-boshligi-kubogi-voleybol",
-      "stems": [
-        "olib",
-        "boshlig",
-        "aniqlan",
-        "iib",
-        "kubog"
-      ],
-      "posted_at": 1796563970.3055835
-    },
-    {
-      "title": "Olmaliqda jamoat transportida muammolar kuzatilmoqda",
-      "summary": "Sovuq tushishi bilan shahardagi Damas yo'nalishli taksilari kamaydi, avtobuslar esa yo'lovchilar bilan haddan tashqari gavjum bo'lib qoldi.",
-      "norm_title": "olmaliqda jamoat transportida muammolar kuzatilmoqda",
-      "topic_key": "olmaliq-jamoat-transporti",
-      "stems": [
-        "muammo",
-        "kuzat",
-        "transport",
-        "jamoat"
-      ],
-      "posted_at": 1796592402.2816758
-    },
-    {
-      "title": "Olmaliq shahri uchun ob-havo va namoz vaqtlari",
-      "summary": "7-dekabr kuni Olmaliqda kunduzi +4 daraja, kechasi 0 daraja bo'lib, yog'ingarchilik ehtimoli 15 foizni tashkil etadi.",
-      "norm_title": "olmaliq shahri uchun obhavo va namoz vaqtlari",
-      "topic_key": "olmaliq-ob-havo-namoz",
-      "stems": [
-        "havo",
-        "shahr",
-        "namoz",
-        "vaqt"
-      ],
-      "posted_at": 1796592414.6593823
-    },
-    {
-      "title": "Dilfuza Ahmedova ko'krak nishoni bilan taqdirlandi",
-      "summary": "O'zbekiston Qizil Yarim oy jamiyati Olmaliq shahar bo'limi rahbari Dilfuza Ahmedova \"Fuqarolik jamiyatini rivojlantirishga qo'shgan hissasi uchun\" ko'krak nishoni bilan taqdirlandi.",
-      "norm_title": "dilfuza ahmedova kokrak nishoni bilan taqdirlandi",
-      "topic_key": "dilfuza-ahmedova-mukofot",
-      "stems": [
-        "ahmedova",
-        "nisho",
-        "taqdirlan",
-        "krak",
-        "dilfuza"
-      ],
-      "posted_at": 1796592458.902963
-    },
     {
       "title": "OAV faoliyatida cenzuraga yo'l qo'yilmaydi",
       "summary": "O'zbekiston Respublikasi Konstitutsiyasining 82-moddasiga ko'ra, cenzuraga yo'l qo'yilmaydi hamda ommaviy axborot vositalari faoliyatiga aralashish qonuniy javobgarlikka sabab bo'ladi.",
@@ -3994,6 +3961,67 @@
         "ziyorat"
       ],
       "posted_at": 1798144436.779455
+    },
+    {
+      "title": "Prezident Shavkat Mirziyoyevning Murojaatnomasidan muhoza",
+      "summary": "Prezident Shavkat Mirziyoyev Murojaatnomada asosiy maqsad aholini doimiy daromad manbai bilan ta'minlash va ularning farovon yashashiga erishish ekanini ta'kidladi.",
+      "norm_title": "prezident shavkat mirziyoyevning murojaatnomasidan muhoza",
+      "topic_key": "prezident-murojaatnomasi-aholi-daromadi",
+      "stems": [
+        "shavkat",
+        "muhoza",
+        "mirziyoyev",
+        "murojaatnoma",
+        "prezident"
+      ],
+      "posted_at": 1798181881.8057132
+    },
+    {
+      "title": "OKMKda ijtimoiy himoyaga muhtoj oilalar uchun bayram tadbiri o'tkazildi",
+      "summary": "Kombinat rahbariyati tashabbusi bilan og'ir hayotiy vaziyatga tushgan 100 nafar ishchi-xodim va ularning oila a'zolariga Yangi yil sovg'alari topshirildi.",
+      "norm_title": "okmkda ijtimoiy himoyaga muhtoj oilalar uchun bayram tadbiri otkazildi",
+      "topic_key": "okmk-yangi-yil-tadbir",
+      "stems": [
+        "muhtoj",
+        "tadbir",
+        "oila",
+        "okmk",
+        "tkazil",
+        "bayram",
+        "himoya",
+        "ijtimoiy"
+      ],
+      "posted_at": 1798181930.1144934
+    },
+    {
+      "title": "Yangi Toshkentda Javohir Sindarov nomidagi shaxmat maktabi barpo etiladi",
+      "summary": "Prezident tashabbusi bilan Yangi Toshkentda dunyoda tengi yo'q Javohir Sindarov nomidagi maxsus shaxmat maktabi quriladi va iqtidorli bolalar saralab olinadi.",
+      "norm_title": "yangi toshkentda javohir sindarov nomidagi shaxmat maktabi barpo etiladi",
+      "topic_key": "javohir-sindarov-shaxmat-maktabi",
+      "stems": [
+        "shaxmat",
+        "sindarov",
+        "barpo",
+        "maktab",
+        "javohir",
+        "nom"
+      ],
+      "posted_at": 1798181982.8242185
+    },
+    {
+      "title": "Prezident bobolar tarbiyasining ahamiyati haqida fikr bildirdi",
+      "summary": "Davlat rahbari oilada bobo-buvilar beradigan tarbiya va ibrat Vatan kelajagi uchun muhimligini ta'kidlab, shaxmatchi Javohir Sindarovning bobosiga minnatdorlik bildirdi.",
+      "norm_title": "prezident bobolar tarbiyasining ahamiyati haqida fikr bildirdi",
+      "topic_key": "prezident-bobo-tarbiyasi",
+      "stems": [
+        "fikr",
+        "bildir",
+        "ahamiyat",
+        "bobo",
+        "prezident",
+        "tarbiya"
+      ],
+      "posted_at": 1798181991.339484
     }
   ]
 }
