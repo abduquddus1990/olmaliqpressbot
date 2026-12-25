@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87618,
-    "ao_agmk": 51327,
-    "olmaliqshaharpressa": 14381,
-    "olmaliq": 44990
+    "olmaliqhayoti": 87630,
+    "ao_agmk": 51443,
+    "olmaliqshaharpressa": 14416,
+    "olmaliq": 45003
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -1058,340 +1058,54 @@
     "olmaliq:44979": 1798182031.002293,
     "olmaliq:44980": 1798182066.8850212,
     "olmaliq:44981": 1798182076.6025255,
-    "olmaliq:44990": 1798182083.6877992
+    "olmaliq:44990": 1798182083.6877992,
+    "olmaliqhayoti:87619": 1798208957.1536407,
+    "olmaliqhayoti:87620": 1798208974.3872287,
+    "olmaliqhayoti:87621": 1798208991.6169336,
+    "olmaliqhayoti:87622": 1798208997.7582228,
+    "olmaliqhayoti:87623": 1798209008.4445562,
+    "olmaliqhayoti:87624": 1798209028.8343902,
+    "olmaliqhayoti:87625": 1798209031.845249,
+    "olmaliqhayoti:87626": 1798209047.155654,
+    "olmaliqhayoti:87627": 1798209047.1610413,
+    "olmaliqhayoti:87628": 1798209058.919308,
+    "olmaliqhayoti:87629": 1798209075.627739,
+    "olmaliqhayoti:87630": 1798209094.6846218,
+    "ao_agmk:51424": 1798209108.1697438,
+    "ao_agmk:51425": 1798209124.9209085,
+    "ao_agmk:51426": 1798209161.54335,
+    "ao_agmk:51427": 1798209198.0919194,
+    "ao_agmk:51428": 1798209223.7096756,
+    "ao_agmk:51429": 1798209254.3300035,
+    "ao_agmk:51433": 1798209264.122561,
+    "ao_agmk:51443": 1798209289.304922,
+    "olmaliqshaharpressa:14396": 1798209308.1473641,
+    "olmaliqshaharpressa:14397": 1798209308.1535974,
+    "olmaliqshaharpressa:14398": 1798209318.535939,
+    "olmaliqshaharpressa:14399": 1798209349.8002305,
+    "olmaliqshaharpressa:14400": 1798209367.8304722,
+    "olmaliqshaharpressa:14401": 1798209379.722918,
+    "olmaliqshaharpressa:14402": 1798209386.8761039,
+    "olmaliqshaharpressa:14403": 1798209389.5145879,
+    "olmaliqshaharpressa:14404": 1798209392.8246853,
+    "olmaliqshaharpressa:14405": 1798209398.4572332,
+    "olmaliqshaharpressa:14406": 1798209403.718833,
+    "olmaliqshaharpressa:14407": 1798209421.4357731,
+    "olmaliqshaharpressa:14408": 1798209427.7003758,
+    "olmaliqshaharpressa:14409": 1798209434.6725945,
+    "olmaliqshaharpressa:14410": 1798209441.3610663,
+    "olmaliqshaharpressa:14411": 1798209448.3804576,
+    "olmaliqshaharpressa:14412": 1798209469.9321058,
+    "olmaliqshaharpressa:14413": 1798209476.8248413,
+    "olmaliqshaharpressa:14414": 1798209479.809017,
+    "olmaliqshaharpressa:14416": 1798209484.4010754,
+    "olmaliq:44991": 1798209491.9778335,
+    "olmaliq:44992": 1798209507.2200005,
+    "olmaliq:44993": 1798209510.9494545,
+    "olmaliq:44994": 1798209522.792351,
+    "olmaliq:45003": 1798209526.3645148
   },
   "posted_articles": [
-    {
-      "title": "OAV faoliyatida cenzuraga yo'l qo'yilmaydi",
-      "summary": "O'zbekiston Respublikasi Konstitutsiyasining 82-moddasiga ko'ra, cenzuraga yo'l qo'yilmaydi hamda ommaviy axborot vositalari faoliyatiga aralashish qonuniy javobgarlikka sabab bo'ladi.",
-      "norm_title": "oav faoliyatida cenzuraga yol qoyilmaydi",
-      "topic_key": "konstitutsiya-cenzura-taqiqi",
-      "stems": [
-        "yilma",
-        "faoliyat",
-        "oav",
-        "cenzura"
-      ],
-      "posted_at": 1796645429.134511
-    },
-    {
-      "title": "Farzandingiz aqlli bo'lishini istasangiz, aqlli qizga uylaning — O'tkir Xalikulov",
-      "summary": "Olmaliq Davlat texnika instituti rektori O'tkir Xalikulov yoshlar bilan uchrashuvda qizlarni o'z ustida ishlashga, yigitlarni esa intellektual farzandlar uchun aqlli qizlarga uylanishga chaqirdi.",
-      "norm_title": "farzandingiz aqlli bolishini istasangiz aqlli qizga uylaning  otkir xalikulov",
-      "topic_key": "rektor-yoshlar-uchrashuvi",
-      "stems": [
-        "aqll",
-        "farzand",
-        "istasangiz",
-        "uyla",
-        "tkir",
-        "lish",
-        "xalikulov",
-        "qiz"
-      ],
-      "posted_at": 1796645454.699445
-    },
-    {
-      "title": "Qishloq xo‘jaligi yerlari xususiylashtiriladi",
-      "summary": "Kelasi yildan Sirdaryo viloyatida tajriba tariqasida 365 ming gektar qishloq xo‘jaligi yerlarini xususiylashtirish bo‘yicha yangi tartib joriy etiladi.",
-      "norm_title": "qishloq xojaligi yerlari xususiylashtiriladi",
-      "topic_key": "qishloq-yerlari-xususiylashtirish",
-      "stems": [
-        "jalig",
-        "xususiylash",
-        "yer",
-        "qishloq"
-      ],
-      "posted_at": 1796645534.4124186
-    },
-    {
-      "title": "Olmaliqdagi barcha svetoforlar nazoratdan o'tkazildi",
-      "summary": "Olmaliq shahar IIB YHXB shahardagi barcha svetoforlarni ko'zdan kechirib, ularning soz va uzluksiz ishlashini ta'minladi.",
-      "norm_title": "olmaliqdagi barcha svetoforlar nazoratdan otkazildi",
-      "topic_key": "olmaliq-svetoforlar-nazorati",
-      "stems": [
-        "barcha",
-        "svetofor",
-        "nazorat",
-        "tkazil"
-      ],
-      "posted_at": 1796645564.2434523
-    },
-    {
-      "title": "AGMKda Konstitutsiya kuni munosabati bilan tadbirlar o'tkazilmoqda",
-      "summary": "O'zbekiston Respublikasi Konstitutsiyasi qabul qilinganining 34 yilligi munosabati bilan \"Olmaliq KMK\" AJ bo'linmalarida ma'naviy-ma'rifiy tadbirlar o'tkazilmoqda.",
-      "norm_title": "agmkda konstitutsiya kuni munosabati bilan tadbirlar otkazilmoqda",
-      "topic_key": "agmk-konstitutsiya-tadbirlari",
-      "stems": [
-        "konstitutsiya",
-        "munosabat",
-        "agmk",
-        "tadbir",
-        "tkaz"
-      ],
-      "posted_at": 1796645598.366019
-    },
-    {
-      "title": "AGMK BelAZ haydovchilarini tayyorlash bo'yicha o'quv kursini e'lon qildi",
-      "summary": "Olmaliq KMK O'quv markazi og'ir yuk tashuvchi BelAZ haydovchisi yo'nalishi bo'yicha o'quv kurslariga qabul e'lon qildi. Hujjatlar va rezyumelar 7-11-dekabr kunlari elektron pochta orqali qabul qilinadi.",
-      "norm_title": "agmk belaz haydovchilarini tayyorlash boyicha oquv kursini elon qildi",
-      "topic_key": "agmk-belaz-oquv-kursi",
-      "stems": [
-        "quv",
-        "lon",
-        "kur",
-        "belaz",
-        "qil",
-        "tayyorlash",
-        "yicha",
-        "agmk",
-        "haydovch"
-      ],
-      "posted_at": 1796645615.5827157
-    },
-    {
-      "title": "Angren kon boshqarmasi xodimlari Samarqandga sayohat qilishdi",
-      "summary": "Angren kon boshqarmasining 60 yilligi munosabati bilan OKMK rahbariyati hamda kasaba uyushmasi ko'magida konchilar va mehnat faxriylari uchun Samarqand shahriga ziyorat sayohati tashkil etildi.",
-      "norm_title": "angren kon boshqarmasi xodimlari samarqandga sayohat qilishdi",
-      "topic_key": "angren-kb-samarqand-sayohat",
-      "stems": [
-        "kon",
-        "boshqarma",
-        "qil",
-        "samarqand",
-        "sayohat",
-        "angren",
-        "xodim"
-      ],
-      "posted_at": 1796645633.7406082
-    },
-    {
-      "title": "Ishchilarning huquqiy va tibbiy savodxonligi oshirildi",
-      "summary": "Markaziy ta'mirlash-mexanika zavodida ishchi-xodimlarning huquqiy va tibbiy savodxonligini oshirish hamda sog'lom turmush tarzini targ'ib qilishga bag'ishlangan ochiq davra suhbati o'tkazildi.",
-      "norm_title": "ishchilarning huquqiy va tibbiy savodxonligi oshirildi",
-      "topic_key": "mtmz-huquqiy-tibbiy-suhbat",
-      "stems": [
-        "tibbiy",
-        "savodxon",
-        "ishch",
-        "huquqiy"
-      ],
-      "posted_at": 1796645672.1506608
-    },
-    {
-      "title": "OKMK O‘quv markazida faoliyat natijalari sarhisob qilindi",
-      "summary": "Olmaliq KMK AJ O‘quv markazida o‘tkazilgan yig‘ilishda 11 oy davomida erishilgan natijalar va kelgusi rejaylashtirilgan vazifalar muhokama qilindi.",
-      "norm_title": "okmk oquv markazida faoliyat natijalari sarhisob qilindi",
-      "topic_key": "okmk-oquv-markazi",
-      "stems": [
-        "okmk",
-        "quv",
-        "markaz",
-        "natija",
-        "faoliyat",
-        "sarhisob"
-      ],
-      "posted_at": 1796645703.4883842
-    },
-    {
-      "title": "OKMK kurashchilari jahon chempionatida sovrindor bo'lishdi",
-      "summary": "Rossiyaning Qozon shahrida o'tkazilgan belbog'li kurash bo'yicha jahon chempionatida OKMK tarbiyalanuvchilari Sohibjon Boymatov (68 kg) va Eldor Jalilov (82 kg) bronza medallarini qo'lga kiritishdi.",
-      "norm_title": "okmk kurashchilari jahon chempionatida sovrindor bolishdi",
-      "topic_key": "okmk-kurash-jahon-chempionati",
-      "stems": [
-        "sovrindor",
-        "jahon",
-        "chempionat",
-        "lish",
-        "okmk",
-        "kurashch"
-      ],
-      "posted_at": 1796645740.8273654
-    },
-    {
-      "title": "Konditsionerni qishki isitish rejimiga o'tkazish bo'yicha tavsiyalar",
-      "summary": "Isitish rejimida ishlaydigan konditsioner oddiy isitgichlarga qaraganda kamroq elektr energiyasi sarflaydi. Tizim samarali ishlashi uchun rejimni isitishga o'tkazib, haroratni 28-30°C hamda ventilyator tezligini past yoki o'rta darajaga sozlash lozim.",
-      "norm_title": "konditsionerni qishki isitish rejimiga otkazish boyicha tavsiyalar",
-      "topic_key": "konditsioner-qishki-rejim",
-      "stems": [
-        "konditsioner",
-        "rejim",
-        "tkaz",
-        "tavsiya",
-        "yicha",
-        "qishk",
-        "isit"
-      ],
-      "posted_at": 1796645985.9089963
-    },
-    {
-      "title": "Olmaliq shahar IIB boshlig'i Uvaysiy mahallasida aholi muammolarini o'rgandi",
-      "summary": "Polkovnik Sherzod Shermatov Uvaysiy mahallasidagi ijtimoiy sharoitlar va isitish tizimini ko'zdan kechirib, aholi murojaatlarini hal etish bo'yicha mas'ullarga topshiriqlar berdi.",
-      "norm_title": "olmaliq shahar iib boshligi uvaysiy mahallasida aholi muammolarini organdi",
-      "topic_key": "uvaysiy-mahalla-muammolar",
-      "stems": [
-        "mahalla",
-        "boshlig",
-        "uvaysiy",
-        "iib",
-        "ahol",
-        "muammo",
-        "rgan"
-      ],
-      "posted_at": 1796694921.5899184
-    },
-    {
-      "title": "O'zbekistonda tayyor bog'lar aholiga lizing asosida sotiladi",
-      "summary": "Agrosanoatni rivojlantirish agentligi tomonidan tayyor bog'lar barpo etilib, 3 yil parvarishlangach va daromadga kirgach, aholiga lizing asosida beriladi. Shuningdek, bog'dorchilik uchun gektariga 120 million so'mgacha imtiyozli kredit ajratiladi.",
-      "norm_title": "ozbekistonda tayyor boglar aholiga lizing asosida sotiladi",
-      "topic_key": "tayyor-boglar-lizing",
-      "stems": [
-        "bog",
-        "tayyor",
-        "lar",
-        "zbekiston",
-        "ahol",
-        "sot",
-        "aso",
-        "lizing"
-      ],
-      "posted_at": 1796694937.9000556
-    },
-    {
-      "title": "6 yoshli bolalar uchun maktabga tayyorlovni bog‘chada ham o‘tash mumkin",
-      "summary": "Bir yillik majburiy maktabga tayyorlov kurslarini bog‘chaga qatnaydigan bolalar o‘z bog‘chasida, qolganlar esa maktablar qoshidagi guruhlarda o‘taydi.",
-      "norm_title": "6 yoshli bolalar uchun maktabga tayyorlovni bogchada ham otash mumkin",
-      "topic_key": "maktabga-tayyorlov-bogcha",
-      "stems": [
-        "bog",
-        "tash",
-        "bola",
-        "cha",
-        "tayyorlov",
-        "maktab",
-        "yoshl",
-        "mumkin"
-      ],
-      "posted_at": 1796694948.4513967
-    },
-    {
-      "title": "Olmaliqlik tajribali shifokor yuksak mukofot bilan taqdirlandi",
-      "summary": "Olmaliq shahar perinatal markazi anesteziolog-reanimatologi Nurali Sultonov 33 yillik fidokorona xizmati uchun «Mustaqillik vatanparvar fidoyilari» ko'krak nishoniga sazovor bo'ldi.",
-      "norm_title": "olmaliqlik tajribali shifokor yuksak mukofot bilan taqdirlandi",
-      "topic_key": "shifokor-mukofotlandi",
-      "stems": [
-        "mukofot",
-        "tajribal",
-        "shifokor",
-        "yuksak",
-        "taqdirlan"
-      ],
-      "posted_at": 1796733563.5640388
-    },
-    {
-      "title": "Bank kreditlarini to'lash muddatini uzaytirish mumkin",
-      "summary": "Og'ir hayotiy vaziyatlar, xususan kasallik, ishdan ayrilish yoki favqulodda holatlarda kredit to'lovlarini 6 oygacha, homiladorlik va tug'ish ta'tilida esa 10 oygacha kechiktirish imkoniyati mavjud.",
-      "norm_title": "bank kreditlarini tolash muddatini uzaytirish mumkin",
-      "topic_key": "kredit-tolovini-kechiktirish",
-      "stems": [
-        "kredit",
-        "lash",
-        "uzay",
-        "bank",
-        "muddat",
-        "mumkin"
-      ],
-      "posted_at": 1796733651.275691
-    },
-    {
-      "title": "Olmaliqda Konstitutsiya bayrami nishonlandi",
-      "summary": "Olmaliq kon-metallurgiya kombinati va Toshkent viloyati hokimligi hamkorligida “Metallurg” madaniyat saroyida Konstitutsiyaning 34 yilligiga bag'ishlangan tantanali bayram tadbiri o'tkazildi.",
-      "norm_title": "olmaliqda konstitutsiya bayrami nishonlandi",
-      "topic_key": "konstitutsiya-bayrami-olmaliq",
-      "stems": [
-        "konstitutsiya",
-        "bayram",
-        "nishonlan"
-      ],
-      "posted_at": 1796733763.8753946
-    },
-    {
-      "title": "Olmaliq shahar hokimining tadbirkorlar bilan ochiq muloqoti bo'lib o'tadi",
-      "summary": "Ertaga, 9-dekabr kuni soat 09:30 da shahar hokimligida hokim Barhayot Meliyevning tadbirkorlar bilan uchrashuvi o'tkaziladi. Unda tadbirkorlikdagi muammolar va yangi tashabbuslar muhokama qilinadi.",
-      "norm_title": "olmaliq shahar hokimining tadbirkorlar bilan ochiq muloqoti bolib otadi",
-      "topic_key": "hokim-tadbirkorlar-muloqoti",
-      "stems": [
-        "tadbirkor",
-        "ochiq",
-        "hokim",
-        "lib",
-        "tad",
-        "muloqot"
-      ],
-      "posted_at": 1796773581.3978572
-    },
-    {
-      "title": "Terekli mahallasida 'Qishloq hayoti' ko'rsatuvi tasvirga olindi",
-      "summary": "'Mahalla' telekanalining ijodiy jamoasi Olmaliq shahri chegarasidagi Terekli mahallasida bo'lib, aholining turmush tarzi haqida ko'rsatuv tayyorladi.",
-      "norm_title": "terekli mahallasida qishloq hayoti korsatuvi tasvirga olindi",
-      "topic_key": "terekli-mahalla-reportaj",
-      "stems": [
-        "qishloq",
-        "mahalla",
-        "hayot",
-        "olin",
-        "tasvir",
-        "terekl",
-        "rsatuv"
-      ],
-      "posted_at": 1796773598.5697541
-    },
-    {
-      "title": "Olmaliqda sog'liqni saqlash masalalari bo'yicha sayyor qabul o'tkaziladi",
-      "summary": "Bugun soat 14:00 da shahar markaziy shifoxonasida shahar hokimi o'rinbosari E.Abdurayimov aholi va tibbiyot xodimlari uchun sayyor qabul o'tkazadi.",
-      "norm_title": "olmaliqda sogliqni saqlash masalalari boyicha sayyor qabul otkaziladi",
-      "topic_key": "sayyor-qabul-tibbiyot",
-      "stems": [
-        "yicha",
-        "masala",
-        "liq",
-        "sog",
-        "sayyor",
-        "tkaz",
-        "saqlash",
-        "qabul"
-      ],
-      "posted_at": 1796803167.2828603
-    },
-    {
-      "title": "Qarzini qaytarmaganlar 10 yilgacha qamalishi mumkin",
-      "summary": "Qarz olib, uni qaytarmay yurgan shaxslarga nisbatan 10 yilgacha ozodlikdan mahrum qilish jazosi qo'llanishi kutilmoqda.",
-      "norm_title": "qarzini qaytarmaganlar 10 yilgacha qamalishi mumkin",
-      "topic_key": "qarz-qaytarmaslik-qamoq",
-      "stems": [
-        "yilgacha",
-        "mumkin",
-        "qamal",
-        "qarz",
-        "qaytarma"
-      ],
-      "posted_at": 1796803193.42273
-    },
-    {
-      "title": "Yangi yil arafasida onlayn xaridlarda firibgarlardan ogoh bo'ling",
-      "summary": "Bayram arafasida ijtimoiy tarmoqlardagi soxta chegirmalardan saqlanish uchun oldindan pul o'tkazmaslik va SMS-kodlarni hech kimga bermaslik tavsiya etildi.",
-      "norm_title": "yangi yil arafasida onlayn xaridlarda firibgarlardan ogoh boling",
-      "topic_key": "onlayn-xarid-firibgarlik",
-      "stems": [
-        "onlayn",
-        "ling",
-        "xarid",
-        "arafa",
-        "ogoh",
-        "firibgar"
-      ],
-      "posted_at": 1796803208.439559
-    },
     {
       "title": "9-dekabr — Xalqaro korrupsiyaga qarshi kurashish kuni",
       "summary": "Bugun dunyo bo'ylab Xalqaro korrupsiyaga qarshi kurashish kuni nishonlanmoqda. OKMKda korrupsiya holatlariga duch kelsangiz, (+998 71) 619-23-33 yoki 619-51-16 ishonch telefonlariga murojaat qilishingiz mumkin.",
@@ -4022,6 +3736,333 @@
         "tarbiya"
       ],
       "posted_at": 1798181991.339484
+    },
+    {
+      "title": "2027-yil “Sifatli ta’lim va ilg‘or ilm-fan yili” deb e’lon qilindi",
+      "summary": "Prezident Shavkat Mirziyoyev 2027-yilni mamlakatimizda “Sifatli ta’lim va ilg‘or ilm-fan yili” deb e’lon qildi.",
+      "norm_title": "2027yil sifatli talim va ilgor ilmfan yili deb elon qilindi",
+      "topic_key": "2027-talim-ilm-fan-yili",
+      "stems": [
+        "lim",
+        "ilg",
+        "ilm",
+        "lon",
+        "2027",
+        "deb",
+        "sifatl",
+        "fan"
+      ],
+      "posted_at": 1798208957.1562657
+    },
+    {
+      "title": "Toshkent viloyatining ayrim tumanlari Sirdaryo tarkibiga o'tkaziladi",
+      "summary": "Prezident ma'lumotiga ko'ra, Toshkent viloyatining Sirdaryo (Turon) viloyatiga yaqin joylashgan tumanlari ushbu hudud tarkibiga o'tkaziladi.",
+      "norm_title": "toshkent viloyatining ayrim tumanlari sirdaryo tarkibiga otkaziladi",
+      "topic_key": "toshkent-sirdaryo-tumanlar-otkazilishi",
+      "stems": [
+        "sirdaryo",
+        "tuman",
+        "tkaz",
+        "tarkib",
+        "ayrim"
+      ],
+      "posted_at": 1798208991.6197753
+    },
+    {
+      "title": "Prezident gidroenergetikaning sobiq rahbarlari haqida bayonot berdi",
+      "summary": "Shavkat Mirziyoyev Murojaatnomada energetika sohasidagi muammolarga to'xtalib, noto'g'ri kadrlar tayinlangani sabab sobiq rahbarlarning ko'pi xiyonat uchun qamoqda o'tirganini ma'lum qildi.",
+      "norm_title": "prezident gidroenergetikaning sobiq rahbarlari haqida bayonot berdi",
+      "topic_key": "prezident-murojaatnoma-energetika",
+      "stems": [
+        "bayonot",
+        "ber",
+        "prezident",
+        "sobiq",
+        "rahbar",
+        "gidroenerget"
+      ],
+      "posted_at": 1798209028.8401299
+    },
+    {
+      "title": "Huquqbuzarlik bo'yicha arizalarni onlayn kuzatish yo'lga qo'yiladi",
+      "summary": "Endi fuqarolar huquqbuzarlik haqidagi murojaatlari qaysi xodimga biriktirilgani va qanday qaror qabul qilinganini shaxsiy kabinet orqali onlayn kuzatib borishi mumkin bo'ladi.",
+      "norm_title": "huquqbuzarlik boyicha arizalarni onlayn kuzatish yolga qoyiladi",
+      "topic_key": "huquqbuzarlik-ariza-onlayn",
+      "stems": [
+        "kuzat",
+        "yicha",
+        "ariza",
+        "onlayn",
+        "huquqbuzar",
+        "lga"
+      ],
+      "posted_at": 1798209075.6305087
+    },
+    {
+      "title": "O'zbekistonda elektromobillar 4 500 dollargacha arzonlashadi",
+      "summary": "Prezident qarori bilan narxi 20 000 dollargacha bo'lgan gibrid va elektromobillar uchun utilizatsiya yig'imi bekor qilindi, bu avtomobillar narxini 52,8 mln so'mgacha arzonlashtiradi.",
+      "norm_title": "ozbekistonda elektromobillar 4 500 dollargacha arzonlashadi",
+      "topic_key": "elektromobil-utilizatsiya-imtiyoz",
+      "stems": [
+        "elektromobil",
+        "arzonlash",
+        "500",
+        "zbekiston",
+        "dollargacha"
+      ],
+      "posted_at": 1798209094.6873372
+    },
+    {
+      "title": "O'zbekiston tashqi siyosatining asosiy ustuvorliklari belgilandi",
+      "summary": "Prezident Markaziy Osiyo davlatlari bilan do'stona aloqalarni kuchaytirish, Transafg'on temir yo'li loyihasi va Farg'ona tinchlik forumini rivojlantirish bo'yicha ustuvor vazifalarni ko'rsatib o'tdi.",
+      "norm_title": "ozbekiston tashqi siyosatining asosiy ustuvorliklari belgilandi",
+      "topic_key": "tashqi-siyosat-ustuvorliklari",
+      "stems": [
+        "tashq",
+        "asosiy",
+        "siyosat",
+        "belgilan",
+        "zbekiston",
+        "ustuvor"
+      ],
+      "posted_at": 1798209108.1728766
+    },
+    {
+      "title": "O'zbekiston bir qator nufuzli xalqaro tashkilotlarga raislik qiladi",
+      "summary": "Kelgusi yilda O'zbekiston Qo'shilmaslik harakati, MDH, Turkiy davlatlar tashkiloti va Orolni qutqarish xalqaro jamg'armasiga raislik qiladi hamda ko'p tomonlama diplomatiyani yanada kuchaytiradi.",
+      "norm_title": "ozbekiston bir qator nufuzli xalqaro tashkilotlarga raislik qiladi",
+      "topic_key": "uzbekiston-tashkilotlar-raislik",
+      "stems": [
+        "xalqaro",
+        "nufuzl",
+        "qator",
+        "rais",
+        "qil",
+        "tashkilot",
+        "bir",
+        "zbekiston"
+      ],
+      "posted_at": 1798209124.9236412
+    },
+    {
+      "title": "Harbiy salohiyatni oshirishga so‘nggi yillarda 5 milliard dollardan ziyod mablag‘ yo‘naltirildi",
+      "summary": "So‘nggi o‘n yilda Qurolli Kuchlarning qurol-yarog‘ va texnika bilan ta’minlanganlik darajasi 3 barobarga oshdi. Harbiy havo kuchlari va havo hujumidan mudofaa tizimlari sezilarli darajada yangilanib, zamonaviy dronlar bilan ta'minlandi.",
+      "norm_title": "harbiy salohiyatni oshirishga songgi yillarda 5 milliard dollardan ziyod mablag yonaltirildi",
+      "topic_key": "qurolli-kuchlar-rivoji",
+      "stems": [
+        "naltiril",
+        "salohiyat",
+        "milliard",
+        "mablag",
+        "oshir",
+        "dol",
+        "ngg",
+        "harbiy",
+        "ziyod"
+      ],
+      "posted_at": 1798209161.546005
+    },
+    {
+      "title": "Harbiy kadrlar tayyorlashda raqamli texnologiyalar joriy etiladi",
+      "summary": "Prezident Qurolli Kuchlarni zamonaviy texnologiyalar bilan ta'minlash, kadrlar tayyorlashda sun'iy intellekt va xorijiy tillarni o'qitishga alohida e'tibor qaratilishini ta'kidladi.",
+      "norm_title": "harbiy kadrlar tayyorlashda raqamli texnologiyalar joriy etiladi",
+      "topic_key": "qurolli-kuchlar-raqamlashtirish",
+      "stems": [
+        "kadr",
+        "texnologiya",
+        "harbiy",
+        "raqaml",
+        "joriy",
+        "tayyorlash"
+      ],
+      "posted_at": 1798209198.094876
+    },
+    {
+      "title": "OKMKda BelAZ haydovchilari uchun bo'sh ish o'rinlari e'lon qilindi",
+      "summary": "OKMK Texnologik transport boshqarmasi BelAZ-75131 va BelAZ-7540 avtosamosvali haydovchiligi bo'yicha rezyumelar qabul qilmoqda. Arizalar 25-dekabrdan 10-yanvargacha qabul qilinadi.",
+      "norm_title": "okmkda belaz haydovchilari uchun bosh ish orinlari elon qilindi",
+      "topic_key": "okmk-belaz-haydovchi",
+      "stems": [
+        "okmk",
+        "rin",
+        "ish",
+        "belaz",
+        "lon",
+        "haydovch"
+      ],
+      "posted_at": 1798209289.3080993
+    },
+    {
+      "title": "\"Millat muallimi\" va \"Millat professori\" unvonlari joriy etiladi",
+      "summary": "O'zbekistonda fidoyi ustozlarni e'tirof etish maqsadida \"Millat muallimi\" hamda \"Millat professori\" unvonlarini joriy etish taklif qilindi. Ushbu unvonlar har yili O'qituvchi va murabbiylar kuni arafasida topshiriladi.",
+      "norm_title": "millat muallimi va millat professori unvonlari joriy etiladi",
+      "topic_key": "millat-muallimi-unvoni",
+      "stems": [
+        "millat",
+        "unvon",
+        "professor",
+        "muallim",
+        "joriy"
+      ],
+      "posted_at": 1798209349.8032732
+    },
+    {
+      "title": "Yoshlar va ta'lim sohasida yangi imtiyoz hamda loyihalar e'lon qilindi",
+      "summary": "Olis hududlarda to'garaklar ochgan o'qituvchilarga 250 mln so'mgacha foizsiz ssuda, sara loyihalarga esa 100 mln so'mgacha mablag' ajratiladi. Shuningdek, har bir tumanda zamonaviy kutubxona ochilib, kitobxon yoshlarga hokim stipendiyasi beriladi.",
+      "norm_title": "yoshlar va talim sohasida yangi imtiyoz hamda loyihalar elon qilindi",
+      "topic_key": "yoshlar-tashabbuslari-imtiyozlar",
+      "stems": [
+        "imtiyoz",
+        "lim",
+        "soha",
+        "lon",
+        "loyiha",
+        "yosh"
+      ],
+      "posted_at": 1798209367.8333845
+    },
+    {
+      "title": "Yangi Toshkent qurilishi va Turon viloyati tashabbusi ta'kidlandi",
+      "summary": "Prezident 20 ming gektar maydonda 200 milliard dollarlik Yangi Toshkent shahri barpo etilayotganini hamda Turon viloyatini eng namunali hududga aylantirish bosh maqsadi ekanini bildirdi.",
+      "norm_title": "yangi toshkent qurilishi va turon viloyati tashabbusi takidlandi",
+      "topic_key": "yangi-toshkent-turon-viloyati",
+      "stems": [
+        "kidlan",
+        "qur",
+        "tashabbu",
+        "turon"
+      ],
+      "posted_at": 1798209379.7258012
+    },
+    {
+      "title": "Strategik korxonalar mahalliy tadbirkorlardan xaridni oshiradi",
+      "summary": "Strategik korxonalar import qilinadigan mahsulotlarning 50 foizini mahalliy tadbirkorlardan offtake shartnomalari asosida xarid qiladi. Bu mahalliy biznes uchun yiliga 50 trillion so‘mlik qo‘shimcha bozor yaratadi.",
+      "norm_title": "strategik korxonalar mahalliy tadbirkorlardan xaridni oshiradi",
+      "topic_key": "strategik-korxona-offtake-xarid",
+      "stems": [
+        "xarid",
+        "tadbirkor",
+        "strategik",
+        "oshir",
+        "korxona",
+        "mahalliy"
+      ],
+      "posted_at": 1798209392.8276262
+    },
+    {
+      "title": "Kelgusi yili mahallalar infratuzilmasiga 42 trillion so‘m ajratiladi",
+      "summary": "Mahallalar infratuzilmasini rivojlantirishga 42 trillion so‘m, ish o‘rinlari yaratish bo‘yicha 'Mingta loyiha' dasturiga esa 3,5 trillion so‘m yo‘naltiriladi.",
+      "norm_title": "kelgusi yili mahallalar infratuzilmasiga 42 trillion som ajratiladi",
+      "topic_key": "mahalla-mablag-ajratish",
+      "stems": [
+        "infratuzilma",
+        "mahalla",
+        "kelgu",
+        "ajrat",
+        "trillion"
+      ],
+      "posted_at": 1798209421.438678
+    },
+    {
+      "title": "Tashabbusli budjetda yangi hamkorlik tartibi joriy etildi",
+      "summary": "Joriy yildan tashabbusli budjet loyihalarini ovoz yig'masdan, aholi va davlat hamkorligida moliyalashtirish imkoniyati yaratildi. Bunda loyiha qiymatining 50 foizini aholi, qolgan qismini davlat qoplaydi.",
+      "norm_title": "tashabbusli budjetda yangi hamkorlik tartibi joriy etildi",
+      "topic_key": "tashabbusli-budjet-moliyalashtirish",
+      "stems": [
+        "budjet",
+        "hamkor",
+        "tashabbusl",
+        "tartib",
+        "joriy"
+      ],
+      "posted_at": 1798209427.703319
+    },
+    {
+      "title": "Tibbiyotda yangi reabilitatsiya dasturi va sun'iy intellekt joriy etiladi",
+      "summary": "Prezident tashabbusi bilan og'ir xastalikdan chiqqan bemorlarni uyda reabilitatsiya qilish dasturi boshlanadi. Shuningdek, kelgusi yildan tibbiyotning 10 ta yo'nalishida sun'iy intellektdan foydalaniladi.",
+      "norm_title": "tibbiyotda yangi reabilitatsiya dasturi va suniy intellekt joriy etiladi",
+      "topic_key": "tibbiyot-reabilitatsiya-suniy-intellekt",
+      "stems": [
+        "tibbiyot",
+        "reabilitatsiya",
+        "dastur",
+        "sun",
+        "intellekt",
+        "joriy"
+      ],
+      "posted_at": 1798209434.675598
+    },
+    {
+      "title": "Prezident uchta muhim tamoyilni hayot qoidasiga aylantirish zarurligini ta'kidladi",
+      "summary": "Davlatimiz rahbari qonun ustuvorligi, qat'iy intizom va mas'uliyat jamiyat taraqqiyoti uchun asosiy ustunlar ekanini qayd etdi. Shuningdek, huquq va erkinliklar bilan birga burch va majburiyatlarni unutmaslik zarurligi ta'kidlandi.",
+      "norm_title": "prezident uchta muhim tamoyilni hayot qoidasiga aylantirish zarurligini takidladi",
+      "topic_key": "prezident-uch-tamoyil",
+      "stems": [
+        "muhim",
+        "qoi",
+        "zarur",
+        "tamoyil",
+        "kidl",
+        "prezident",
+        "uchta",
+        "aylan",
+        "hayot"
+      ],
+      "posted_at": 1798209441.3639622
+    },
+    {
+      "title": "Yoshlar uchun Madaniyat kartasi joriy etiladi",
+      "summary": "O'zbekistonda 14-22 yoshdagi yoshlarning teatr va muzeylarga davlat hisobidan borishini rag'batlantiruvchi \"Madaniyat kartasi\" tizimi yo'lga qo'yiladi.",
+      "norm_title": "yoshlar uchun madaniyat kartasi joriy etiladi",
+      "topic_key": "madaniyat-kartasi-yoshlar",
+      "stems": [
+        "madaniyat",
+        "karta",
+        "yosh",
+        "joriy"
+      ],
+      "posted_at": 1798209448.3833215
+    },
+    {
+      "title": "Deputatlar va vazirlar muammolarni birgalikda hal etadigan yangi tizim joriy etiladi",
+      "summary": "Kelgusi yildan boshlab deputatlar okruglardan qaytgach, vazirlar va tarmoq rahbarlari parlamentga kelib, aniqlangan muammolar yechimi ustida birgalikda ishlaydi.",
+      "norm_title": "deputatlar va vazirlar muammolarni birgalikda hal etadigan yangi tizim joriy etiladi",
+      "topic_key": "parlament-yangi-tizim",
+      "stems": [
+        "deputat",
+        "tizim",
+        "muammo",
+        "eta",
+        "hal",
+        "bir",
+        "joriy",
+        "vazir"
+      ],
+      "posted_at": 1798209469.9348645
+    },
+    {
+      "title": "Olmaliqda arzonlashtirilgan bayram yarmarkasi boshlandi",
+      "summary": "\"Oydin\" dehqon bozorida Yangi yil bayrami munosabati bilan oziq-ovqat va qishloq xo'jaligi mahsulotlarining hamyonbop yarmarkasi o'tkazilmoqda.",
+      "norm_title": "olmaliqda arzonlashtirilgan bayram yarmarkasi boshlandi",
+      "topic_key": "oydin-bozor-yarmarka",
+      "stems": [
+        "bayram",
+        "yarmar",
+        "arzonlash"
+      ],
+      "posted_at": 1798209484.4038858
+    },
+    {
+      "title": "Olmaliqda issiqlik ta'minoti tiklanmoqda",
+      "summary": "Shaharda iqlim va isitish tizimi parametrlarini barqarorlashtirish ishlari uzluksiz davom etmoqda.",
+      "norm_title": "olmaliqda issiqlik taminoti tiklanmoqda",
+      "topic_key": "issqlik-taminoti-tiklanish",
+      "stems": [
+        "issiq",
+        "tiklan",
+        "minot"
+      ],
+      "posted_at": 1798209510.9523904
     }
   ]
 }
