@@ -1,8 +1,8 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87655,
+    "olmaliqhayoti": 87656,
     "ao_agmk": 51459,
-    "olmaliqshaharpressa": 14449,
+    "olmaliqshaharpressa": 14461,
     "olmaliq": 45029
   },
   "processed_messages": {
@@ -1156,38 +1156,13 @@
     "olmaliqshaharpressa:14448": 1798303424.7778375,
     "olmaliqshaharpressa:14449": 1798303434.9545577,
     "olmaliq:45028": 1798303441.904623,
-    "olmaliq:45029": 1798303447.9145405
+    "olmaliq:45029": 1798303447.9145405,
+    "olmaliqhayoti:87656": 1798316563.303759,
+    "olmaliqshaharpressa:14459": 1798316576.8406534,
+    "olmaliqshaharpressa:14460": 1798316612.443135,
+    "olmaliqshaharpressa:14461": 1798316627.3484921
   },
   "posted_articles": [
-    {
-      "title": "O'zbekistonda mehmonxonalar uchun 50% gacha chegirmalar e'lon qilindi",
-      "summary": "15-dekabrdan 28-fevralgacha o'tkaziladigan \"Qishki mehmondostlik\" aksiyasi doirasida mehmonxona narxlariga 30% dan 50% gacha chegirmalar beriladi.",
-      "norm_title": "ozbekistonda mehmonxonalar uchun 50 gacha chegirmalar elon qilindi",
-      "topic_key": "qishki-mehmondostlik-chegirma",
-      "stems": [
-        "zbekiston",
-        "mehmonxona",
-        "chegirma",
-        "gacha",
-        "lon"
-      ],
-      "posted_at": 1796963334.5968394
-    },
-    {
-      "title": "Olmaliq hokimligi xorijdagi yoshlar bilan onlayn muloqot o'tkazdi",
-      "summary": "Turkiya, Koreya, Rossiya va boshqa davlatlarda o'qiyotgan hamda ishlayotgan olmaliqlik yoshlar bilan onlayn uchrashuv bo'lib o'tdi. Unda yoshlarning muammolari, takliflari tinglanib, amaliy yordam ko'rsatish masalalari muhokama qilindi.",
-      "norm_title": "olmaliq hokimligi xorijdagi yoshlar bilan onlayn muloqot otkazdi",
-      "topic_key": "olmaliq-hokimligi-xorijiy-yoshlar",
-      "stems": [
-        "yosh",
-        "hokim",
-        "muloqot",
-        "xorij",
-        "onlayn",
-        "tkaz"
-      ],
-      "posted_at": 1796963341.1240451
-    },
     {
       "title": "Javohir Sindarov shaxmat bo'yicha jahon chempioni bo'ldi",
       "summary": "21 yoshli o'zbekistonlik shaxmatchi Javohir Sindarov hindistonlik Gukeshni mag'lub etib, mutlaq jahon chempioni unvonini qo'lga kiritdi va 1 450 000 dollar mukofot jamg'armasiga ega chiqdi.",
@@ -4099,6 +4074,34 @@
         "namoz"
       ],
       "posted_at": 1798303447.9189157
+    },
+    {
+      "title": "Prezidentning xorijiy tashriflari sarhisob qilindi",
+      "summary": "Davlat rahbarining xorijiy safarlari davomida Anqara bilan 5 mlrd dollarlik savdo kelishuvi hamda Islomobod, Vashington va Ostonada muhim bitimlar imzolandi.",
+      "norm_title": "prezidentning xorijiy tashriflari sarhisob qilindi",
+      "topic_key": "prezident-tashriflari-sarhisobi",
+      "stems": [
+        "sarhisob",
+        "prezident",
+        "xorijiy",
+        "tashrif"
+      ],
+      "posted_at": 1798316576.8437328
+    },
+    {
+      "title": "Olmaliq IIBda tungi xizmat oldidan yo'riqnoma o'tkazildi",
+      "summary": "Olmaliq shahar IIBda tungi xizmatga jalb etilgan xodimlar va hamkor kuchlar uchun jamoat tartibi ile xavfsizlikni ta'minlash bo'yicha xizmat oldi yo'riqnomasi o'tkazildi.",
+      "norm_title": "olmaliq iibda tungi xizmat oldidan yoriqnoma otkazildi",
+      "topic_key": "olmaliq-iib-yoriqnoma",
+      "stems": [
+        "iib",
+        "tkazil",
+        "old",
+        "tung",
+        "xizmat",
+        "riqnoma"
+      ],
+      "posted_at": 1798316627.3517926
     }
   ]
 }
