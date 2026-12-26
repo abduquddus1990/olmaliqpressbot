@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87635,
-    "ao_agmk": 51445,
-    "olmaliqshaharpressa": 14436,
-    "olmaliq": 45013
+    "olmaliqhayoti": 87641,
+    "ao_agmk": 51456,
+    "olmaliqshaharpressa": 14447,
+    "olmaliq": 45027
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -1117,111 +1117,34 @@
     "olmaliqhayoti:87634": 1798255597.120653,
     "olmaliqhayoti:87635": 1798255607.810639,
     "olmaliq:45012": 1798255630.0238214,
-    "olmaliq:45013": 1798255652.0633187
+    "olmaliq:45013": 1798255652.0633187,
+    "olmaliqhayoti:87636": 1798280890.2556632,
+    "olmaliqhayoti:87637": 1798280893.354462,
+    "olmaliqhayoti:87638": 1798280913.2200963,
+    "olmaliqhayoti:87639": 1798280916.23187,
+    "olmaliqhayoti:87640": 1798280949.700275,
+    "olmaliqhayoti:87641": 1798280979.3413758,
+    "ao_agmk:51446": 1798280979.7538588,
+    "ao_agmk:51447": 1798280979.761868,
+    "ao_agmk:51448": 1798280988.388785,
+    "ao_agmk:51455": 1798281013.1560361,
+    "ao_agmk:51456": 1798281013.7464807,
+    "olmaliqshaharpressa:14439": 1798281025.0624828,
+    "olmaliqshaharpressa:14440": 1798281054.3144379,
+    "olmaliqshaharpressa:14442": 1798281092.47153,
+    "olmaliqshaharpressa:14443": 1798281094.627321,
+    "olmaliqshaharpressa:14444": 1798281097.7254105,
+    "olmaliqshaharpressa:14445": 1798281113.6882246,
+    "olmaliqshaharpressa:14446": 1798281146.3798525,
+    "olmaliqshaharpressa:14447": 1798281149.516754,
+    "olmaliq:45014": 1798281155.143722,
+    "olmaliq:45015": 1798281219.8528504,
+    "olmaliq:45016": 1798281255.821973,
+    "olmaliq:45017": 1798281260.6272886,
+    "olmaliq:45018": 1798281279.5511239,
+    "olmaliq:45027": 1798281282.5431955
   },
   "posted_articles": [
-    {
-      "title": "12-dekabr shanba kuni barcha uchun ish kuni bo‘ladi",
-      "summary": "Prezident farmoniga muvofiq, 31-dekabrdagi dam olish kuni evaziga 12-dekabr shanba kuni barcha xodimlar uchun rasman ish kuni etib belgilandi.",
-      "norm_title": "12dekabr shanba kuni barcha uchun ish kuni boladi",
-      "topic_key": "ish-kuni-kochirilishi",
-      "stems": [
-        "shanba",
-        "barcha",
-        "ish",
-        "dekabr",
-        "lad"
-      ],
-      "posted_at": 1796803389.8984647
-    },
-    {
-      "title": "Mobil radarlar haqida ogohlantiruvchi belgilar o'rnatilmasligi mumkin",
-      "summary": "Vazirlar Mahkamasi qaroriga ko'ra, \"Radar\" yo'l belgisini o'rnatish majburiyati endi faqat statsionar radarlar uchun amal qiladi. Mobil radarlar joylashgan hududlarda ushbu belgini qo'yish talabi bekor qilindi.",
-      "norm_title": "mobil radarlar haqida ogohlantiruvchi belgilar ornatilmasligi mumkin",
-      "topic_key": "mobil-radar-belgisi",
-      "stems": [
-        "belg",
-        "mumkin",
-        "ogohlantiruvch",
-        "mobil",
-        "radar",
-        "rnatilmas"
-      ],
-      "posted_at": 1796858085.9649112
-    },
-    {
-      "title": "Olmaliq shahridagi ob-havo, namoz vaqtlari va valyuta kurslari",
-      "summary": "Olmaliqda kunduzi havo harorati +10°C, kechasi +3°C bo'lib, yog'ingarchilik ehtimoli 74% ni tashkil etadi. Dollar kursi 12121.40 so'mga teng.",
-      "norm_title": "olmaliq shahridagi obhavo namoz vaqtlari va valyuta kurslari",
-      "topic_key": "ob-havo-vaqtlar-valyuta",
-      "stems": [
-        "havo",
-        "valyuta",
-        "shahr",
-        "kurs",
-        "namoz",
-        "vaqt"
-      ],
-      "posted_at": 1796858142.3213975
-    },
-    {
-      "title": "Olmaliqda noqonuniy qurilma buzib tashlandi",
-      "summary": "MIB Olmaliq shahar bo'limi ijro harakatlari davomida “YUNOST” MChJga tegishli 0.48 gektar yerdagi noqonuniy qurilmani majburiy tartibda buzdirib, yer maydonini dastlabki holatiga qaytardi.",
-      "norm_title": "olmaliqda noqonuniy qurilma buzib tashlandi",
-      "topic_key": "mib-olmaliq-noqonuniy-qurilma",
-      "stems": [
-        "noqonuniy",
-        "qurilma",
-        "buzib",
-        "tashlan"
-      ],
-      "posted_at": 1796858174.795313
-    },
-    {
-      "title": "Tibbiyot xodimlarini qo'llab-quvvatlash va xizmatlarni takomillashtirish chora-ko'rildi",
-      "summary": "Prezident Shavkat Mirziyoyev narkologiya va psixiatriya xizmatini takomillashtirish hamda tibbiyot xodimlarini qo'llab-quvvatlashga oid taqdimot bilan tanishdi.",
-      "norm_title": "tibbiyot xodimlarini qollabquvvatlash va xizmatlarni takomillashtirish chorakorildi",
-      "topic_key": "tibbiyot-xodimlari-prezident",
-      "stems": [
-        "quvvatlash",
-        "takomillash",
-        "xodim",
-        "xizmat",
-        "ril",
-        "tibbiyot",
-        "llab",
-        "chora"
-      ],
-      "posted_at": 1796858233.2519014
-    },
-    {
-      "title": "O‘zbekistonda kambag‘allik umuman yo‘qotilgani ma’lum qilindi",
-      "summary": "Bosh vazir o‘rinbosari Jamshid Qo‘chqorov ilgari 35 foizni tashkil etgan kambag‘allik darajasi bugungi kunda mamlakatda umuman yo‘qotilganini ta’kidladi.",
-      "norm_title": "ozbekistonda kambagallik umuman yoqotilgani malum qilindi",
-      "topic_key": "kambagallik-yoqotilishi",
-      "stems": [
-        "lum",
-        "qotil",
-        "zbekiston",
-        "umuman",
-        "allik",
-        "kambag"
-      ],
-      "posted_at": 1796858256.3965204
-    },
-    {
-      "title": "Olmaliqlik o'quvchi viloyat olimpiadasida 3-o'rinni egalladi",
-      "summary": "Olmaliq shahridagi «Buxoro maktabi» 10-sinf o'quvchisi Abbos Anvarov «Davlat va huquq asoslari» fanidan viloyat olimpiadasida 95 ball bilan 3-o'rinni qo'lga kiritdi.",
-      "norm_title": "olmaliqlik oquvchi viloyat olimpiadasida 3orinni egalladi",
-      "topic_key": "olimpiada-yutugi-buxoro-maktabi",
-      "stems": [
-        "egall",
-        "rin",
-        "quvch",
-        "olimpia"
-      ],
-      "posted_at": 1796901470.2749643
-    },
     {
       "title": "2029-yilda dollar kursi 14 ming so'mga yetishi kutilmoqda",
       "summary": "Yevroosiyo taraqqiyot banki prognoziga ko'ra, O'zbekistonda dollar kursi 2027-yilda 12 500 so'm, 2029-yilga kelib esa 14 000 so'mga yetishi kutilmoqda.",
@@ -4073,6 +3996,104 @@
         "beminnat"
       ],
       "posted_at": 1798228991.662047
+    },
+    {
+      "title": "Yoqilg'i uchun 12 foizlik keshbek tizimi ishga tushdi",
+      "summary": "\"Soliq\" mobil ilovasida o'zini o'zi band qilgan taksichilar, kuryerlar va yuk tashuvchilar uchun benzin hamda propan xarididan 12% keshbek qaytarish xizmati yo'lga qo'yildi.",
+      "norm_title": "yoqilgi uchun 12 foizlik keshbek tizimi ishga tushdi",
+      "topic_key": "soliq-yoqilgi-keshbek",
+      "stems": [
+        "foiz",
+        "yoqilg",
+        "tush",
+        "keshbek",
+        "ish",
+        "tizim"
+      ],
+      "posted_at": 1798280913.22416
+    },
+    {
+      "title": "Olmaliqda kuz-qish mavsumi uchun shahar shtabi tashkil etildi",
+      "summary": "Olmaliq shahrida kommunal muammolarni tezkor bartaraf etish maqsadida 24/7 ishlaydigan shahar shtabi va tegishli xizmatlarning telefon raqamlari e'lon qilindi.",
+      "norm_title": "olmaliqda kuzqish mavsumi uchun shahar shtabi tashkil etildi",
+      "topic_key": "olmaliq-kuz-qish-shtabi",
+      "stems": [
+        "qish",
+        "kuz",
+        "mavsum",
+        "shtab",
+        "tashkil"
+      ],
+      "posted_at": 1798280949.7044413
+    },
+    {
+      "title": "SMS-kod so'ralganda ehtiyot bo'ling: Kiberxavfsizlik bo'yicha ogohlantirish",
+      "summary": "Tanishlardan kelgan shubhali fayl yoki SMS-kod so'rovlariga shoshilmasdan baho bering, maxfiy kodlarni hech kimga bermang va akkauntingiz xavfsizligini tekshiring.",
+      "norm_title": "smskod soralganda ehtiyot boling kiberxavfsizlik boyicha ogohlantirish",
+      "topic_key": "kiberxavfsizlik-sms-kod-ogohlantirish",
+      "stems": [
+        "kod",
+        "sms",
+        "yicha",
+        "ogohlan",
+        "ral",
+        "ling",
+        "ehtiyot",
+        "kiberxavfsiz"
+      ],
+      "posted_at": 1798281025.0667772
+    },
+    {
+      "title": "Mahalla telekanali Olmaliqda reportaj tayyorladi",
+      "summary": "“Mahalla” telekanalining “Qishloq hayoti” ko‘rsatuvi ijodiy jamoasi Olmaliq shahridagi “Terekli” mahallasida bo‘lib, aholining turmush tarzi haqida reportaj tayyorladi.",
+      "norm_title": "mahalla telekanali olmaliqda reportaj tayyorladi",
+      "topic_key": "terekli-mahallasi-reportaj",
+      "stems": [
+        "reportaj",
+        "tayyorl",
+        "telekanal",
+        "mahalla"
+      ],
+      "posted_at": 1798281097.7292063
+    },
+    {
+      "title": "Prezident Yangi Oʻzbekistonning qudrati haqida gapirdi",
+      "summary": "Davlat rahbari erishilgan natijalar xalqimizning xalqaro maydondagi nufuzini oshirib, Vatanimizni har qachongidan ham qudratli qilayotganini ta'kidladi.",
+      "norm_title": "prezident yangi oʻzbekistonning qudrati haqida gapirdi",
+      "topic_key": "prezident-yangi-ozbekiston",
+      "stems": [
+        "gapir",
+        "ozbekiston",
+        "prezident",
+        "qudrat"
+      ],
+      "posted_at": 1798281149.520844
+    },
+    {
+      "title": "Pedagoglarga 100 foizgacha ustama to'lanadi",
+      "summary": "Hukumat qaroriga ko'ra, texnikum, akademik litsey o'qituvchilari hamda sertifikati bor pedagoglarga 40 foizdan 100 foizgacha ustama va qo'shimcha haq to'lash tartibi tasdiqlandi.",
+      "norm_title": "pedagoglarga 100 foizgacha ustama tolanadi",
+      "topic_key": "oqituvchi-ustama-haq",
+      "stems": [
+        "100",
+        "lan",
+        "pedagog",
+        "foizgacha",
+        "ustama"
+      ],
+      "posted_at": 1798281219.8566844
+    },
+    {
+      "title": "O'zbekistonda yillar nomlanishi tarixi",
+      "summary": "Mamlakatimizda 1997 yildan buyon an'anaviy tarzda har bir yilga ustuvor yo'nalishlar bo'yicha maxsus nomlar berib kelinmoqda.",
+      "norm_title": "ozbekistonda yillar nomlanishi tarixi",
+      "topic_key": "yil-nomlari-tarixi",
+      "stems": [
+        "zbekiston",
+        "nomlan",
+        "tarix"
+      ],
+      "posted_at": 1798281282.5472622
     }
   ]
 }
