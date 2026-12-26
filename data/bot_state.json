@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87641,
-    "ao_agmk": 51456,
-    "olmaliqshaharpressa": 14447,
-    "olmaliq": 45027
+    "olmaliqhayoti": 87655,
+    "ao_agmk": 51459,
+    "olmaliqshaharpressa": 14449,
+    "olmaliq": 45029
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -1142,99 +1142,23 @@
     "olmaliq:45016": 1798281255.821973,
     "olmaliq:45017": 1798281260.6272886,
     "olmaliq:45018": 1798281279.5511239,
-    "olmaliq:45027": 1798281282.5431955
+    "olmaliq:45027": 1798281282.5431955,
+    "olmaliqhayoti:87642": 1798303354.0199718,
+    "olmaliqhayoti:87649": 1798303362.799877,
+    "olmaliqhayoti:87650": 1798303387.7161705,
+    "olmaliqhayoti:87652": 1798303391.3189669,
+    "olmaliqhayoti:87653": 1798303394.3313997,
+    "olmaliqhayoti:87654": 1798303405.2537193,
+    "olmaliqhayoti:87655": 1798303409.21537,
+    "ao_agmk:51457": 1798303412.682926,
+    "ao_agmk:51458": 1798303412.6915448,
+    "ao_agmk:51459": 1798303420.0035486,
+    "olmaliqshaharpressa:14448": 1798303424.7778375,
+    "olmaliqshaharpressa:14449": 1798303434.9545577,
+    "olmaliq:45028": 1798303441.904623,
+    "olmaliq:45029": 1798303447.9145405
   },
   "posted_articles": [
-    {
-      "title": "2029-yilda dollar kursi 14 ming so'mga yetishi kutilmoqda",
-      "summary": "Yevroosiyo taraqqiyot banki prognoziga ko'ra, O'zbekistonda dollar kursi 2027-yilda 12 500 so'm, 2029-yilga kelib esa 14 000 so'mga yetishi kutilmoqda.",
-      "norm_title": "2029yilda dollar kursi 14 ming somga yetishi kutilmoqda",
-      "topic_key": "dollar-kursi-prognozi",
-      "stems": [
-        "2029",
-        "kut",
-        "mga",
-        "yet",
-        "kur",
-        "dol",
-        "ming"
-      ],
-      "posted_at": 1796901486.163224
-    },
-    {
-      "title": "Yangi uy topshirish muddati kechiksa, quruvchilar javobgar bo'ladi",
-      "summary": "Senatorlar qurilishda eskrou tizimiga oid qonunni ma'qulladi. Endi obyektni topshirish 3 oydan ortiq kechiksa, quruvchi qonun oldida javob beradi.",
-      "norm_title": "yangi uy topshirish muddati kechiksa quruvchilar javobgar boladi",
-      "topic_key": "qurilish-eskrou-qonun",
-      "stems": [
-        "kechiksa",
-        "quruvch",
-        "lad",
-        "javobgar",
-        "topshir",
-        "muddat"
-      ],
-      "posted_at": 1796901498.5770917
-    },
-    {
-      "title": "10-dekabr – O'zbekiston Respublikasi Davlat madhiyasi qabul qilingan kun",
-      "summary": "1992-yil 10-dekabr kuni Mutal Burxonov musiqasi hamda Abdulla Oripov she'ri asosida yaratilgan O'zbekiston Respublikasi Davlat madhiyasi qabul qilingan.",
-      "norm_title": "10dekabr  ozbekiston respublikasi davlat madhiyasi qabul qilingan kun",
-      "topic_key": "davlat-madhiyasi-kuni",
-      "stems": [
-        "davlat",
-        "kun",
-        "respubl",
-        "madhiya",
-        "qabul",
-        "zbekiston",
-        "dekabr"
-      ],
-      "posted_at": 1796901513.2574818
-    },
-    {
-      "title": "AGMKda mahalliylashtirish dasturi natijalari ma'lum qilindi",
-      "summary": "Olmaliq KMKda ishlab chiqarishni mahalliylashtirish, import qaramligini kamaytirish va sanoat kooperatsiyasini rivojlantirish bo'yicha amalga oshirilgan ishlar sarhisob qilindi.",
-      "norm_title": "agmkda mahalliylashtirish dasturi natijalari malum qilindi",
-      "topic_key": "agmk-mahalliylashtirish-dasturi",
-      "stems": [
-        "dastur",
-        "lum",
-        "agmk",
-        "natija",
-        "mahalliylash"
-      ],
-      "posted_at": 1796901522.1452885
-    },
-    {
-      "title": "Olmaliqda beg'araz qon topshirish aksiyasi o'tkazildi",
-      "summary": "AGMK Yoshlar ittifoqi va Xotin-qizlar kengashi tashabbusi bilan o'tkazilgan aksiyada 60 dan ortiq ko'ngillilardan qariyb 30 litr qon yig'ildi.",
-      "norm_title": "olmaliqda begaraz qon topshirish aksiyasi otkazildi",
-      "topic_key": "agmk-donorlik-aksiya",
-      "stems": [
-        "qon",
-        "araz",
-        "beg",
-        "aksiya",
-        "tkazil",
-        "topshir"
-      ],
-      "posted_at": 1796901588.1791823
-    },
-    {
-      "title": "Ko'ngil aynishini dorilarsiz to'xtatish usuli",
-      "summary": "Bilakdagi Nay-Guan nuqtasini 2-3 daqiqa davomida massaj qilish ko'ngil aynishi hissini dorilarsiz qoldirishga yordam beradi.",
-      "norm_title": "kongil aynishini dorilarsiz toxtatish usuli",
-      "topic_key": "kongil-aynishini-qoldirish",
-      "stems": [
-        "usul",
-        "ngil",
-        "ayn",
-        "xtat",
-        "dorilarsiz"
-      ],
-      "posted_at": 1796901663.728243
-    },
     {
       "title": "O'zbekistonda mehmonxonalar uchun 50% gacha chegirmalar e'lon qilindi",
       "summary": "15-dekabrdan 28-fevralgacha o'tkaziladigan \"Qishki mehmondostlik\" aksiyasi doirasida mehmonxona narxlariga 30% dan 50% gacha chegirmalar beriladi.",
@@ -4094,6 +4018,87 @@
         "tarix"
       ],
       "posted_at": 1798281282.5472622
+    },
+    {
+      "title": "AGMK ilgor xodimlarni taqdirladi",
+      "summary": "Olmaliq kon-metalurgiya kombinati Yangi yil bayrami munosabati bilan o'z ishida faollik ko'rsatgan xodimlarni taqdirlab, bayram tadbirini tashkil etdi.",
+      "norm_title": "agmk ilgor xodimlarni taqdirladi",
+      "topic_key": "agmk-xodimlar-taqdirlash",
+      "stems": [
+        "ilgor",
+        "agmk",
+        "xodim",
+        "taqdirl"
+      ],
+      "posted_at": 1798303354.024339
+    },
+    {
+      "title": "Prezident elektr energiyasini tejashga chaqirdi",
+      "summary": "Prezident Murojaatnomasida elektr ta'minotidagi muammolarga to'xtalib, aholini energiyani tejashga va uyda bittadan televizor ko'rishga chaqirdi.",
+      "norm_title": "prezident elektr energiyasini tejashga chaqirdi",
+      "topic_key": "prezident-elektr-tejash",
+      "stems": [
+        "chaqir",
+        "elektr",
+        "energiya",
+        "prezident",
+        "tejash"
+      ],
+      "posted_at": 1798303362.8042812
+    },
+    {
+      "title": "Telegram Premium aldovlaridan ogoh bo'ling",
+      "summary": "Toshkent shahar IIBB bayram arafasida tarqalayotgan 'bepul Telegram Premium' va sovg'a haqidagi soxta havolalar orqali akkauntlarni o'g'irlash holatlaridan ogohlantirdi.",
+      "norm_title": "telegram premium aldovlaridan ogoh boling",
+      "topic_key": "telegram-premium-firibgarlik",
+      "stems": [
+        "premium",
+        "ling",
+        "aldov",
+        "telegram",
+        "ogoh"
+      ],
+      "posted_at": 1798303391.3233392
+    },
+    {
+      "title": "Oltin olma xiyobonida Yangi yil tomoshalari davom etmoqda",
+      "summary": "Olmaliqdagi “Oltin olma” xiyobonida bolajonlar uchun ertak qahramonlari ishtirokida quvnoq konsert va ko'ngilochar dasturlar namoyish etilmoqda.",
+      "norm_title": "oltin olma xiyobonida yangi yil tomoshalari davom etmoqda",
+      "topic_key": "olmaliq-yangi-yil-xiyobon",
+      "stems": [
+        "davom",
+        "olma",
+        "etmoq",
+        "xiyobon",
+        "oltin",
+        "tomosha"
+      ],
+      "posted_at": 1798303409.2197516
+    },
+    {
+      "title": "O‘zbekistonda mavsumiy gripp tarqalmoqda",
+      "summary": "SSV ma'lumotiga ko'ra, qish boshlanishi bilan gripp va O‘RVI bilan kasallanish ko'paygan, biroq shifoxonalarda joy yetarli va vaziyat nazorat ostida.",
+      "norm_title": "ozbekistonda mavsumiy gripp tarqalmoqda",
+      "topic_key": "mavsumiy-gripp-ssv",
+      "stems": [
+        "gripp",
+        "zbekiston",
+        "tarqal",
+        "mavsumiy"
+      ],
+      "posted_at": 1798303441.9089785
+    },
+    {
+      "title": "Olmaliq shahri uchun kunlik namoz vaqtlari",
+      "summary": "27-dekabr, yakshanba kuni Olmaliq shahri uchun namoz vaqtlari e'lon qilindi.",
+      "norm_title": "olmaliq shahri uchun kunlik namoz vaqtlari",
+      "topic_key": "namoz-vaqtlari-olmaliq",
+      "stems": [
+        "vaqt",
+        "shahr",
+        "namoz"
+      ],
+      "posted_at": 1798303447.9189157
     }
   ]
 }
