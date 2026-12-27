@@ -1,6 +1,6 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87661,
+    "olmaliqhayoti": 87662,
     "ao_agmk": 51468,
     "olmaliqshaharpressa": 14474,
     "olmaliq": 45044
@@ -1180,7 +1180,8 @@
     "olmaliqshaharpressa:14473": 1798389488.7052503,
     "olmaliqshaharpressa:14474": 1798389521.6940072,
     "olmaliq:45043": 1798389550.8281925,
-    "olmaliq:45044": 1798389586.3773103
+    "olmaliq:45044": 1798389586.3773103,
+    "olmaliqhayoti:87662": 1798405120.784763
   },
   "posted_articles": [
     {
