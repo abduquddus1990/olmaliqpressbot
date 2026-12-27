@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87656,
+    "olmaliqhayoti": 87658,
     "ao_agmk": 51459,
     "olmaliqshaharpressa": 14461,
-    "olmaliq": 45029
+    "olmaliq": 45030
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -1160,25 +1160,12 @@
     "olmaliqhayoti:87656": 1798316563.303759,
     "olmaliqshaharpressa:14459": 1798316576.8406534,
     "olmaliqshaharpressa:14460": 1798316612.443135,
-    "olmaliqshaharpressa:14461": 1798316627.3484921
+    "olmaliqshaharpressa:14461": 1798316627.3484921,
+    "olmaliqhayoti:87657": 1798340083.811285,
+    "olmaliqhayoti:87658": 1798340086.7687645,
+    "olmaliq:45030": 1798340103.5355775
   },
   "posted_articles": [
-    {
-      "title": "Javohir Sindarov shaxmat bo'yicha jahon chempioni bo'ldi",
-      "summary": "21 yoshli o'zbekistonlik shaxmatchi Javohir Sindarov hindistonlik Gukeshni mag'lub etib, mutlaq jahon chempioni unvonini qo'lga kiritdi va 1 450 000 dollar mukofot jamg'armasiga ega chiqdi.",
-      "norm_title": "javohir sindarov shaxmat boyicha jahon chempioni boldi",
-      "topic_key": "javohir-sindarov-jahon-chempioni",
-      "stems": [
-        "javohir",
-        "jahon",
-        "chempio",
-        "sindarov",
-        "ldi",
-        "yicha",
-        "shaxmat"
-      ],
-      "posted_at": 1796963347.6794207
-    },
     {
       "title": "Shahmat toji O'zbekistonga kelmoqda",
       "summary": "Nufuzli shahmat toji mamlakatimizga olib kelinmoqda.",
@@ -4102,6 +4089,21 @@
         "riqnoma"
       ],
       "posted_at": 1798316627.3517926
+    },
+    {
+      "title": "2026-yilda doktorlik dissertatsiyalari qo'shimcha ekspertizadan o'tkaziladi",
+      "summary": "Vazir Turdimov 2026-yilda doktorlik dissertatsiyasini himoya qilgan talabgorlarning ilmiy ishlari kadrlar tayyorlash sifatini oshirish maqsadida qo'shimcha ekspertizadan o'tkazilishini ma'lum qildi.",
+      "norm_title": "2026yilda doktorlik dissertatsiyalari qoshimcha ekspertizadan otkaziladi",
+      "topic_key": "doktorlik-dissertatsiyasi-ekspertiza",
+      "stems": [
+        "ekspertiza",
+        "shimcha",
+        "2026",
+        "tkaz",
+        "dissertatsiya",
+        "doktor"
+      ],
+      "posted_at": 1798340103.5388606
     }
   ]
 }
