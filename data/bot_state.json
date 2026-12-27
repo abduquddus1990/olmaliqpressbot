@@ -2,8 +2,8 @@
   "channel_pointers": {
     "olmaliqhayoti": 87661,
     "ao_agmk": 51468,
-    "olmaliqshaharpressa": 14470,
-    "olmaliq": 45042
+    "olmaliqshaharpressa": 14474,
+    "olmaliq": 45044
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -1174,40 +1174,15 @@
     "olmaliq:45031": 1798364451.2690058,
     "olmaliq:45032": 1798364471.679185,
     "olmaliq:45033": 1798364489.492279,
-    "olmaliq:45042": 1798364510.5104022
+    "olmaliq:45042": 1798364510.5104022,
+    "olmaliqshaharpressa:14471": 1798389441.9597352,
+    "olmaliqshaharpressa:14472": 1798389455.4932053,
+    "olmaliqshaharpressa:14473": 1798389488.7052503,
+    "olmaliqshaharpressa:14474": 1798389521.6940072,
+    "olmaliq:45043": 1798389550.8281925,
+    "olmaliq:45044": 1798389586.3773103
   },
   "posted_articles": [
-    {
-      "title": "Fuqarolar uchun muhim ishonch va ijtimoiy xizmat raqamlari",
-      "summary": "Ijtimoiy xizmatlar (1140), tazyiq va zo'ravonlik (1146), ijtimoiy karta (1070) hamda murojaatlar uchun (71-202-06-00) ishonch telefonlari faoliyat yuritmoqda.",
-      "norm_title": "fuqarolar uchun muhim ishonch va ijtimoiy xizmat raqamlari",
-      "topic_key": "ijtimoiy-xizmat-ishonch-raqamlari",
-      "stems": [
-        "raqam",
-        "xizmat",
-        "ijtimoiy",
-        "ishonch",
-        "fuqaro",
-        "muhim"
-      ],
-      "posted_at": 1797023670.20506
-    },
-    {
-      "title": "Avtobus oldidan yo'lni kesib o'tish nima uchun xavfli?",
-      "summary": "To'xtab turgan avtobus haydovchi va piyodaning ko'rish maydonini cheklab, jiddiy YTHlarga sabab bo'lishi mumkin. Yo'lni faqat maxsus piyodalar o'tish joyidan kesib o'ting.",
-      "norm_title": "avtobus oldidan yolni kesib otish nima uchun xavfli",
-      "topic_key": "piyoda-xavfsizligi-avtobus",
-      "stems": [
-        "lni",
-        "tish",
-        "nima",
-        "kesib",
-        "xavfl",
-        "avtobus",
-        "old"
-      ],
-      "posted_at": 1797023705.3539054
-    },
     {
       "title": "Angrenda AGMK rahbariyatining sayyor qabuli bo'lib o'tdi",
       "summary": "Angren kon boshqarmasi ma'muriy binosida \"Olmaliq KMK\" AJ rahbariyatining navbatdagi sayyor qabuli o‘tkazildi.",
@@ -4121,6 +4096,34 @@
         "kam"
       ],
       "posted_at": 1798364451.2726793
+    },
+    {
+      "title": "Buxorodagi yangi quduqdan sanoat miqyosida gaz olindi",
+      "summary": "\"O'zbekneftgaz\" AJ Buxoro viloyatidagi \"Shimoliy Suzma\" konida burg'ilangan yangi quduqdan kuniga 200 ming kub metr tabiiy gaz ola boshladi. Quduq 27-dekabr kuni gaz uzatish tarmog'iga ulanadi.",
+      "norm_title": "buxorodagi yangi quduqdan sanoat miqyosida gaz olindi",
+      "topic_key": "buxoro-gaz-qudug-ochildi",
+      "stems": [
+        "quduq",
+        "sanoat",
+        "buxoro",
+        "olin",
+        "miqyo",
+        "gaz"
+      ],
+      "posted_at": 1798389521.698462
+    },
+    {
+      "title": "Qishki ta'til uzaytirilishi haqida xabarlar tarqaldi",
+      "summary": "Keskin sovuq va MERS virusi tarqalishi sababli ta'lim muassasalarida ta'til uzaytirilishi kutilmoqda, biroq rasmiy tasdiq hozircha mavjud emas.",
+      "norm_title": "qishki tatil uzaytirilishi haqida xabarlar tarqaldi",
+      "topic_key": "qishki-tatil-uzaytirilishi",
+      "stems": [
+        "qishk",
+        "til",
+        "uzay",
+        "tarqal"
+      ],
+      "posted_at": 1798389550.8326232
     }
   ]
 }
