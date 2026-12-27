@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87658,
-    "ao_agmk": 51459,
-    "olmaliqshaharpressa": 14461,
-    "olmaliq": 45030
+    "olmaliqhayoti": 87661,
+    "ao_agmk": 51468,
+    "olmaliqshaharpressa": 14470,
+    "olmaliq": 45042
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -1163,51 +1163,20 @@
     "olmaliqshaharpressa:14461": 1798316627.3484921,
     "olmaliqhayoti:87657": 1798340083.811285,
     "olmaliqhayoti:87658": 1798340086.7687645,
-    "olmaliq:45030": 1798340103.5355775
+    "olmaliq:45030": 1798340103.5355775,
+    "olmaliqhayoti:87659": 1798364310.0706713,
+    "olmaliqhayoti:87660": 1798364344.0099645,
+    "olmaliqhayoti:87661": 1798364372.619033,
+    "ao_agmk:51468": 1798364381.0069437,
+    "olmaliqshaharpressa:14462": 1798364396.4230385,
+    "olmaliqshaharpressa:14463": 1798364426.6533887,
+    "olmaliqshaharpressa:14470": 1798364437.8228493,
+    "olmaliq:45031": 1798364451.2690058,
+    "olmaliq:45032": 1798364471.679185,
+    "olmaliq:45033": 1798364489.492279,
+    "olmaliq:45042": 1798364510.5104022
   },
   "posted_articles": [
-    {
-      "title": "Shahmat toji O'zbekistonga kelmoqda",
-      "summary": "Nufuzli shahmat toji mamlakatimizga olib kelinmoqda.",
-      "norm_title": "shahmat toji ozbekistonga kelmoqda",
-      "topic_key": "shahmat-toji-ozbekiston",
-      "stems": [
-        "zbekiston",
-        "toj",
-        "shahmat",
-        "kel"
-      ],
-      "posted_at": 1796963358.3385735
-    },
-    {
-      "title": "Chimyon ilk qorga burkandi",
-      "summary": "Bugun Chimyon tog'lariga ilk qor yog'ib, go'zal qishki manzara hosil qildi.",
-      "norm_title": "chimyon ilk qorga burkandi",
-      "topic_key": "chimyon-ilk-qor",
-      "stems": [
-        "qor",
-        "chimyon",
-        "ilk",
-        "bur"
-      ],
-      "posted_at": 1796963406.9569683
-    },
-    {
-      "title": "Tish og'rig'ini uy sharoitida qanday qoldirish mumkin",
-      "summary": "1 stakan issiq suvga 1 choy qoshiq soda, bir chimdim tuz va bir necha tomchi yod qo'shib tayyorlangan eritma bilan og'izni chaying.",
-      "norm_title": "tish ogrigini uy sharoitida qanday qoldirish mumkin",
-      "topic_key": "tish-ogrigi-usuli",
-      "stems": [
-        "mumkin",
-        "qanday",
-        "tish",
-        "rig",
-        "qoldir",
-        "sharoit",
-        "ini"
-      ],
-      "posted_at": 1796963419.2100182
-    },
     {
       "title": "Fuqarolar uchun muhim ishonch va ijtimoiy xizmat raqamlari",
       "summary": "Ijtimoiy xizmatlar (1140), tazyiq va zo'ravonlik (1146), ijtimoiy karta (1070) hamda murojaatlar uchun (71-202-06-00) ishonch telefonlari faoliyat yuritmoqda.",
@@ -4104,6 +4073,54 @@
         "doktor"
       ],
       "posted_at": 1798340103.5388606
+    },
+    {
+      "title": "Ko'rish qobiliyatini tiklaydigan 2 millimetrli quyosh paneli yaratildi",
+      "summary": "PRIMA implanti ko'z to'r pardasi ostiga o me'yorida o'rnatilib, tasvirni miyaga elektr impulslari sifatida uzatadi va 80 foizdan ortiq bemorlarda ko'rish qobiliyatini yaxshiladi.",
+      "norm_title": "korish qobiliyatini tiklaydigan 2 millimetrli quyosh paneli yaratildi",
+      "topic_key": "prima-koz-implanti",
+      "stems": [
+        "yaratil",
+        "panel",
+        "qobiliyat",
+        "tikla",
+        "quyosh",
+        "millimetrl",
+        "rish"
+      ],
+      "posted_at": 1798364372.6247823
+    },
+    {
+      "title": "Olmaliqda xotin-qizlarni qo'llab-quvvatlash bo'yicha ustuvor vazifalar belgilandi",
+      "summary": "Olmaliq shahar hokimi o'rinbosari Gulnoza Sabriyeva shaharda ayollar bandligini ta'minlash, ularni kasb-hunarga o'qitish va huquqiy himoyasini kuchaytirish borasidagi ustuvor rejalarni ma'lum qildi.",
+      "norm_title": "olmaliqda xotinqizlarni qollabquvvatlash boyicha ustuvor vazifalar belgilandi",
+      "topic_key": "olmaliq-xotin-qizlar-tashabbusi",
+      "stems": [
+        "ustuvor",
+        "llab",
+        "qiz",
+        "xotin",
+        "yicha",
+        "belgilan",
+        "quvvatlash",
+        "vazifa"
+      ],
+      "posted_at": 1798364396.4266517
+    },
+    {
+      "title": "Haftada kamida 5 marta miriqib kulish tavsiya etildi",
+      "summary": "Shifokorlarning ta'kidlashicha, kulgi immunitetni mukammallashtiradi, stressni kamaytiradi hamda yurak va qon tomirlari salomatligini yaxshilaydi.",
+      "norm_title": "haftada kamida 5 marta miriqib kulish tavsiya etildi",
+      "topic_key": "kulgi-salomatlik-tavsiya",
+      "stems": [
+        "miriqib",
+        "hafta",
+        "kul",
+        "tavsiya",
+        "marta",
+        "kam"
+      ],
+      "posted_at": 1798364451.2726793
     }
   ]
 }
