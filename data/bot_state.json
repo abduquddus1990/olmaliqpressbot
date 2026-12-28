@@ -1,8 +1,8 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87669,
-    "ao_agmk": 51485,
-    "olmaliqshaharpressa": 14475,
+    "olmaliqhayoti": 87681,
+    "ao_agmk": 51488,
+    "olmaliqshaharpressa": 14501,
     "olmaliq": 45058
   },
   "processed_messages": {
@@ -1200,116 +1200,23 @@
     "olmaliq:45047": 1798442833.4595022,
     "olmaliq:45048": 1798442838.5606694,
     "olmaliq:45049": 1798442850.1624968,
-    "olmaliq:45058": 1798442850.171777
+    "olmaliq:45058": 1798442850.171777,
+    "olmaliqhayoti:87670": 1798480899.5947492,
+    "olmaliqhayoti:87675": 1798480929.3815084,
+    "olmaliqhayoti:87676": 1798480929.3883224,
+    "olmaliqhayoti:87677": 1798480953.151822,
+    "olmaliqhayoti:87678": 1798480956.2367687,
+    "olmaliqhayoti:87679": 1798480965.7677677,
+    "olmaliqhayoti:87680": 1798481003.0590172,
+    "olmaliqhayoti:87681": 1798481022.6834826,
+    "ao_agmk:51486": 1798481043.097433,
+    "ao_agmk:51487": 1798481050.0037978,
+    "ao_agmk:51488": 1798481087.683605,
+    "olmaliqshaharpressa:14490": 1798481118.0091984,
+    "olmaliqshaharpressa:14500": 1798481337.6827772,
+    "olmaliqshaharpressa:14501": 1798481377.0476153
   },
   "posted_articles": [
-    {
-      "title": "Olmaliqning \"Chambil\" mahallasida yangi transformator o'rnatildi",
-      "summary": "Olmaliq shahar elektr ta'minoti korxonasi xodimlari tomonidan \"Chambil\" MFYdagi 100-sonli transformator yuqori quvvatli zamonaviy qurilmaga almashtirildi.",
-      "norm_title": "olmaliqning chambil mahallasida yangi transformator ornatildi",
-      "topic_key": "chambil-transformator-yangilandi",
-      "stems": [
-        "mahalla",
-        "rnatil",
-        "chambil",
-        "transformator"
-      ],
-      "posted_at": 1797023797.8521001
-    },
-    {
-      "title": "Zo'ravonlikka nisbatan murosasiz munosabat shakllantirilmoqda",
-      "summary": "Jamiyatda xotin-qizlar va bolalarni zo'ravonlikdan himoya qilish hamda zo'ravonlik holatlarining oldini olishga qaratilgan profilaktik va huquqiy chora-tadbirlar kuchaytirilmoqda.",
-      "norm_title": "zoravonlikka nisbatan murosasiz munosabat shakllantirilmoqda",
-      "topic_key": "zoravonlikka-qarshi-kurasish",
-      "stems": [
-        "ravon",
-        "murosasiz",
-        "nisbatan",
-        "munosabat",
-        "shakllan"
-      ],
-      "posted_at": 1797023806.1439884
-    },
-    {
-      "title": "Olmaliqda gaz ta'minoti va bosimi doimiy nazoratga olindi",
-      "summary": "\"Olmaliqshahargaz\" bo'limi aholini uzluksiz gaz bilan ta'minlash uchun gaz taqsimlash nuqtalarini nazorat qilib, kamchiliklarni bartaraf etmoqda. Murojaat uchun: 55-903-27-16, 55-903-54-30.",
-      "norm_title": "olmaliqda gaz taminoti va bosimi doimiy nazoratga olindi",
-      "topic_key": "olmaliq-gaz-taminoti",
-      "stems": [
-        "bosim",
-        "doimiy",
-        "gaz",
-        "nazorat",
-        "minot",
-        "olin"
-      ],
-      "posted_at": 1797023820.2540255
-    },
-    {
-      "title": "Shavkat Mirziyoyev G20 sammitida ishtirok etish uchun AQShga boradi",
-      "summary": "Oʻzbekiston Prezidenti Donald Trampning taklifiga binoan 12-15-dekabr kunlari AQShda oʻtkaziladigan “Yigirmatalik guruhi” (G20) sammitida qatnashadi.",
-      "norm_title": "shavkat mirziyoyev g20 sammitida ishtirok etish uchun aqshga boradi",
-      "topic_key": "mirziyoyev-aqsh-g20",
-      "stems": [
-        "shavkat",
-        "ishtirok",
-        "g20",
-        "sammit",
-        "mirziyoyev",
-        "aqsh",
-        "bor",
-        "etish"
-      ],
-      "posted_at": 1797023827.6103613
-    },
-    {
-      "title": "OTMga kirish uchun maktabdagi yakuniy imtihon ballari yetarli bo'lishi kutilmoqda",
-      "summary": "2027/2028 o'quv yilidan maktabni bitirish va OTMlarga kirish uchun yagona davlat imtihoni joriy etilishi kutilmoqda. Yangi tartib dastlab Toshkent va Navoiy viloyatlarida sinovdan o'tkaziladi.",
-      "norm_title": "otmga kirish uchun maktabdagi yakuniy imtihon ballari yetarli bolishi kutilmoqda",
-      "topic_key": "yagona-davlat-imtihoni",
-      "stems": [
-        "maktab",
-        "otm",
-        "imtihon",
-        "yakuniy",
-        "lish",
-        "bal",
-        "kut",
-        "yetarl",
-        "kir"
-      ],
-      "posted_at": 1797023836.2083838
-    },
-    {
-      "title": "AGMKda chiqindisiz ishlab chiqarish tizimi yo'lga qo'yildi",
-      "summary": "Olmaliq KMK Markaziy ta'mirlash-mexanika zavodida metall parchalarini qayta ishlash va resurslarni tejashga qaratilgan yangi tizim amaliyotga joriy etildi.",
-      "norm_title": "agmkda chiqindisiz ishlab chiqarish tizimi yolga qoyildi",
-      "topic_key": "agmk-metall-qayta-ishlash",
-      "stems": [
-        "ishlab",
-        "agmk",
-        "tizim",
-        "chiqar",
-        "lga",
-        "chiqindisiz"
-      ],
-      "posted_at": 1797073865.7794404
-    },
-    {
-      "title": "Prezident G20 sammitida qatnashish uchun Mayamiga keldi",
-      "summary": "O'zbekiston Prezidenti rafiqasi bilan birgalikda G20 sammitida ishtirok etish uchun Mayami shahriga tashrif buyurdi.",
-      "norm_title": "prezident g20 sammitida qatnashish uchun mayamiga keldi",
-      "topic_key": "prezident-g20-sammiti",
-      "stems": [
-        "g20",
-        "sammit",
-        "prezident",
-        "kel",
-        "mayam",
-        "qatnash"
-      ],
-      "posted_at": 1797073975.5266101
-    },
     {
       "title": "Kiberjinoyatchilikdan ogoh bo'ling",
       "summary": "Olmaliq shahar IIB boshlig'i fuqarolarni internet tarmoqlarida firibgarlardan ehtiyot bo'lishga, bank karta ma'lumotlarini sir saqlashga va shubhali havolalarga kirmaslikka chaqirdi.",
@@ -4137,6 +4044,111 @@
         "taqdim"
       ],
       "posted_at": 1798442745.6020525
+    },
+    {
+      "title": "Chorvachilik va yaylovlarni rivojlantirish uchun yangi grant va kreditlar ajratiladi",
+      "summary": "Fransiya taraqqiyot agentligi va Evropa Ittifoqi ko'magida chorvachilik sohasini moliyalashtirish uchun kichik fermerlarga 100 ming evrogacha kredit va 40 foizgacha grant berilishi ma'lum qilindi.",
+      "norm_title": "chorvachilik va yaylovlarni rivojlantirish uchun yangi grant va kreditlar ajratiladi",
+      "topic_key": "chorvachilik-grant-kredit",
+      "stems": [
+        "grant",
+        "rivojlan",
+        "kredit",
+        "ajrat",
+        "yaylov",
+        "chorvach"
+      ],
+      "posted_at": 1798480965.7708776
+    },
+    {
+      "title": "Maktab va bog'chalarga o'qituvchilar tanlov asosida ishga olinadi",
+      "summary": "2027 yil 1 iyuldan boshlab davlat maktablari va bog'chalariga pedagoglarni ishga qabul qilish yagona elektron platforma orqali ochiq tanlov asosida amalga oshiriladi.",
+      "norm_title": "maktab va bogchalarga oqituvchilar tanlov asosida ishga olinadi",
+      "topic_key": "pedagog-ishga-qabul-tartibi",
+      "stems": [
+        "bog",
+        "qituvch",
+        "maktab",
+        "aso",
+        "cha",
+        "olin",
+        "ish",
+        "tanlov"
+      ],
+      "posted_at": 1798481003.062203
+    },
+    {
+      "title": "Olmaliqda 29-dekabr ob-havosi va valyuta kurslari",
+      "summary": "29-dekabr kuni Olmaliqda havo harorati kunduzi +7°C, kechasi -2°C bo'ladi, yog'ingarchilik kutilmaydi. AQSh dollari kursi 12 186,46 so'mni tashkil etmoqda.",
+      "norm_title": "olmaliqda 29dekabr obhavosi va valyuta kurslari",
+      "topic_key": "ob-havo-valyuta-namoz",
+      "stems": [
+        "kurs",
+        "dekabr",
+        "havo",
+        "valyuta"
+      ],
+      "posted_at": 1798481022.686773
+    },
+    {
+      "title": "Kiberjinoyatdan jabr ko'rsangiz 1217 raqamiga murojaat qiling",
+      "summary": "Kiberjinoyat qurboni bo'lsangiz, mablag'laringizni saqlab qolish va jinoyatni fosh etish uchun dastlabki 24 soat ichida IIVning 1217 qisqa raqamiga qo'ng'iroq qiling.",
+      "norm_title": "kiberjinoyatdan jabr korsangiz 1217 raqamiga murojaat qiling",
+      "topic_key": "kiberjinoyat-1217-ishonch-telefoni",
+      "stems": [
+        "jabr",
+        "kiberjinoyat",
+        "qiling",
+        "rsangiz",
+        "murojaat",
+        "1217",
+        "raqam"
+      ],
+      "posted_at": 1798481043.1005964
+    },
+    {
+      "title": "Ta'lim tizimini takomillashtirish chora-tadbirlari muhokama qilindi",
+      "summary": "Prezident Shavkat Mirziyoyev oliy va kasbiy ta'lim tizimini rivojlantirish hamda ilm-fan sohasi bo'yicha o'tkazilgan taqdimot bilan tanishdi.",
+      "norm_title": "talim tizimini takomillashtirish choratadbirlari muhokama qilindi",
+      "topic_key": "talim-va-ilm-fan",
+      "stems": [
+        "chora",
+        "tadbir",
+        "tizim",
+        "lim",
+        "takomillash"
+      ],
+      "posted_at": 1798481087.6866937
+    },
+    {
+      "title": "Yoqilg'i va energiya resurslari bo'yicha yuzlab murojaatlar hal etildi",
+      "summary": "Dekabr oyida Energoinspeksiya botiga kelib tushgan 1 161 ta murojaatning 813 tasi ijobiy hal etildi. Fuqarolardan yoqilg'i sifati va ta'minotdagi muammolar yuzasidan murojaat qilish so'ralmoqda.",
+      "norm_title": "yoqilgi va energiya resurslari boyicha yuzlab murojaatlar hal etildi",
+      "topic_key": "energoinspeksiya-murojaat-dekabr",
+      "stems": [
+        "yuzlab",
+        "hal",
+        "yicha",
+        "yoqilg",
+        "energiya",
+        "resurs",
+        "murojaat"
+      ],
+      "posted_at": 1798481337.6860564
+    },
+    {
+      "title": "Toshkentda qalbaki 40 ming dollar savdosiga chek qo'yildi",
+      "summary": "DXX va bojxona xodimlari o'tkazgan tezkor tadbirda xorijdan keltirilgan qalbaki 40 ming dollarni 20 ming dollarga sotayotgan shaxs qo'lga olindi. Hozirda unga nisbatan jinoyat ishi qo'zg'atilgan.",
+      "norm_title": "toshkentda qalbaki 40 ming dollar savdosiga chek qoyildi",
+      "topic_key": "qalbaki-valyuta-savdosi",
+      "stems": [
+        "ming",
+        "dol",
+        "qalbak",
+        "savdo",
+        "chek"
+      ],
+      "posted_at": 1798481377.0507386
     }
   ]
 }
