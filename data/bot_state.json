@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87663,
-    "ao_agmk": 51468,
-    "olmaliqshaharpressa": 14474,
-    "olmaliq": 45044
+    "olmaliqhayoti": 87669,
+    "ao_agmk": 51485,
+    "olmaliqshaharpressa": 14475,
+    "olmaliq": 45058
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -1182,69 +1182,27 @@
     "olmaliq:45043": 1798389550.8281925,
     "olmaliq:45044": 1798389586.3773103,
     "olmaliqhayoti:87662": 1798405120.784763,
-    "olmaliqhayoti:87663": 1798418503.738461
+    "olmaliqhayoti:87663": 1798418503.738461,
+    "olmaliqhayoti:87664": 1798442703.9883378,
+    "olmaliqhayoti:87665": 1798442710.2139623,
+    "olmaliqhayoti:87666": 1798442713.6140573,
+    "olmaliqhayoti:87667": 1798442716.8474867,
+    "olmaliqhayoti:87668": 1798442724.7053325,
+    "olmaliqhayoti:87669": 1798442727.7182777,
+    "ao_agmk:51469": 1798442730.622853,
+    "ao_agmk:51470": 1798442735.7926736,
+    "ao_agmk:51474": 1798442742.359493,
+    "ao_agmk:51484": 1798442742.368307,
+    "ao_agmk:51485": 1798442745.5975375,
+    "olmaliqshaharpressa:14475": 1798442783.5854146,
+    "olmaliq:45045": 1798442787.5878797,
+    "olmaliq:45046": 1798442831.3219774,
+    "olmaliq:45047": 1798442833.4595022,
+    "olmaliq:45048": 1798442838.5606694,
+    "olmaliq:45049": 1798442850.1624968,
+    "olmaliq:45058": 1798442850.171777
   },
   "posted_articles": [
-    {
-      "title": "Angrenda AGMK rahbariyatining sayyor qabuli bo'lib o'tdi",
-      "summary": "Angren kon boshqarmasi ma'muriy binosida \"Olmaliq KMK\" AJ rahbariyatining navbatdagi sayyor qabuli o‘tkazildi.",
-      "norm_title": "angrenda agmk rahbariyatining sayyor qabuli bolib otdi",
-      "topic_key": "agmk-sayyor-qabul",
-      "stems": [
-        "lib",
-        "sayyor",
-        "agmk",
-        "angren",
-        "qabul",
-        "rahbariyat",
-        "tdi"
-      ],
-      "posted_at": 1797023752.9410594
-    },
-    {
-      "title": "OKMKda Yong'in xavfsizligi oyligi o'tkazilmoqda",
-      "summary": "Olmaliq KMKda 'Yong'in xavfsizligi oyligi'ni o'tkazish bo'yicha brifing bo'lib o'tdi. Unda kombinatning Favqulodda vaziyatlar bo'limi boshlig'i Adhamjon Ahrorov sohadagi muhim tadbirlar haqida ma'lumot berdi.",
-      "norm_title": "okmkda yongin xavfsizligi oyligi otkazilmoqda",
-      "topic_key": "okmk-yongin-xavfsizligi",
-      "stems": [
-        "oylig",
-        "okmk",
-        "yong",
-        "tkaz",
-        "xavfsiz"
-      ],
-      "posted_at": 1797023761.1504352
-    },
-    {
-      "title": "Ozbekistonda 14 ta yangi davlat mukofoti ta’sis etildi",
-      "summary": "Mamlakatda turli sohalardagi xizmatlarni e’tirof etish va rag‘batlantirishga qaratilgan 14 ta yangi qonun qabul qilinib, yangi orden va unvonlar joriy etildi.",
-      "norm_title": "ozbekistonda 14 ta yangi davlat mukofoti tasis etildi",
-      "topic_key": "yangi-davlat-mukofotlari",
-      "stems": [
-        "ozbekiston",
-        "mukofot",
-        "sis",
-        "davlat"
-      ],
-      "posted_at": 1797023774.3786268
-    },
-    {
-      "title": "Toshkentda ilk bor 'Dilxiroj' milliy raqs tanlovi bo'lib o'tdi",
-      "summary": "Madaniyat vazirligi hamda 'Olmaliq KMK' AJ hamkorligida o'tkazilgan tanlovda 1 000 dan ortiq ishtirokchilar orasidan saralangan 25 nafar iqtidorli raqqos taqdirlandi.",
-      "norm_title": "toshkentda ilk bor dilxiroj milliy raqs tanlovi bolib otdi",
-      "topic_key": "dilxiroj-raqs-tanlovi",
-      "stems": [
-        "lib",
-        "raqs",
-        "ilk",
-        "bor",
-        "dilxiroj",
-        "tanlov",
-        "milliy",
-        "tdi"
-      ],
-      "posted_at": 1797023787.40898
-    },
     {
       "title": "Olmaliqning \"Chambil\" mahallasida yangi transformator o'rnatildi",
       "summary": "Olmaliq shahar elektr ta'minoti korxonasi xodimlari tomonidan \"Chambil\" MFYdagi 100-sonli transformator yuqori quvvatli zamonaviy qurilmaga almashtirildi.",
@@ -4126,6 +4084,59 @@
         "tarqal"
       ],
       "posted_at": 1798389550.8326232
+    },
+    {
+      "title": "Arzon pyrotexnika vositalari firibgarligi",
+      "summary": "Yangi yil oldidan arzon pyrotexnika taklif qilib, oldindan to'lov olib aldrayotgan firibgarlar ko'paydi. Fuqarolardan shubhali taklifarga ishonmaslik va pul o'tkazmaslik so'ralmoqda.",
+      "norm_title": "arzon pyrotexnika vositalari firibgarligi",
+      "topic_key": "pyrotexnika-firibgarligi-ogohlantirish",
+      "stems": [
+        "vosita",
+        "pyrotex",
+        "arzon",
+        "firibgar"
+      ],
+      "posted_at": 1798442703.992668
+    },
+    {
+      "title": "Yangi yil bezaklari va archa narxlari qancha turadi",
+      "summary": "Yangi yilni bezatishda archaning narxi umumiy xarajatning uchdan bir qismidan oshmoqda, eng arzon bezaklar esa 40 ming so'mdan boshlanadi.",
+      "norm_title": "yangi yil bezaklari va archa narxlari qancha turadi",
+      "topic_key": "yangi-yil-bezak-narxlari",
+      "stems": [
+        "bezak",
+        "narx",
+        "qancha",
+        "archa",
+        "tur"
+      ],
+      "posted_at": 1798442716.8520083
+    },
+    {
+      "title": "Turkiya tajribasi: Ko'mirda ishlovchi qozonxonalar",
+      "summary": "Jurnalist Shuhrat Shokirjonov Turkiyadagi ko'mir yordamida bug' tayyorlovchi qozonxona faoliyati bilan tanishdi. Bunday markaziy isitish tizimlarini O'zbekistonda ham ommalashtirish mumkinligi ta'kidlandi.",
+      "norm_title": "turkiya tajribasi komirda ishlovchi qozonxonalar",
+      "topic_key": "turkiya-komir-qozonxona",
+      "stems": [
+        "turkiya",
+        "qozonxona",
+        "mir",
+        "tajriba",
+        "ishlovch"
+      ],
+      "posted_at": 1798442724.7098753
+    },
+    {
+      "title": "Prezident Murojaatnomasi taqdim etildi",
+      "summary": "Prezident Oliy Majlis va O‘zbekiston xalqiga yo‘llagan Murojaatnomasida mamlakatni rivojlantirishning eng ustuvor yo‘nalishlarini belgilab berdi.",
+      "norm_title": "prezident murojaatnomasi taqdim etildi",
+      "topic_key": "prezident-murojaatnomasi-ustuvor-yonalishlar",
+      "stems": [
+        "prezident",
+        "murojaatnoma",
+        "taqdim"
+      ],
+      "posted_at": 1798442745.6020525
     }
   ]
 }
