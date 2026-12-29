@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87681,
+    "olmaliqhayoti": 87682,
     "ao_agmk": 51488,
-    "olmaliqshaharpressa": 14501,
-    "olmaliq": 45058
+    "olmaliqshaharpressa": 14510,
+    "olmaliq": 45077
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -1214,35 +1214,22 @@
     "ao_agmk:51488": 1798481087.683605,
     "olmaliqshaharpressa:14490": 1798481118.0091984,
     "olmaliqshaharpressa:14500": 1798481337.6827772,
-    "olmaliqshaharpressa:14501": 1798481377.0476153
+    "olmaliqshaharpressa:14501": 1798481377.0476153,
+    "olmaliqhayoti:87682": 1798508274.166086,
+    "olmaliqshaharpressa:14502": 1798508309.008713,
+    "olmaliqshaharpressa:14504": 1798508312.5771258,
+    "olmaliqshaharpressa:14505": 1798508338.5746217,
+    "olmaliqshaharpressa:14510": 1798508355.9608307,
+    "olmaliq:45059": 1798508356.5969787,
+    "olmaliq:45063": 1798508356.6056702,
+    "olmaliq:45064": 1798508356.6141307,
+    "olmaliq:45065": 1798508356.6223192,
+    "olmaliq:45066": 1798508356.6304643,
+    "olmaliq:45067": 1798508390.3080678,
+    "olmaliq:45076": 1798508392.6849494,
+    "olmaliq:45077": 1798508404.5292993
   },
   "posted_articles": [
-    {
-      "title": "Kiberjinoyatchilikdan ogoh bo'ling",
-      "summary": "Olmaliq shahar IIB boshlig'i fuqarolarni internet tarmoqlarida firibgarlardan ehtiyot bo'lishga, bank karta ma'lumotlarini sir saqlashga va shubhali havolalarga kirmaslikka chaqirdi.",
-      "norm_title": "kiberjinoyatchilikdan ogoh boling",
-      "topic_key": "kiberjinoyat-ogohlik-olmaliq",
-      "stems": [
-        "kiberjinoyatch",
-        "ling",
-        "ogoh"
-      ],
-      "posted_at": 1797074013.1037908
-    },
-    {
-      "title": "Olmaliq shahridagi AYoQShlarda AI-92 benzin narxlari o'rganildi",
-      "summary": "Olmaliq shahridagi yoqilg'i quyish shoxobchalarida AI-92 markali benzin narxi 12 000 so'mdan 12 900 so'mgacha sotilayotgani aniqlandi.",
-      "norm_title": "olmaliq shahridagi ayoqshlarda ai92 benzin narxlari organildi",
-      "topic_key": "olmaliq-ai92-benzin-narxi",
-      "stems": [
-        "shahr",
-        "ayoqsh",
-        "narx",
-        "rganil",
-        "benzin"
-      ],
-      "posted_at": 1797130171.4834557
-    },
     {
       "title": "Toshkent viloyatida metan zapravkalarining ish grafigi e'lon qilindi",
       "summary": "Toshkent viloyati tuman va shaharlaridagi metan shoxobchalari ish soatlari bo'yicha maxsus jadval belgilandi.",
@@ -4149,6 +4136,35 @@
         "chek"
       ],
       "posted_at": 1798481377.0507386
+    },
+    {
+      "title": "Toshkent viloyati hokimi san'atkorlar bilan muloqot o'tkazdi",
+      "summary": "Toshkent viloyati hokimi Zoyir Mirzayev san'at va madaniyat sohasi vakillari, ijodkorlar hamda yoshlar ishtirokida kengaytirilgan uchrashuv o'tkazdi.",
+      "norm_title": "toshkent viloyati hokimi sanatkorlar bilan muloqot otkazdi",
+      "topic_key": "viloyat-hokimi-madaniyat",
+      "stems": [
+        "san",
+        "hokim",
+        "muloqot",
+        "atkor",
+        "tkaz"
+      ],
+      "posted_at": 1798508312.5816214
+    },
+    {
+      "title": "Olmaliq shahar IIB boshlig'i Kimyogar mahallasida o'rganish o'tkazdi",
+      "summary": "Olmaliq shahar IIB boshlig'i Sherzod Shermatov \"Kimyogar\" mahallasida aholi muammolari hamda xavfsizlik holatini o'rganib, mas'ullarga tegishli topshiriqlar berdi.",
+      "norm_title": "olmaliq shahar iib boshligi kimyogar mahallasida organish otkazdi",
+      "topic_key": "kimyogar-mahalla-organish",
+      "stems": [
+        "mahalla",
+        "boshlig",
+        "rgan",
+        "iib",
+        "kimyogar",
+        "tkaz"
+      ],
+      "posted_at": 1798508338.57923
     }
   ]
 }
