@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87682,
-    "ao_agmk": 51488,
-    "olmaliqshaharpressa": 14510,
-    "olmaliq": 45077
+    "olmaliqhayoti": 87689,
+    "ao_agmk": 51512,
+    "olmaliqshaharpressa": 14515,
+    "olmaliq": 45082
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -1227,69 +1227,28 @@
     "olmaliq:45066": 1798508356.6304643,
     "olmaliq:45067": 1798508390.3080678,
     "olmaliq:45076": 1798508392.6849494,
-    "olmaliq:45077": 1798508404.5292993
+    "olmaliq:45077": 1798508404.5292993,
+    "olmaliqhayoti:87683": 1798534150.167157,
+    "olmaliqhayoti:87684": 1798534158.1935759,
+    "olmaliqhayoti:87688": 1798534158.199212,
+    "olmaliqhayoti:87689": 1798534167.4881427,
+    "ao_agmk:51493": 1798534177.7157507,
+    "ao_agmk:51503": 1798534177.7224014,
+    "ao_agmk:51504": 1798534177.7280464,
+    "ao_agmk:51505": 1798534193.3744068,
+    "ao_agmk:51512": 1798534201.3881278,
+    "olmaliqshaharpressa:14511": 1798534212.1556404,
+    "olmaliqshaharpressa:14512": 1798534215.2229695,
+    "olmaliqshaharpressa:14513": 1798534218.109174,
+    "olmaliqshaharpressa:14514": 1798534218.704197,
+    "olmaliqshaharpressa:14515": 1798534231.384365,
+    "olmaliq:45078": 1798534240.209501,
+    "olmaliq:45079": 1798534244.2772539,
+    "olmaliq:45080": 1798534248.188577,
+    "olmaliq:45081": 1798534248.1944773,
+    "olmaliq:45082": 1798534251.1104956
   },
   "posted_articles": [
-    {
-      "title": "Toshkent viloyatida metan zapravkalarining ish grafigi e'lon qilindi",
-      "summary": "Toshkent viloyati tuman va shaharlaridagi metan shoxobchalari ish soatlari bo'yicha maxsus jadval belgilandi.",
-      "norm_title": "toshkent viloyatida metan zapravkalarining ish grafigi elon qilindi",
-      "topic_key": "metan-zapravka-jadvali",
-      "stems": [
-        "grafig",
-        "lon",
-        "zaprav",
-        "ish",
-        "metan"
-      ],
-      "posted_at": 1797130204.9745462
-    },
-    {
-      "title": "Olmaliq shahridagi ob-havo va namoz vaqtlari",
-      "summary": "Olmaliqda 13-dekabr kuni kunduzi havo harorati +3 darajagacha iliq, kechasi -2 darajagacha sovub, yog'ingarchilik ehtimoli 56 foizni tashkil etadi.",
-      "norm_title": "olmaliq shahridagi obhavo va namoz vaqtlari",
-      "topic_key": "olmaliq-ob-havo-vaqtlar",
-      "stems": [
-        "shahr",
-        "namoz",
-        "vaqt",
-        "havo"
-      ],
-      "posted_at": 1797130242.9678197
-    },
-    {
-      "title": "Toshkent viloyatida «Xalq nazorati»ga 4,7 mingdan ortiq murojaat kelib tushdi",
-      "summary": "Kelib tushgan 4 727 ta murojaatning 86,1 foizi ijobiy hal etilgan bo'lib, ularning aksariyati elektr va uy-joy kommunal xo'jaligi sohalariga to'g'ri keldi.",
-      "norm_title": "toshkent viloyatida xalq nazoratiga 47 mingdan ortiq murojaat kelib tushdi",
-      "topic_key": "xalq-nazorati-murojaatlar",
-      "stems": [
-        "kelib",
-        "murojaat",
-        "ming",
-        "xalq",
-        "nazorat",
-        "tush",
-        "ortiq"
-      ],
-      "posted_at": 1797130269.8705957
-    },
-    {
-      "title": "Post GAI hududida topib olingan pasportlar egasi qidirilmoqda",
-      "summary": "Post GAI hududidan olmaliqliklarga tegishli plastik pasportlar va pul topib olindi. Egalari 99 495 42 87 telefon raqami orqali bog'lanishlari so'raladi.",
-      "norm_title": "post gai hududida topib olingan pasportlar egasi qidirilmoqda",
-      "topic_key": "pasport-topib-olindi",
-      "stems": [
-        "pasport",
-        "topib",
-        "ega",
-        "olin",
-        "hudud",
-        "gai",
-        "post",
-        "qidir"
-      ],
-      "posted_at": 1797130292.046721
-    },
     {
       "title": "Samarqandda is gazi chaqnashidan yirik yongin sodir boldi",
       "summary": "13-dekabrga o'tar kechasi Samarqand shahrida is gazi chaqnashi oqibatida uylarda yirik yongin yuz berdi. Fuqarolar isitish moslamalari va is gazidan ehtiyot bolishga chaqirilmoqda.",
@@ -4165,6 +4124,68 @@
         "tkaz"
       ],
       "posted_at": 1798508338.57923
+    },
+    {
+      "title": "O‘zbekistonda bo‘sh idishlarni qabul qiluvchi fandomatlar o‘rnatilishi mumkin",
+      "summary": "Respublika bo‘ylab plastik, shisha va alyuminiy idishlarni pul evaziga qabul qiluvchi maxsus fandomatlar o‘rnatish taklif etilmoqda. Bunda yig‘ilgan mablag‘ni bank kartasiga o‘tkazish yoki kommunal qarzlarni to‘lashda ishlatish mumkin bo‘ladi.",
+      "norm_title": "ozbekistonda bosh idishlarni qabul qiluvchi fandomatlar ornatilishi mumkin",
+      "topic_key": "fandomat-iornatish-loyiha",
+      "stems": [
+        "rnat",
+        "qabul",
+        "zbekiston",
+        "qiluvch",
+        "idish",
+        "fandomat",
+        "mumkin"
+      ],
+      "posted_at": 1798534150.1724522
+    },
+    {
+      "title": "Avtobusda yo'l haqini to'lamaganlik uchun jarima 5 baravarga oshirilishi mumkin",
+      "summary": "Transport vazirligi jamoat transportida chipta olmasdan yurganlik uchun jarima miqdorini BHMning 50 foizigacha oshirishni taklif qildi. Shuningdek, yuk mashinalari vaznini avtomatik o'lchab jarima yozish tartibi kiritilishi rejalashtirilmoqda.",
+      "norm_title": "avtobusda yol haqini tolamaganlik uchun jarima 5 baravarga oshirilishi mumkin",
+      "topic_key": "transport-jarima-oshishi",
+      "stems": [
+        "haq",
+        "lama",
+        "baravar",
+        "avtobus",
+        "jarima",
+        "mumkin",
+        "oshir"
+      ],
+      "posted_at": 1798534167.4927979
+    },
+    {
+      "title": "AGMKda ma'naviy-ma'rifiy tadbir bo'lib o'tmoqda",
+      "summary": "Metallurg madaniyat saroyida Prezident Murojaatnomasiga bag'ishlangan tadbir o'tkazilmoqda. Unda AGMK boshqaruv raisi Abdulla Xursanov ishtirok etmoqda.",
+      "norm_title": "agmkda manaviymarifiy tadbir bolib otmoqda",
+      "topic_key": "agmk-ziyolilar-tadbiri",
+      "stems": [
+        "tmoq",
+        "naviy",
+        "lib",
+        "agmk",
+        "rifiy",
+        "tadbir"
+      ],
+      "posted_at": 1798534193.3782406
+    },
+    {
+      "title": "Olmaliqda gaz ta'minoti xodimlari kuchaytirilgan tartibda ishlamoqda",
+      "summary": "Sovuq kunlarda Olmaliq shahar gaz ta'minoti mutaxassislari aholi murojaatlari asosida yuzaga kelayotgan nosozliklarni kecha-yu kunduz bartaraf etmoqda.",
+      "norm_title": "olmaliqda gaz taminoti xodimlari kuchaytirilgan tartibda ishlamoqda",
+      "topic_key": "olmaliq-gaz-taeminoti",
+      "stems": [
+        "minot",
+        "ishla",
+        "xodim",
+        "gaz",
+        "tartib",
+        "kuchay"
+      ],
+      "posted_at": 1798534231.3875148
     }
   ]
 }
