@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87689,
-    "ao_agmk": 51512,
-    "olmaliqshaharpressa": 14515,
-    "olmaliq": 45082
+    "olmaliqhayoti": 87700,
+    "ao_agmk": 51524,
+    "olmaliqshaharpressa": 14547,
+    "olmaliq": 45095
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -1246,130 +1246,26 @@
     "olmaliq:45079": 1798534244.2772539,
     "olmaliq:45080": 1798534248.188577,
     "olmaliq:45081": 1798534248.1944773,
-    "olmaliq:45082": 1798534251.1104956
+    "olmaliq:45082": 1798534251.1104956,
+    "olmaliqhayoti:87690": 1798562981.7989233,
+    "olmaliqhayoti:87698": 1798562981.8083482,
+    "olmaliqhayoti:87699": 1798562981.8172445,
+    "olmaliqhayoti:87700": 1798563065.6148632,
+    "ao_agmk:51513": 1798563105.6397815,
+    "ao_agmk:51522": 1798563120.525377,
+    "ao_agmk:51523": 1798563126.2846801,
+    "ao_agmk:51524": 1798563154.8401477,
+    "olmaliqshaharpressa:14526": 1798563167.8190086,
+    "olmaliqshaharpressa:14540": 1798563197.2119453,
+    "olmaliqshaharpressa:14546": 1798563256.8835313,
+    "olmaliqshaharpressa:14547": 1798563326.9587631,
+    "olmaliq:45083": 1798563355.4570389,
+    "olmaliq:45084": 1798563400.4362698,
+    "olmaliq:45085": 1798563416.838367,
+    "olmaliq:45094": 1798563421.3504062,
+    "olmaliq:45095": 1798563435.9132395
   },
   "posted_articles": [
-    {
-      "title": "Samarqandda is gazi chaqnashidan yirik yongin sodir boldi",
-      "summary": "13-dekabrga o'tar kechasi Samarqand shahrida is gazi chaqnashi oqibatida uylarda yirik yongin yuz berdi. Fuqarolar isitish moslamalari va is gazidan ehtiyot bolishga chaqirilmoqda.",
-      "norm_title": "samarqandda is gazi chaqnashidan yirik yongin sodir boldi",
-      "topic_key": "is-gazi-yongin-samarqand",
-      "stems": [
-        "samarqand",
-        "yongin",
-        "gaz",
-        "yirik",
-        "chaqnash",
-        "sodir",
-        "bol"
-      ],
-      "posted_at": 1797180222.9591937
-    },
-    {
-      "title": "Qurilishi tugallanmagan uyni xarid qilishda nimalarga e'tibor qaratish kerak?",
-      "summary": "Mutaxassislar qurilishi tugallanmagan uylarni sotib olishdan oldin kompaniya barqarorligi, shartnoma shartlari va obyekt hujjatlarini diqqat bilan tekshirishni tavsiya qilmoqda.",
-      "norm_title": "qurilishi tugallanmagan uyni xarid qilishda nimalarga etibor qaratish kerak",
-      "topic_key": "chala-uy-xarid-qilish",
-      "stems": [
-        "kerak",
-        "qil",
-        "xarid",
-        "nima",
-        "qur",
-        "tugallanma",
-        "tibor",
-        "qarat",
-        "uyn"
-      ],
-      "posted_at": 1797180257.0373893
-    },
-    {
-      "title": "Javohir Sindarov Toshkentda tantanali kutib olindi",
-      "summary": "Shaxmat bo'yicha xalqaro musobaqalarda muvaffaqiyatli qatnashgan Javohir Sindarov bo'lgan samolyot Toshkent aeroportida Bosh vazir tomonidan kutib olindi.",
-      "norm_title": "javohir sindarov toshkentda tantanali kutib olindi",
-      "topic_key": "javohir-sindarov-toshkent",
-      "stems": [
-        "javohir",
-        "tantanal",
-        "kutib",
-        "sindarov",
-        "olin"
-      ],
-      "posted_at": 1797180296.1646612
-    },
-    {
-      "title": "Saida Mirziyoyeva AQShdagi vatandoshlar bilan uchrashdi",
-      "summary": "Mayami shahrida Prezident Shavkat Mirziyoyevning vatandoshlarimiz bilan uchrashuvida Prezident Administratsiyasi rahbari Saida Mirziyoyeva ham ishtirok etdi. Unda tibbiyot, ta'lim va IT sohalarida qo'shma loyihalarni amalga oshirish masalalari muhokama qilindi.",
-      "norm_title": "saida mirziyoyeva aqshdagi vatandoshlar bilan uchrashdi",
-      "topic_key": "saida-mirziyoyeva-aqsh-vatandoshlar",
-      "stems": [
-        "sai",
-        "vatandosh",
-        "mirziyoyeva",
-        "aqsh",
-        "uchrash"
-      ],
-      "posted_at": 1797180373.4205856
-    },
-    {
-      "title": "Toshkent viloyatida qishloq xo‘jaligi xodimlari taqdirlandi",
-      "summary": "Toshkent viloyati hokimligida Qishloq xo‘jaligi xodimlari kuni munosabati bilan bayram tadbiri o‘tkazilib, sohada yuqori natijalarga erishgan fidoyilar taqdirlandi.",
-      "norm_title": "toshkent viloyatida qishloq xojaligi xodimlari taqdirlandi",
-      "topic_key": "qishloq-xojaligi-bayrami",
-      "stems": [
-        "xodim",
-        "taqdirlan",
-        "qishloq",
-        "jalig"
-      ],
-      "posted_at": 1797180479.802286
-    },
-    {
-      "title": "AQShda O‘zbekiston Prezidenti sharafiga tantanali qabul marosimi o‘tkazildi",
-      "summary": "AQSh Davlat kotibi va milliy xavfsizlik bo‘yicha maslahatchisi Marko Rubio hamda maxsus vakil Serjio Gor tomonidan Prezident Shavkat Mirziyoyev sharafiga tantanali qabul marosimi tashkil etildi.",
-      "norm_title": "aqshda ozbekiston prezidenti sharafiga tantanali qabul marosimi otkazildi",
-      "topic_key": "mirziyoyev-aqsh-qabul-marosimi",
-      "stems": [
-        "prezident",
-        "tantanal",
-        "tkazil",
-        "sharaf",
-        "aqsh",
-        "marosim",
-        "qabul",
-        "zbekiston"
-      ],
-      "posted_at": 1797180515.5370343
-    },
-    {
-      "title": "Metan shoxobchalari ish tartibi va elektromobillarga o'tish rejalari",
-      "summary": "Metan shoxobchalarining ish tartibini belgilash mahalliy hokimliklarga yuklatildi. Shuningdek, an'anaviy yoqilg'idan bosqichma-bosqich elektromobillarga o'tish va quvvatlash stansiyalarini kengaytirish rejalashtirilmoqda.",
-      "norm_title": "metan shoxobchalari ish tartibi va elektromobillarga otish rejalari",
-      "topic_key": "metan-shoxobcha-elektromobil",
-      "stems": [
-        "tartib",
-        "elektromobil",
-        "tish",
-        "metan",
-        "shoxobcha",
-        "reja",
-        "ish"
-      ],
-      "posted_at": 1797180551.3199995
-    },
-    {
-      "title": "Benzin bozorida yangi tartiblar joriy etildi",
-      "summary": "Hukumat qaroriga ko'ra, 2027-yil 1-aprelgacha benzin eksporti cheklanib, import qilish tartiblari soddalashtirildi, shuningdek naqd pulda to'lov qilish va shanba kunlari birja savdolarini o'tkazishga ruxsat berildi.",
-      "norm_title": "benzin bozorida yangi tartiblar joriy etildi",
-      "topic_key": "benzin-bozori-tartibi",
-      "stems": [
-        "benzin",
-        "tartib",
-        "bozor",
-        "joriy"
-      ],
-      "posted_at": 1797180590.017618
-    },
     {
       "title": "Tabiiy gaz qazib olish hajmi kamayishining sabablari ma'lum qilindi",
       "summary": "Yirik konlardagi zaxiralarning kamayib borishi va yangi konlar salohiyati pastligi gaz qazib olish hajmiga ta'sir qilmoqda. Mutaxassislar energiya resurslaridan tejamkor foydalanish tizimiga o'tish zarurligini ta'kidlashmoqda.",
@@ -4186,6 +4082,132 @@
         "kuchay"
       ],
       "posted_at": 1798534231.3875148
+    },
+    {
+      "title": "Hilol MFYda nuroniylar holidan xabar olindi",
+      "summary": "Hilol MFY raisi tashabbusi bilan mahalladagi 80 dan 100 yoshgacha bo'lgan 20 nafar nuroniyga Yangi yil sovg'alari ulashildi.",
+      "norm_title": "hilol mfyda nuroniylar holidan xabar olindi",
+      "topic_key": "hilol-mfy-nuroniylar-tabrik",
+      "stems": [
+        "hol",
+        "olin",
+        "nuroniy",
+        "mfy",
+        "hilol"
+      ],
+      "posted_at": 1798563065.6194701
+    },
+    {
+      "title": "OKMK 3-Mis boyitish fabrikasida yangi ovqatlanish majmuasi ochildi",
+      "summary": "OKMK 3-Mis boyitish fabrikasida ishchilar uchun moʻljallangan yirik umumiy ovqatlanish majmuasi foydalanishga topshirildi.",
+      "norm_title": "okmk 3mis boyitish fabrikasida yangi ovqatlanish majmuasi ochildi",
+      "topic_key": "okmk-ovqatlanish-majmuasi",
+      "stems": [
+        "okmk",
+        "mis",
+        "boyit",
+        "ochil",
+        "ovqatlan",
+        "majmua",
+        "fabr"
+      ],
+      "posted_at": 1798563126.2892175
+    },
+    {
+      "title": "MOF-3da ishchilar uchun yangi qulay sharoitlar yaratildi",
+      "summary": "AGMKning 3-Mis boyitish fabrikasida xodimlarning qulay faoliyat yuritishi uchun yaratilgan yangi mehnat sharoitlari haqida 'Axborot 24' telekanalida lavha namoyish etildi.",
+      "norm_title": "mof3da ishchilar uchun yangi qulay sharoitlar yaratildi",
+      "topic_key": "mof-3-mehnat-sharoiti",
+      "stems": [
+        "mof",
+        "3da",
+        "qulay",
+        "sharoit",
+        "yaratil",
+        "ishch"
+      ],
+      "posted_at": 1798563154.8447595
+    },
+    {
+      "title": "Muhtoj fuqarolarga 500 ming so'mlik oziq-ovqat vaucherlari tarqatildi",
+      "summary": "O'zbekiston va Turkiya Qizil Yarim Oy jamiyatlari hamkorligida Toshkent viloyatidagi ijtimoiy himoyaga muhtoj fuqarolarga 500 ming so'mlik oziq-ovqat vaucherlari topshirildi.",
+      "norm_title": "muhtoj fuqarolarga 500 ming somlik oziqovqat vaucherlari tarqatildi",
+      "topic_key": "xayriya-vaucher-yordam",
+      "stems": [
+        "vaucher",
+        "muhtoj",
+        "tarqatil",
+        "fuqaro",
+        "ovqat",
+        "ming",
+        "mlik",
+        "500",
+        "oziq"
+      ],
+      "posted_at": 1798563197.2188346
+    },
+    {
+      "title": "Bayram kunlarida gaz va yong'in xavfsizligiga rioya qiling",
+      "summary": "\"Olmaliqshahargaz\" bo'limi shahar ahlini Yangi yil bayrami kunlarida gaz va elektr jihozlaridan foydalanishda xavfsizlik qoidalariga hamda is gazi zaharlanishining oldini olishga chaqirdi.",
+      "norm_title": "bayram kunlarida gaz va yongin xavfsizligiga rioya qiling",
+      "topic_key": "gaz-xavfsizlik-qoidalari",
+      "stems": [
+        "yong",
+        "rioya",
+        "kun",
+        "qiling",
+        "gaz",
+        "bayram",
+        "xavfsizlig"
+      ],
+      "posted_at": 1798563355.4616544
+    },
+    {
+      "title": "Olmaliqda yetkazib berish xizmati xodimi tez yordam mashinasi tagiga o'zini tashlagani aytilmoqda",
+      "summary": "Ijtimoiy tarmoqlarda Olmaliq shahrida yetkazib berish (dostavka) xizmati yigiti tez yordam mashinasi ostiga o'zini tashlagani haqida xabar tarqaldi.",
+      "norm_title": "olmaliqda yetkazib berish xizmati xodimi tez yordam mashinasi tagiga ozini tashlagani aytilmoqda",
+      "topic_key": "olmaliq-dostavka-tez-yordam",
+      "stems": [
+        "tag",
+        "ber",
+        "zin",
+        "ayt",
+        "xodim",
+        "tashla",
+        "xizmat",
+        "yordam",
+        "yetkazib",
+        "mashina",
+        "tez"
+      ],
+      "posted_at": 1798563400.4409864
+    },
+    {
+      "title": "Prezident administratsiyasida yangi tayinlov",
+      "summary": "Jahongir Muhammadali o'g'li Abdurahmonov O'zbekiston Respublikasi Prezidenti Administratsiyasi Kommunikatsiyalar departamenti boshlig'ining birinchi o'rinbosari lavozimiga tayinlandi.",
+      "norm_title": "prezident administratsiyasida yangi tayinlov",
+      "topic_key": "jahongir-abdurahmonov-tayinlov",
+      "stems": [
+        "prezident",
+        "tayinlov",
+        "administratsiya"
+      ],
+      "posted_at": 1798563421.3550606
+    },
+    {
+      "title": "Toshkentda 366 ta avtobus bekati 10 yilga tadbirkorlarga ijaraga beriladi",
+      "summary": "Toshkent shahridagi 366 ta avtobus bekati reklama joylashtirish va investitsiya kiritish sharti bilan 10 yil muddatga elektron auksionga chiqariladi. G‘olib tadbirkorlar qo‘shimcha ravishda yana 366 ta bekatni qurishi yoki ta’mirlashi shart.",
+      "norm_title": "toshkentda 366 ta avtobus bekati 10 yilga tadbirkorlarga ijaraga beriladi",
+      "topic_key": "toshkent-avtobus-bekatlari-auksion",
+      "stems": [
+        "ber",
+        "ijara",
+        "avtobus",
+        "tadbirkor",
+        "bekat",
+        "366"
+      ],
+      "posted_at": 1798563435.9180293
     }
   ]
 }
