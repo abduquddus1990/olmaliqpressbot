@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87700,
+    "olmaliqhayoti": 87701,
     "ao_agmk": 51524,
     "olmaliqshaharpressa": 14547,
-    "olmaliq": 45095
+    "olmaliq": 45096
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -1263,26 +1263,11 @@
     "olmaliq:45084": 1798563400.4362698,
     "olmaliq:45085": 1798563416.838367,
     "olmaliq:45094": 1798563421.3504062,
-    "olmaliq:45095": 1798563435.9132395
+    "olmaliq:45095": 1798563435.9132395,
+    "olmaliqhayoti:87701": 1798583308.329299,
+    "olmaliq:45096": 1798583336.4364693
   },
   "posted_articles": [
-    {
-      "title": "Tabiiy gaz qazib olish hajmi kamayishining sabablari ma'lum qilindi",
-      "summary": "Yirik konlardagi zaxiralarning kamayib borishi va yangi konlar salohiyati pastligi gaz qazib olish hajmiga ta'sir qilmoqda. Mutaxassislar energiya resurslaridan tejamkor foydalanish tizimiga o'tish zarurligini ta'kidlashmoqda.",
-      "norm_title": "tabiiy gaz qazib olish hajmi kamayishining sabablari malum qilindi",
-      "topic_key": "tabiiy-gaz-qazib-olish",
-      "stems": [
-        "gaz",
-        "sabab",
-        "tabiiy",
-        "qazib",
-        "olish",
-        "kamay",
-        "hajm",
-        "lum"
-      ],
-      "posted_at": 1797230850.9780676
-    },
     {
       "title": "Sharof Muqimov og'ir xastalikni boshdan kechirdi",
       "summary": "Sovuqda bosh kiyimzs yurgani oqibatida og'ir xastalikka uchragan Sharof Muqimov jarrohlik amaliyotini boshdan kechirdi va sog'ayish jarayonida.",
@@ -4208,6 +4193,19 @@
         "366"
       ],
       "posted_at": 1798563435.9180293
+    },
+    {
+      "title": "30-dekabr uchun Olmaliq shahri namoz vaqtlari",
+      "summary": "30-dekabr, chorshanba kuni Olmaliq shahri bo'yicha namoz vaqtlari: Bomdod — 06:19, Peshin — 12:25, Asr — 15:22, Shom — 17:07, Xufton — 18:25.",
+      "norm_title": "30dekabr uchun olmaliq shahri namoz vaqtlari",
+      "topic_key": "namoz-vaqtlari-olmaliq",
+      "stems": [
+        "vaqt",
+        "shahr",
+        "namoz",
+        "dekabr"
+      ],
+      "posted_at": 1798583336.4402077
     }
   ]
 }
