@@ -3,7 +3,7 @@
     "olmaliqhayoti": 87701,
     "ao_agmk": 51524,
     "olmaliqshaharpressa": 14547,
-    "olmaliq": 45096
+    "olmaliq": 45098
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -1265,23 +1265,11 @@
     "olmaliq:45094": 1798563421.3504062,
     "olmaliq:45095": 1798563435.9132395,
     "olmaliqhayoti:87701": 1798583308.329299,
-    "olmaliq:45096": 1798583336.4364693
+    "olmaliq:45096": 1798583336.4364693,
+    "olmaliq:45097": 1798599279.4405663,
+    "olmaliq:45098": 1798599313.571465
   },
   "posted_articles": [
-    {
-      "title": "Sharof Muqimov og'ir xastalikni boshdan kechirdi",
-      "summary": "Sovuqda bosh kiyimzs yurgani oqibatida og'ir xastalikka uchragan Sharof Muqimov jarrohlik amaliyotini boshdan kechirdi va sog'ayish jarayonida.",
-      "norm_title": "sharof muqimov ogir xastalikni boshdan kechirdi",
-      "topic_key": "sharof-muqimov-salomatlik",
-      "stems": [
-        "kechir",
-        "xasta",
-        "bosh",
-        "muqimov",
-        "sharof"
-      ],
-      "posted_at": 1797230924.1321793
-    },
     {
       "title": "OKMK xodimlari o'rtasida shashka musobaqalari yakunlandi",
       "summary": "Spartakiada-2026 doirasida o'tkazilgan shashka bellashuvlarida AGMK korxona va bo'linmalari xodimlari ikki guruhda o'zaro kuch sinashib, g'oliblikni qo'lga kiritdilar.",
@@ -4206,6 +4194,19 @@
         "dekabr"
       ],
       "posted_at": 1798583336.4402077
+    },
+    {
+      "title": "Toshkent maktablarida o'quv markazlari tashkil etiladi",
+      "summary": "Toshkent shahridagi 79 ta maktab hududida tadbirkorlarga bepul ijaraga beriladigan o'quv markazlari tashkil etiladi. Ular evaziga ehtiyojmand oilalar farzandlari bepul o'qitilib, qolganlar uchun to'lov ikki barobar kamaytiriladi.",
+      "norm_title": "toshkent maktablarida oquv markazlari tashkil etiladi",
+      "topic_key": "toshkent-maktab-oquv-markazi",
+      "stems": [
+        "markaz",
+        "maktab",
+        "tashkil",
+        "quv"
+      ],
+      "posted_at": 1798599313.5752854
     }
   ]
 }
