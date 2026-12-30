@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87705,
-    "ao_agmk": 51547,
-    "olmaliqshaharpressa": 14574,
-    "olmaliq": 45111
+    "olmaliqhayoti": 87708,
+    "ao_agmk": 51553,
+    "olmaliqshaharpressa": 14613,
+    "olmaliq": 45131
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -1285,84 +1285,24 @@
     "olmaliq:45100": 1798625382.6603777,
     "olmaliq:45101": 1798625419.7901745,
     "olmaliq:45110": 1798625435.207837,
-    "olmaliq:45111": 1798625450.793317
+    "olmaliq:45111": 1798625450.793317,
+    "olmaliqhayoti:87707": 1798652268.0928445,
+    "olmaliqhayoti:87708": 1798652284.247356,
+    "ao_agmk:51548": 1798652384.342834,
+    "ao_agmk:51553": 1798652384.3501973,
+    "olmaliqshaharpressa:14591": 1798652407.4907112,
+    "olmaliqshaharpressa:14601": 1798652414.2655902,
+    "olmaliqshaharpressa:14602": 1798652424.3912091,
+    "olmaliqshaharpressa:14608": 1798652463.2594166,
+    "olmaliqshaharpressa:14612": 1798652468.5112813,
+    "olmaliqshaharpressa:14613": 1798652506.8471215,
+    "olmaliq:45116": 1798652543.3697848,
+    "olmaliq:45117": 1798652572.5444293,
+    "olmaliq:45121": 1798652582.1146176,
+    "olmaliq:45130": 1798652615.2027335,
+    "olmaliq:45131": 1798652618.8847222
   },
   "posted_articles": [
-    {
-      "title": "Qish mavsumida yong'in xavfsizligi qoidalariga rioya qiling",
-      "summary": "Yong'in xavfsizligi oyligi doirasida FVV fuqarolarni qish mavsumida yong'in xavfsizligi qoidalariga qat'iy rioya qilishga chaqirmoqda.",
-      "norm_title": "qish mavsumida yongin xavfsizligi qoidalariga rioya qiling",
-      "topic_key": "yongin-xavfsizligi-oyligi",
-      "stems": [
-        "qish",
-        "rioya",
-        "yong",
-        "qoi",
-        "xavfsiz",
-        "qiling",
-        "mavsum"
-      ],
-      "posted_at": 1797303103.6200995
-    },
-    {
-      "title": "Toshkent viloyati hokimligining gaz taʼminoti boʻyicha munosabati",
-      "summary": "Toshkent viloyati hokimligi Axborot xizmati ijtimoiy tarmoqlarda tabiiy gaz taʼminoti boʻyicha tarqalgan xabarlar yuzasidan rasmiy bayonot berdi.",
-      "norm_title": "toshkent viloyati hokimligining gaz taʼminoti boʻyicha munosabati",
-      "topic_key": "gaz-taaminoti-munosabat",
-      "stems": [
-        "gaz",
-        "taminot",
-        "munosabat",
-        "hokimlig"
-      ],
-      "posted_at": 1797303111.2451901
-    },
-    {
-      "title": "Olmaliqda işsiz fuqarolar uchun navbatdagi suhbat taşkil etildi",
-      "summary": "Kambag'allikni qisqartirish va bandlik bo'limi hamda Yoshlar ishlari agentligi hamkorligida o'tkazilgan tadbirda 48 nafar fuqaro ishtirok etib, ulardan 18 nafari doimiy ishga yo'naltirildi.",
-      "norm_title": "olmaliqda işsiz fuqarolar uchun navbatdagi suhbat taşkil etildi",
-      "topic_key": "bandlik-va-ish-bilan-taminlash",
-      "stems": [
-        "navbat",
-        "takil",
-        "isiz",
-        "suhbat",
-        "fuqaro"
-      ],
-      "posted_at": 1797303124.5132754
-    },
-    {
-      "title": "Tadbirkorlar avtomobiliga kompaniya logotipini bepul joylashtirishi mumkin",
-      "summary": "Raqobat qo'mitasiga ko'ra, my.gov.uz orqali elektron xabarnoma yuborib, avtomobilga kompaniya logotipini bepul joylashtirish mumkin. Agar logotip yoniga reklama shiori qo'shilsa, yig'im undiriladi.",
-      "norm_title": "tadbirkorlar avtomobiliga kompaniya logotipini bepul joylashtirishi mumkin",
-      "topic_key": "avto-kompaniya-logotipi",
-      "stems": [
-        "avtomobil",
-        "mumkin",
-        "bepul",
-        "joylashtir",
-        "tadbirkor",
-        "kompaniya",
-        "logotip"
-      ],
-      "posted_at": 1797372899.1033804
-    },
-    {
-      "title": "Uy hayvonlariga pasport olish majburiyligi haqidagi xabarlarga munosabat bildirildi",
-      "summary": "1-yanvardan uy hayvonlariga pasport olinmasa jarima solinishi haqida tarqalgan xabarlar bo'yicha mas'ul xodim rasmiy tushuntirish berdi.",
-      "norm_title": "uy hayvonlariga pasport olish majburiyligi haqidagi xabarlarga munosabat bildirildi",
-      "topic_key": "uy-hayvonlari-pasport-jarima",
-      "stems": [
-        "munosabat",
-        "majburiy",
-        "olish",
-        "bildiril",
-        "hayvon",
-        "pasport",
-        "haq"
-      ],
-      "posted_at": 1797372966.8054173
-    },
     {
       "title": "Chodak kon boshqarmasida texnologik modernizatsiya bosqichi",
       "summary": "AGMK tarkibidagi Chodak kon boshqarmasi ishlab chiqarishdagi salmoqli yutuqlar, texnologik yangilanish hamda ekologik barqarorlik ko'rsatkichlari bilan yilni yakunlamoqda.",
@@ -4227,6 +4167,82 @@
         "kun"
       ],
       "posted_at": 1798625435.2115755
+    },
+    {
+      "title": "Javohir Sindarov Turkiyada yosh shaxmatchilar bilan uchrashdi",
+      "summary": "Grosmeyster Javohir Sindarov Turkiyada muxlislari va yosh iqtidorli shaxmatchilar bilan samimiy uchrashuv o'tkazdi.",
+      "norm_title": "javohir sindarov turkiyada yosh shaxmatchilar bilan uchrashdi",
+      "topic_key": "javohir-sindarov-turkiya",
+      "stems": [
+        "javohir",
+        "yosh",
+        "shaxmatch",
+        "turkiya",
+        "sindarov",
+        "uchrash"
+      ],
+      "posted_at": 1798652268.0966842
+    },
+    {
+      "title": "Olmaliqda Xalq deputatlari shahar Kengashining navbatdan tashqari sessiyasi o'tdi",
+      "summary": "Bugun Olmaliq shahar Kengashining navbatdan tashqari sessiyasi bo'lib o'tdi. Unda shahar rahbariyati, deputatlar, korxona rahbarlari hamda jamoatchilik vakillari ishtirok etdi.",
+      "norm_title": "olmaliqda xalq deputatlari shahar kengashining navbatdan tashqari sessiyasi otdi",
+      "topic_key": "olmaliq-shahar-sessiyasi",
+      "stems": [
+        "sessiya",
+        "tashqar",
+        "tdi",
+        "navbat",
+        "kengash",
+        "xalq",
+        "deputat"
+      ],
+      "posted_at": 1798652407.4945025
+    },
+    {
+      "title": "Telegramda yangi yil oldidan yangifiribgarlik turi tarqalmoqda",
+      "summary": "Firibgarlar 'Telegram Premium bepul' va'dasi bilan foydalanuvchilarni aldashmoqda. Bayram oldidan internetdagi shubhali sovg'alarga aldanmang va hushyor bo'ling.",
+      "norm_title": "telegramda yangi yil oldidan yangifiribgarlik turi tarqalmoqda",
+      "topic_key": "telegram-firibgarlik-premium",
+      "stems": [
+        "yangifiribgar",
+        "old",
+        "tur",
+        "telegram",
+        "tarqal"
+      ],
+      "posted_at": 1798652414.2692978
+    },
+    {
+      "title": "Oltin olma xiyobonida bayram tadbirlari davom etmoqda",
+      "summary": "Olmaliqdagi “Oltin olma” xiyobonida har kuni aholi uchun konsertlar va bolajonlar uchun teatrlashtirilgan bayram tomoshalari tashkil etilmoqda.",
+      "norm_title": "oltin olma xiyobonida bayram tadbirlari davom etmoqda",
+      "topic_key": "olmaliq-yangi-yil-tadbir",
+      "stems": [
+        "oltin",
+        "davom",
+        "tadbir",
+        "bayram",
+        "xiyobon",
+        "olma",
+        "etmoq"
+      ],
+      "posted_at": 1798652463.2631962
+    },
+    {
+      "title": "O‘zbekistonda alkogol va tamaki mahsulotlariga soliq oshiriladi",
+      "summary": "2027 yil 1 apreldan boshlab mamlakatda aroq, sigareta va pivo mahsulotlariga aksiz solig‘i sezilarli darajada oshirilishi rejalashtirilmoqda.",
+      "norm_title": "ozbekistonda alkogol va tamaki mahsulotlariga soliq oshiriladi",
+      "topic_key": "aksiz-solig-oshirilishi",
+      "stems": [
+        "soliq",
+        "mahsulot",
+        "tamak",
+        "zbekiston",
+        "alkogol",
+        "oshir"
+      ],
+      "posted_at": 1798652618.8884544
     }
   ]
 }
