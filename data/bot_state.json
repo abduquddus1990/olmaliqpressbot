@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87701,
-    "ao_agmk": 51524,
-    "olmaliqshaharpressa": 14547,
-    "olmaliq": 45098
+    "olmaliqhayoti": 87705,
+    "ao_agmk": 51547,
+    "olmaliqshaharpressa": 14574,
+    "olmaliq": 45111
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -1267,68 +1267,27 @@
     "olmaliqhayoti:87701": 1798583308.329299,
     "olmaliq:45096": 1798583336.4364693,
     "olmaliq:45097": 1798599279.4405663,
-    "olmaliq:45098": 1798599313.571465
+    "olmaliq:45098": 1798599313.571465,
+    "olmaliqhayoti:87702": 1798625069.3562176,
+    "olmaliqhayoti:87703": 1798625069.3789363,
+    "olmaliqhayoti:87704": 1798625069.3976026,
+    "olmaliqhayoti:87705": 1798625137.6586552,
+    "ao_agmk:51528": 1798625177.813032,
+    "ao_agmk:51538": 1798625180.8238204,
+    "ao_agmk:51539": 1798625216.8014565,
+    "ao_agmk:51547": 1798625235.269251,
+    "olmaliqshaharpressa:14559": 1798625251.1319993,
+    "olmaliqshaharpressa:14564": 1798625270.2509549,
+    "olmaliqshaharpressa:14565": 1798625301.4474065,
+    "olmaliqshaharpressa:14566": 1798625323.1041863,
+    "olmaliqshaharpressa:14574": 1798625332.7575622,
+    "olmaliq:45099": 1798625368.9283268,
+    "olmaliq:45100": 1798625382.6603777,
+    "olmaliq:45101": 1798625419.7901745,
+    "olmaliq:45110": 1798625435.207837,
+    "olmaliq:45111": 1798625450.793317
   },
   "posted_articles": [
-    {
-      "title": "OKMK xodimlari o'rtasida shashka musobaqalari yakunlandi",
-      "summary": "Spartakiada-2026 doirasida o'tkazilgan shashka bellashuvlarida AGMK korxona va bo'linmalari xodimlari ikki guruhda o'zaro kuch sinashib, g'oliblikni qo'lga kiritdilar.",
-      "norm_title": "okmk xodimlari ortasida shashka musobaqalari yakunlandi",
-      "topic_key": "okmk-shashka-musobaqasi",
-      "stems": [
-        "xodim",
-        "okmk",
-        "rta",
-        "shash",
-        "musoba",
-        "yakunlan"
-      ],
-      "posted_at": 1797230948.3072717
-    },
-    {
-      "title": "Prezident AQSh kompaniyalari rahbarlari bilan uchrashdi",
-      "summary": "Davlat rahbari AQShning yetakchi kompaniyalari, jumladan “Honeywell”, “Traxys” va “Glencore” rahbarlari bilan muzokaralar o'tkazdi.",
-      "norm_title": "prezident aqsh kompaniyalari rahbarlari bilan uchrashdi",
-      "topic_key": "prezident-aqsh-kompaniyalari",
-      "stems": [
-        "kompaniya",
-        "uchrash",
-        "aqsh",
-        "rahbar",
-        "prezident"
-      ],
-      "posted_at": 1797230954.648252
-    },
-    {
-      "title": "Prezident AQSh savdo vaziri bilan muzokara o'tkazdi",
-      "summary": "Shavkat Mirziyoyev AQSh savdo vaziri Xovard Latnik bilan rasmiy muzokaralar o'tkazdi.",
-      "norm_title": "prezident aqsh savdo vaziri bilan muzokara otkazdi",
-      "topic_key": "prezident-aqsh-muzokara",
-      "stems": [
-        "savdo",
-        "tkaz",
-        "muzokara",
-        "vazir",
-        "aqsh",
-        "prezident"
-      ],
-      "posted_at": 1797231052.4904087
-    },
-    {
-      "title": "Gaz plitasi alangasi rangi haqida FVV tavsiyasi",
-      "summary": "Favqulodda vaziyatlar vazirligi gaz plitasidagi konforka alangasining me'yoriy holatdagi rangi bo'yicha tavsiyalar berdi.",
-      "norm_title": "gaz plitasi alangasi rangi haqida fvv tavsiyasi",
-      "topic_key": "gaz-plitasi-alangasi-fvv",
-      "stems": [
-        "tavsiya",
-        "rang",
-        "alan",
-        "gaz",
-        "fvv",
-        "plita"
-      ],
-      "posted_at": 1797303094.587042
-    },
     {
       "title": "Qish mavsumida yong'in xavfsizligi qoidalariga rioya qiling",
       "summary": "Yong'in xavfsizligi oyligi doirasida FVV fuqarolarni qish mavsumida yong'in xavfsizligi qoidalariga qat'iy rioya qilishga chaqirmoqda.",
@@ -4207,6 +4166,67 @@
         "quv"
       ],
       "posted_at": 1798599313.5752854
+    },
+    {
+      "title": "OKMKda ijtimoiy sohaning yillik sarhisobi",
+      "summary": "Olmaliq kon-metallurgiya kombinatida yil davomida ijtimoiy yo'nalishda bir qator yirik loyihalar, xodimlar va ularning oila a'zolari uchun xayriya, madaniy hamda tibbiy tadbirlar amalga oshirildi.",
+      "norm_title": "okmkda ijtimoiy sohaning yillik sarhisobi",
+      "topic_key": "okmk-ijtimoiy-sarhisob",
+      "stems": [
+        "okmk",
+        "soha",
+        "ijtimoiy",
+        "sarhisob"
+      ],
+      "posted_at": 1798625177.8166838
+    },
+    {
+      "title": "Olmaliqlik 5 nafar ayol eng ilghor kimyogarlar TOP-30 ro'yxatiga kirdi",
+      "summary": "\"O'zkimyosanoat\" AJ e'lon qilgan sohador eng ilghor TOP-30 xotin-qizlar ro'yxatidan Olmaliqdagi \"Ammofos-Maksam\" AJning 5 nafar faol xodimi joy oldi.",
+      "norm_title": "olmaliqlik 5 nafar ayol eng ilghor kimyogarlar top30 royxatiga kirdi",
+      "topic_key": "top-30-kimyogar-ayollar",
+      "stems": [
+        "ayol",
+        "kimyogar",
+        "nafar",
+        "eng",
+        "top",
+        "ilghor",
+        "kir",
+        "yxat"
+      ],
+      "posted_at": 1798625270.2546759
+    },
+    {
+      "title": "Ammofos-Maxam gender tenglik faoli deb topildi",
+      "summary": "Olmaliqdagi “Ammofos-Maxam” AJ “Gender tenglik faoli” milliy tanlovining viloyat bosqichida 1-o‘rinni egalladi.",
+      "norm_title": "ammofosmaxam gender tenglik faoli deb topildi",
+      "topic_key": "ammofos-maxam-gender-tenglik",
+      "stems": [
+        "deb",
+        "ammofos",
+        "faol",
+        "gender",
+        "maxam",
+        "teng",
+        "topil"
+      ],
+      "posted_at": 1798625332.761337
+    },
+    {
+      "title": "2027-yil uchun qo‘shimcha dam olish kunlari belgilandi",
+      "summary": "Prezident farmoni bilan 2027-yilda barcha xodimlar uchun 10-mart, 18-may, 3-sentyabr va 31-dekabr kunlari qo‘shimcha dam olish kunlari etib belgilandi.",
+      "norm_title": "2027yil uchun qoshimcha dam olish kunlari belgilandi",
+      "topic_key": "2027-dam-olish-kunlari",
+      "stems": [
+        "shimcha",
+        "olish",
+        "dam",
+        "2027",
+        "belgilan",
+        "kun"
+      ],
+      "posted_at": 1798625435.2115755
     }
   ]
 }
