@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87756,
-    "ao_agmk": 51562,
-    "olmaliqshaharpressa": 14657,
-    "olmaliq": 45148
+    "olmaliqhayoti": 87758,
+    "ao_agmk": 51563,
+    "olmaliqshaharpressa": 14673,
+    "olmaliq": 45160
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -1345,28 +1345,25 @@
     "ao_agmk:51562": 1798743283.0727477,
     "olmaliqshaharpressa:14655": 1798743290.4024496,
     "olmaliqshaharpressa:14656": 1798743325.6886137,
-    "olmaliqshaharpressa:14657": 1798743356.121925
+    "olmaliqshaharpressa:14657": 1798743356.121925,
+    "olmaliqhayoti:87757": 1798761362.7044435,
+    "olmaliqhayoti:87758": 1798761402.6591723,
+    "ao_agmk:51563": 1798761408.1651459,
+    "olmaliqshaharpressa:14665": 1798761454.9190462,
+    "olmaliqshaharpressa:14666": 1798761487.2680624,
+    "olmaliqshaharpressa:14667": 1798761493.195137,
+    "olmaliqshaharpressa:14668": 1798761502.0813575,
+    "olmaliqshaharpressa:14669": 1798761504.327576,
+    "olmaliqshaharpressa:14671": 1798761508.3970299,
+    "olmaliqshaharpressa:14672": 1798761511.5930626,
+    "olmaliqshaharpressa:14673": 1798761515.1672285,
+    "olmaliq:45156": 1798761515.8363419,
+    "olmaliq:45157": 1798761515.8453777,
+    "olmaliq:45158": 1798761549.4585993,
+    "olmaliq:45159": 1798761552.3611116,
+    "olmaliq:45160": 1798761555.125037
   },
   "posted_articles": [
-    {
-      "title": "O'zbekistonlik 13 nafar olim dunyoning eng kuchli 2 foiz tadqiqotchisi qatoriga kirdi",
-      "summary": "Stenford universiteti tomonidan tuzilgan 2026-yilgi xalqaro reytingga O'zbekistonning 13 nafar olimi kiritildi.",
-      "norm_title": "ozbekistonlik 13 nafar olim dunyoning eng kuchli 2 foiz tadqiqotchisi qatoriga kirdi",
-      "topic_key": "stenford-olimlar-reytingi",
-      "stems": [
-        "tadqiqotch",
-        "foiz",
-        "qator",
-        "olim",
-        "kuchl",
-        "kir",
-        "zbekiston",
-        "eng",
-        "nafar",
-        "dunyo"
-      ],
-      "posted_at": 1797373101.5532742
-    },
     {
       "title": "Olmaliqda tadbirkorlar bilan navbatdagi ochiq muloqot o'tkazildi",
       "summary": "Shahar hokimining birinchi o'rinbosari va prokuror raisligida o'tgan uchrashuvda 10 nafarga yaqin tadbirkorning kredit, ko'kalamzorlashtirish va boshqa masaladagi murojaatlari tinglandi.",
@@ -4279,6 +4276,19 @@
         "konsert"
       ],
       "posted_at": 1798743290.407043
+    },
+    {
+      "title": "Prezidentning O'zbekiston xalqiga Yangi yil tabrigi",
+      "summary": "Prezident Shavkat Mirziyoyev O'zbekiston xalqiga Yangi yil bayrami munosabati bilan tabrik yo'lladi.",
+      "norm_title": "prezidentning ozbekiston xalqiga yangi yil tabrigi",
+      "topic_key": "prezident-yangi-yil-tabriklari",
+      "stems": [
+        "prezident",
+        "tabrig",
+        "zbekiston",
+        "xalq"
+      ],
+      "posted_at": 1798761362.7094343
     }
   ]
 }
