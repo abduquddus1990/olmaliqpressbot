@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87711,
-    "ao_agmk": 51554,
-    "olmaliqshaharpressa": 14614,
-    "olmaliq": 45134
+    "olmaliqhayoti": 87739,
+    "ao_agmk": 51561,
+    "olmaliqshaharpressa": 14654,
+    "olmaliq": 45148
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -1308,52 +1308,34 @@
     "olmaliqhayoti:87711": 1798687228.09556,
     "ao_agmk:51554": 1798687243.7327662,
     "olmaliq:45133": 1798687249.7158687,
-    "olmaliq:45134": 1798687260.0353634
+    "olmaliq:45134": 1798687260.0353634,
+    "olmaliqhayoti:87713": 1798715873.9208677,
+    "olmaliqhayoti:87723": 1798715880.5709934,
+    "olmaliqhayoti:87724": 1798715880.5811386,
+    "olmaliqhayoti:87725": 1798715913.0644693,
+    "olmaliqhayoti:87726": 1798715953.925646,
+    "olmaliqhayoti:87735": 1798716024.610709,
+    "olmaliqhayoti:87738": 1798716047.8048687,
+    "olmaliqhayoti:87739": 1798716056.9413855,
+    "ao_agmk:51555": 1798716060.623092,
+    "ao_agmk:51556": 1798716060.6320012,
+    "ao_agmk:51557": 1798716060.6405485,
+    "ao_agmk:51558": 1798716060.6491017,
+    "ao_agmk:51559": 1798716092.820268,
+    "ao_agmk:51560": 1798716092.8293633,
+    "ao_agmk:51561": 1798716092.8378172,
+    "olmaliqshaharpressa:14635": 1798716126.2260587,
+    "olmaliqshaharpressa:14636": 1798716142.00081,
+    "olmaliqshaharpressa:14637": 1798716178.0325017,
+    "olmaliqshaharpressa:14638": 1798716218.2338624,
+    "olmaliqshaharpressa:14646": 1798716253.3916216,
+    "olmaliqshaharpressa:14647": 1798716279.5351412,
+    "olmaliqshaharpressa:14654": 1798716314.5342622,
+    "olmaliq:45138": 1798716343.7113779,
+    "olmaliq:45139": 1798716408.9467947,
+    "olmaliq:45148": 1798716433.080705
   },
   "posted_articles": [
-    {
-      "title": "AGMK Portlovchi materiallar zavodida bo'sh ish o'rinlari e'lon qilindi",
-      "summary": "15–30-dekabr kunlari AGMK Portlovchi materiallar zavodi avtobus va yuk ortuvchi haydovchisi, shinomontajchi hamda tog'-kon ishchisi lavozimlariga rezyumelar qabul qiladi.",
-      "norm_title": "agmk portlovchi materiallar zavodida bosh ish orinlari elon qilindi",
-      "topic_key": "agmk-portlovchi-zavod-vakansiya",
-      "stems": [
-        "agmk",
-        "ish",
-        "lon",
-        "material",
-        "portlovch",
-        "zavod",
-        "rin"
-      ],
-      "posted_at": 1797373022.5812669
-    },
-    {
-      "title": "OKMKda Yangi yil archasi qad rostladi",
-      "summary": "Olmaliq kon-metallurgiya kombinatida Yangi yil bayrami munosabati bilan bosh archa o‘rnatildi.",
-      "norm_title": "okmkda yangi yil archasi qad rostladi",
-      "topic_key": "okmk-yangi-yil-archasi",
-      "stems": [
-        "archa",
-        "qad",
-        "okmk",
-        "rostl"
-      ],
-      "posted_at": 1797373030.4838922
-    },
-    {
-      "title": "Olmaliqda xotin-qizlar uchun shaxsiy qabul oʻtkazildi",
-      "summary": "Olmaliq shahar hokimi oʻrinbosari Gulnoza Sabriyeva oʻtkazgan shaxsiy qabulda xotin-qizlarning bandlik, moddiy yordam va oilaviy masalalarga oid murojaatlari koʻrib chiqilib, masʼullarga topshiriqlar berildi.",
-      "norm_title": "olmaliqda xotinqizlar uchun shaxsiy qabul oʻtkazildi",
-      "topic_key": "xotin-qizlar-shaxsiy-qabul",
-      "stems": [
-        "shaxsiy",
-        "xotin",
-        "qiz",
-        "qabul",
-        "otkazil"
-      ],
-      "posted_at": 1797373040.9199927
-    },
     {
       "title": "Olmaliqda Yangi yil bayrami sababli ayrim yo'llar vaqtincha yopiladi",
       "summary": "Yangi yil bayrami munosabati bilan 17-dekabrdan 12-yanvargacha Alisher Navoiy va Obihayot ko'chalarining ba'zi qismlarida avtomobillar harakati cheklanadi. Amir Temur shoh ko'chasida esa harakat davom etadi.",
@@ -4252,6 +4234,46 @@
         "stav"
       ],
       "posted_at": 1798687260.0383327
+    },
+    {
+      "title": "Olmaliqda faol mahalla raisolari taqdirlandi",
+      "summary": "Olmaliq shahar hokimi Barhayot Meliyev mahalla tizimida samarali ishlab kelayotgan bir guruh raislarni munosib taqdirladi.",
+      "norm_title": "olmaliqda faol mahalla raisolari taqdirlandi",
+      "topic_key": "olmaliq-mahalla-raisalari-taqdirlash",
+      "stems": [
+        "taqdirlan",
+        "faol",
+        "raiso",
+        "mahalla"
+      ],
+      "posted_at": 1798715953.9301934
+    },
+    {
+      "title": "Toshkentda milliy taom uchun uzun navbatlar yuzaga keldi",
+      "summary": "Toshkent shahrida norin sotib olish uchun fuqarolar bir necha soatlab navbatda turishgani tasvirlandi.",
+      "norm_title": "toshkentda milliy taom uchun uzun navbatlar yuzaga keldi",
+      "topic_key": "toshkent-norin-navbat",
+      "stems": [
+        "uzun",
+        "kel",
+        "navbat",
+        "milliy",
+        "yuza",
+        "taom"
+      ],
+      "posted_at": 1798716056.946055
+    },
+    {
+      "title": "Bolajonlar uchun teatrlashtirilgan Yangi yil tomoshalari boshlandi",
+      "summary": "Barcha bolajonlar teatrlashtirilgan Yangi yil tomoshalariga taklif etiladi. Navbatdagi seans soat 13:30 da boshlanadi.",
+      "norm_title": "bolajonlar uchun teatrlashtirilgan yangi yil tomoshalari boshlandi",
+      "topic_key": "yangi-yil-tomoshalari",
+      "stems": [
+        "bolajon",
+        "tomosha",
+        "teatrlash"
+      ],
+      "posted_at": 1798716142.0054061
     }
   ]
 }
