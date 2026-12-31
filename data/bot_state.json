@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87710,
-    "ao_agmk": 51553,
+    "olmaliqhayoti": 87711,
+    "ao_agmk": 51554,
     "olmaliqshaharpressa": 14614,
-    "olmaliq": 45132
+    "olmaliq": 45134
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -1304,24 +1304,13 @@
     "olmaliqhayoti:87709": 1798671392.937995,
     "olmaliqhayoti:87710": 1798671458.6667078,
     "olmaliqshaharpressa:14614": 1798671469.6286514,
-    "olmaliq:45132": 1798671505.8881261
+    "olmaliq:45132": 1798671505.8881261,
+    "olmaliqhayoti:87711": 1798687228.09556,
+    "ao_agmk:51554": 1798687243.7327662,
+    "olmaliq:45133": 1798687249.7158687,
+    "olmaliq:45134": 1798687260.0353634
   },
   "posted_articles": [
-    {
-      "title": "Chodak kon boshqarmasida texnologik modernizatsiya bosqichi",
-      "summary": "AGMK tarkibidagi Chodak kon boshqarmasi ishlab chiqarishdagi salmoqli yutuqlar, texnologik yangilanish hamda ekologik barqarorlik ko'rsatkichlari bilan yilni yakunlamoqda.",
-      "norm_title": "chodak kon boshqarmasida texnologik modernizatsiya bosqichi",
-      "topic_key": "chodak-kon-modernizatsiya",
-      "stems": [
-        "boshqarma",
-        "kon",
-        "chodak",
-        "modernizatsiya",
-        "texnologik",
-        "bosqich"
-      ],
-      "posted_at": 1797373014.198756
-    },
     {
       "title": "AGMK Portlovchi materiallar zavodida bo'sh ish o'rinlari e'lon qilindi",
       "summary": "15–30-dekabr kunlari AGMK Portlovchi materiallar zavodi avtobus va yuk ortuvchi haydovchisi, shinomontajchi hamda tog'-kon ishchisi lavozimlariga rezyumelar qabul qiladi.",
@@ -4247,6 +4236,22 @@
         "oshir"
       ],
       "posted_at": 1798652618.8884544
+    },
+    {
+      "title": "1-yanvardan mol-mulk va yer solig'i stavkalari oshadi",
+      "summary": "Kelasi yildan ko'chmas mulk hajmi va joylashuviga qarab mol-mulk hamda yer solig'i stavkalari oshiriladi. Masalan, 200 m² gacha bo'lgan joylar uchun stavka 0,36% dan 0,38% ga ko'tariladi.",
+      "norm_title": "1yanvardan molmulk va yer soligi stavkalari oshadi",
+      "topic_key": "mol-mulk-soligi-oshishi",
+      "stems": [
+        "solig",
+        "yer",
+        "yanvar",
+        "mol",
+        "osh",
+        "mulk",
+        "stav"
+      ],
+      "posted_at": 1798687260.0383327
     }
   ]
 }
