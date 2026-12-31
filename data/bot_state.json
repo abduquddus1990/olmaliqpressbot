@@ -1,8 +1,8 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87739,
-    "ao_agmk": 51561,
-    "olmaliqshaharpressa": 14654,
+    "olmaliqhayoti": 87756,
+    "ao_agmk": 51562,
+    "olmaliqshaharpressa": 14657,
     "olmaliq": 45148
   },
   "processed_messages": {
@@ -1333,69 +1333,21 @@
     "olmaliqshaharpressa:14654": 1798716314.5342622,
     "olmaliq:45138": 1798716343.7113779,
     "olmaliq:45139": 1798716408.9467947,
-    "olmaliq:45148": 1798716433.080705
+    "olmaliq:45148": 1798716433.080705,
+    "olmaliqhayoti:87741": 1798743104.4489152,
+    "olmaliqhayoti:87742": 1798743121.897247,
+    "olmaliqhayoti:87743": 1798743130.7122617,
+    "olmaliqhayoti:87744": 1798743165.589889,
+    "olmaliqhayoti:87745": 1798743193.2805955,
+    "olmaliqhayoti:87746": 1798743238.110004,
+    "olmaliqhayoti:87755": 1798743241.123146,
+    "olmaliqhayoti:87756": 1798743274.2440784,
+    "ao_agmk:51562": 1798743283.0727477,
+    "olmaliqshaharpressa:14655": 1798743290.4024496,
+    "olmaliqshaharpressa:14656": 1798743325.6886137,
+    "olmaliqshaharpressa:14657": 1798743356.121925
   },
   "posted_articles": [
-    {
-      "title": "Olmaliqda Yangi yil bayrami sababli ayrim yo'llar vaqtincha yopiladi",
-      "summary": "Yangi yil bayrami munosabati bilan 17-dekabrdan 12-yanvargacha Alisher Navoiy va Obihayot ko'chalarining ba'zi qismlarida avtomobillar harakati cheklanadi. Amir Temur shoh ko'chasida esa harakat davom etadi.",
-      "norm_title": "olmaliqda yangi yil bayrami sababli ayrim yollar vaqtincha yopiladi",
-      "topic_key": "yollar-yopilishi-yangi-yil",
-      "stems": [
-        "ayrim",
-        "bayram",
-        "vaqtincha",
-        "llar",
-        "yop"
-      ],
-      "posted_at": 1797373050.467715
-    },
-    {
-      "title": "Olmaliq shahar IIB boshlig'i Kamalak mahallasini o'rgandi",
-      "summary": "Polkovnik Sherzod Shermatov Kamalak mahallasida aholi turmush sharoiti va xavfsizlik holatini o'rganib, aniqlangan muammolarni hal etish bo'yicha mas'ullarga ko'rsatmalar berdi.",
-      "norm_title": "olmaliq shahar iib boshligi kamalak mahallasini organdi",
-      "topic_key": "kamalak-mahalla-organish",
-      "stems": [
-        "mahalla",
-        "boshlig",
-        "rgan",
-        "iib",
-        "kamalak"
-      ],
-      "posted_at": 1797373062.454789
-    },
-    {
-      "title": "Olmaliq davlat texnika institutida talaba qizlar bilan uchrashuv o'tkazildi",
-      "summary": "Olmaliq davlat texnika instituti talabalar turar joyida xotin-qizlarni tazyiq va zo'ravonlikdan himoya qilish hamda yashash sharoitlarini o'rganish bo'yicha profilaktik muloqot tashkil etildi.",
-      "norm_title": "olmaliq davlat texnika institutida talaba qizlar bilan uchrashuv otkazildi",
-      "topic_key": "talaba-qizlar-profilaktika-uchrashuv",
-      "stems": [
-        "tex",
-        "talaba",
-        "institut",
-        "uchrashuv",
-        "davlat",
-        "qiz",
-        "tkazil"
-      ],
-      "posted_at": 1797373070.2694736
-    },
-    {
-      "title": "Maktab va bog'chalarga ishga kirish tartibi o'zgaradi",
-      "summary": "2027-yil 1-iyuldan boshlab bog'cha va maktablardagi bo'sh o'rinlarga pedagoglar elektron platforma hamda test natijalaridagi eng yuqori ball asosida ishga qabul qilinadi.",
-      "norm_title": "maktab va bogchalarga ishga kirish tartibi ozgaradi",
-      "topic_key": "maktab-bogcha-ishga-kirish",
-      "stems": [
-        "maktab",
-        "bog",
-        "cha",
-        "zgar",
-        "kir",
-        "ish",
-        "tartib"
-      ],
-      "posted_at": 1797373093.7985818
-    },
     {
       "title": "O'zbekistonlik 13 nafar olim dunyoning eng kuchli 2 foiz tadqiqotchisi qatoriga kirdi",
       "summary": "Stenford universiteti tomonidan tuzilgan 2026-yilgi xalqaro reytingga O'zbekistonning 13 nafar olimi kiritildi.",
@@ -4274,6 +4226,59 @@
         "teatrlash"
       ],
       "posted_at": 1798716142.0054061
+    },
+    {
+      "title": "Tungi Toshkentda Yangi yil shukuhi",
+      "summary": "Poytaxt ko'chalari bayramona bezaklar hamda rang-barang chiroqlar bilan bezatildi.",
+      "norm_title": "tungi toshkentda yangi yil shukuhi",
+      "topic_key": "toshkent-yangi-yil-bezaklari",
+      "stems": [
+        "tung",
+        "shukuh"
+      ],
+      "posted_at": 1798743193.2861392
+    },
+    {
+      "title": "Shifoxonada davolanayotgan bolajonlar Yangi yil bilan tabriklandi",
+      "summary": "Olmaliq shahar ta’lim bo‘limi boshlig‘i va tibbiyot birlashmasi bosh shifokori shifoxonada davolanayotgan bolajonlar holidan xabar olib, ularga bayram sovg‘alarini ulashdi.",
+      "norm_title": "shifoxonada davolanayotgan bolajonlar yangi yil bilan tabriklandi",
+      "topic_key": "bolajonlar-yangi-yil-tabrigi",
+      "stems": [
+        "tabriklan",
+        "davolan",
+        "shifoxona",
+        "bolajon"
+      ],
+      "posted_at": 1798743238.1144762
+    },
+    {
+      "title": "Olmaliqda fonus uchirish elektr tarmog'ida uzilishga sabab bo'ldi",
+      "summary": "Bobur va Sh.Rashidov mahallalarida bayram fonuslari elektr tarmog'iga shikast yetkazib, qisqa muddatli o'chishga olib keldi. Mutasaddilar aholidan havo shar-fonuslarini ehtiyotkorlik bilan uchirishni so'ramoqda.",
+      "norm_title": "olmaliqda fonus uchirish elektr tarmogida uzilishga sabab boldi",
+      "topic_key": "fonus-elektr-uzilishi",
+      "stems": [
+        "sabab",
+        "fonus",
+        "tarmog",
+        "uchir",
+        "uzil",
+        "elektr",
+        "ida",
+        "ldi"
+      ],
+      "posted_at": 1798743274.2486873
+    },
+    {
+      "title": "Olmaliq shahar markazida jonli konsert boshlandi",
+      "summary": "Shahar markaziy archasi sahnasida xonanda Azamat Abdurashidov ishtirokida jonli ijrolar boshlandi va yaqin soatlarda baraban shousi kutilmoqda.",
+      "norm_title": "olmaliq shahar markazida jonli konsert boshlandi",
+      "topic_key": "olmaliq-markaziy-archa-konsert",
+      "stems": [
+        "jonl",
+        "markaz",
+        "konsert"
+      ],
+      "posted_at": 1798743290.407043
     }
   ]
 }
