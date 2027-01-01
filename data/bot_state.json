@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87758,
-    "ao_agmk": 51563,
+    "olmaliqhayoti": 87761,
+    "ao_agmk": 51564,
     "olmaliqshaharpressa": 14673,
-    "olmaliq": 45160
+    "olmaliq": 45161
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -1361,23 +1361,14 @@
     "olmaliq:45157": 1798761515.8453777,
     "olmaliq:45158": 1798761549.4585993,
     "olmaliq:45159": 1798761552.3611116,
-    "olmaliq:45160": 1798761555.125037
+    "olmaliq:45160": 1798761555.125037,
+    "olmaliqhayoti:87759": 1798779276.3851643,
+    "olmaliqhayoti:87760": 1798779280.3324661,
+    "olmaliqhayoti:87761": 1798779291.1900573,
+    "ao_agmk:51564": 1798779291.6158717,
+    "olmaliq:45161": 1798779295.736238
   },
   "posted_articles": [
-    {
-      "title": "Olmaliqda tadbirkorlar bilan navbatdagi ochiq muloqot o'tkazildi",
-      "summary": "Shahar hokimining birinchi o'rinbosari va prokuror raisligida o'tgan uchrashuvda 10 nafarga yaqin tadbirkorning kredit, ko'kalamzorlashtirish va boshqa masaladagi murojaatlari tinglandi.",
-      "norm_title": "olmaliqda tadbirkorlar bilan navbatdagi ochiq muloqot otkazildi",
-      "topic_key": "tadbirkorlar-muloqoti-olmaliq",
-      "stems": [
-        "tadbirkor",
-        "muloqot",
-        "ochiq",
-        "tkazil",
-        "navbat"
-      ],
-      "posted_at": 1797414947.2323937
-    },
     {
       "title": "7 nafar ibratli ayol “Mo‘tabar ayol” ko‘krak nishoni bilan taqdirlandi",
       "summary": "“Yil ayoli — 2026” milliy tanlovi doirasida muvaffaqiyatli va iqtidorli farzandlarni tarbiyalagan 7 nafar ibratli ayol “Mo‘tabar ayol” ko‘krak nishoni bilan mukofotlandi.",
@@ -4289,6 +4280,22 @@
         "xalq"
       ],
       "posted_at": 1798761362.7094343
+    },
+    {
+      "title": "O‘zbekistonda 3-yanvardan havo soviydi va qor yog‘adi",
+      "summary": "Respublika bo‘ylab 3-yanvardan havo harorati keskin tushib, qor yog‘ishi kutilmoqda. Tog‘li hududlarda yo‘llar muzlashi va tuman tushishi mumkin.",
+      "norm_title": "ozbekistonda 3yanvardan havo soviydi va qor yogadi",
+      "topic_key": "ob-havo-qor-sovuq",
+      "stems": [
+        "yanvar",
+        "yog",
+        "adi",
+        "qor",
+        "zbekiston",
+        "havo",
+        "sov"
+      ],
+      "posted_at": 1798779280.3371131
     }
   ]
 }
