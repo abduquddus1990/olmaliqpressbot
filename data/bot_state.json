@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87772,
+    "olmaliqhayoti": 87776,
     "ao_agmk": 51567,
     "olmaliqshaharpressa": 14698,
-    "olmaliq": 45178
+    "olmaliq": 45190
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -1383,23 +1383,16 @@
     "olmaliq:45163": 1798810014.8503268,
     "olmaliq:45173": 1798810050.0188148,
     "olmaliq:45174": 1798810085.370921,
-    "olmaliq:45178": 1798810121.9542544
+    "olmaliq:45178": 1798810121.9542544,
+    "olmaliqhayoti:87773": 1798836917.0721948,
+    "olmaliqhayoti:87775": 1798836917.081719,
+    "olmaliqhayoti:87776": 1798836921.1281762,
+    "olmaliq:45179": 1798836955.095815,
+    "olmaliq:45180": 1798836992.0739148,
+    "olmaliq:45189": 1798837025.4733071,
+    "olmaliq:45190": 1798837060.7972116
   },
   "posted_articles": [
-    {
-      "title": "Maktablarda sun'iy intellekt darslari boshlanadi",
-      "summary": "Kelgusi o'quv yilidan boshlab maktablarda 1-sinfdan sun'iy intellekt asoslari o'rgatiladi, shuningdek, informatika o'qituvchilariga ustama va mukofotlar belgilanadi.",
-      "norm_title": "maktablarda suniy intellekt darslari boshlanadi",
-      "topic_key": "suniy-intellekt-maktab-talim",
-      "stems": [
-        "intellekt",
-        "boshlan",
-        "maktab",
-        "sun",
-        "dars"
-      ],
-      "posted_at": 1797450254.9576201
-    },
     {
       "title": "Ayrim hududlarda elektr ta'minoti vaqtincha to'xtatildi",
       "summary": "Havo tarmog'idagi kabel shikastlanishi sababli \"Ximgororodok\", \"Quyi terassa\" va \"Uzumbog'\" hududlarida nosozlik bartaraf etilgunga qadar elektr energiyasi o'chirildi.",
@@ -4306,6 +4299,23 @@
         "xodim"
       ],
       "posted_at": 1798810121.9574947
+    },
+    {
+      "title": "Yangi yilning ilk kunida respublika bo'ylab 902 nafar chaqaloq tug'ildi",
+      "summary": "2027-yil 1-yanvar soat 17:00 holatiga ko'ra, O'zbekistonda 480 nafar o'g'il va 422 nafar qiz bola dunyoga keldi, shuningdek, 9 juft egizak qayd etildi.",
+      "norm_title": "yangi yilning ilk kunida respublika boylab 902 nafar chaqaloq tugildi",
+      "topic_key": "yangi-yil-ilk-tugilganlar",
+      "stems": [
+        "ylab",
+        "tug",
+        "ild",
+        "kun",
+        "nafar",
+        "ilk",
+        "902",
+        "chaqaloq"
+      ],
+      "posted_at": 1798837025.4785564
     }
   ]
 }
