@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87761,
-    "ao_agmk": 51564,
-    "olmaliqshaharpressa": 14673,
-    "olmaliq": 45161
+    "olmaliqhayoti": 87772,
+    "ao_agmk": 51567,
+    "olmaliqshaharpressa": 14698,
+    "olmaliq": 45178
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -1366,90 +1366,26 @@
     "olmaliqhayoti:87760": 1798779280.3324661,
     "olmaliqhayoti:87761": 1798779291.1900573,
     "ao_agmk:51564": 1798779291.6158717,
-    "olmaliq:45161": 1798779295.736238
+    "olmaliq:45161": 1798779295.736238,
+    "olmaliqhayoti:87762": 1798809546.9102128,
+    "olmaliqhayoti:87767": 1798809644.9401062,
+    "olmaliqhayoti:87768": 1798809684.97663,
+    "olmaliqhayoti:87770": 1798809698.4559085,
+    "olmaliqhayoti:87771": 1798809736.9737535,
+    "olmaliqhayoti:87772": 1798809736.9800293,
+    "ao_agmk:51565": 1798809769.9814143,
+    "ao_agmk:51566": 1798809845.4505208,
+    "ao_agmk:51567": 1798809845.4568834,
+    "olmaliqshaharpressa:14680": 1798809886.792907,
+    "olmaliqshaharpressa:14690": 1798809928.821359,
+    "olmaliqshaharpressa:14698": 1798809965.5884178,
+    "olmaliq:45162": 1798809999.0475974,
+    "olmaliq:45163": 1798810014.8503268,
+    "olmaliq:45173": 1798810050.0188148,
+    "olmaliq:45174": 1798810085.370921,
+    "olmaliq:45178": 1798810121.9542544
   },
   "posted_articles": [
-    {
-      "title": "7 nafar ibratli ayol “Mo‘tabar ayol” ko‘krak nishoni bilan taqdirlandi",
-      "summary": "“Yil ayoli — 2026” milliy tanlovi doirasida muvaffaqiyatli va iqtidorli farzandlarni tarbiyalagan 7 nafar ibratli ayol “Mo‘tabar ayol” ko‘krak nishoni bilan mukofotlandi.",
-      "norm_title": "7 nafar ibratli ayol motabar ayol kokrak nishoni bilan taqdirlandi",
-      "topic_key": "motabar-ayol-mukofoti",
-      "stems": [
-        "nafar",
-        "ayol",
-        "ibratl",
-        "tabar",
-        "taqdirlan",
-        "nisho",
-        "krak"
-      ],
-      "posted_at": 1797414983.688478
-    },
-    {
-      "title": "OKMKda Germaniya standartlari bo‘yicha dual ta’lim imtihonlari o‘tkazilmoqda",
-      "summary": "Olmaliq kon-metallurgiya kombinatida malakali kadrlar tayyorlash va yoshlarning amaliy ko‘nikmalarini oshirish maqsadida Germaniya tajribasiga asoslangan dual ta’lim tizimi imtihonlari bo‘lib o‘tmoqda.",
-      "norm_title": "okmkda germaniya standartlari boyicha dual talim imtihonlari otkazilmoqda",
-      "topic_key": "okmk-germaniya-dual-talim",
-      "stems": [
-        "lim",
-        "imtihon",
-        "okmk",
-        "germaniya",
-        "standart",
-        "dual",
-        "yicha",
-        "tkaz"
-      ],
-      "posted_at": 1797415098.0306242
-    },
-    {
-      "title": "OKMKda raqamlashtirish va korrupsiyaga qarshi kurash mavzusida matbuot anjumani o‘tkazilmoqda",
-      "summary": "Milliy matbuot markazida o‘tayotgan tadbirda kombinatda raqamlashtirish korrupsiyaga qarshi kurash quroli ekanligi va sun'iy intellektni joriy etish masalalari muhokama qilinmoqda.",
-      "norm_title": "okmkda raqamlashtirish va korrupsiyaga qarshi kurash mavzusida matbuot anjumani otkazilmoqda",
-      "topic_key": "okmk-matbuot-anjumani-raqamlashtirish",
-      "stems": [
-        "mavzu",
-        "korrupsiya",
-        "qarsh",
-        "raqamlash",
-        "okmk",
-        "anjuma",
-        "matbuot",
-        "kurash",
-        "tkaz"
-      ],
-      "posted_at": 1797415144.0114794
-    },
-    {
-      "title": "Isitish pechlarini xavfsiz o'rnatish bo'yicha tavsiyalar",
-      "summary": "Mutaxassislar isitish pechlarini to'g'ri o'rnatish va ulardan xavfsiz foydalanish bo'yicha videoqo'llanma taqdim etdi.",
-      "norm_title": "isitish pechlarini xavfsiz ornatish boyicha tavsiyalar",
-      "topic_key": "isitish-pechi-xavfsizlik",
-      "stems": [
-        "tavsiya",
-        "isit",
-        "xavfsiz",
-        "rnat",
-        "pech",
-        "yicha"
-      ],
-      "posted_at": 1797415224.3640642
-    },
-    {
-      "title": "Kommunal va ijara qarzdorligini undirish tartibi o‘zgardi",
-      "summary": "14-dekabrdan kuchga kirgan qonunga ko‘ra, 440 million so‘mgacha (BHMning 1 000 baravari) bo‘lgan kommunal va ijara qarzlari endi sud orqali emas, notariusning ijro xati asosida undiriladi.",
-      "norm_title": "kommunal va ijara qarzdorligini undirish tartibi ozgardi",
-      "topic_key": "kommunal-qarz-undirish",
-      "stems": [
-        "tartib",
-        "kommunal",
-        "ijara",
-        "zgar",
-        "undir",
-        "qarzdor"
-      ],
-      "posted_at": 1797450245.7097664
-    },
     {
       "title": "Maktablarda sun'iy intellekt darslari boshlanadi",
       "summary": "Kelgusi o'quv yilidan boshlab maktablarda 1-sinfdan sun'iy intellekt asoslari o'rgatiladi, shuningdek, informatika o'qituvchilariga ustama va mukofotlar belgilanadi.",
@@ -4296,6 +4232,80 @@
         "sov"
       ],
       "posted_at": 1798779280.3371131
+    },
+    {
+      "title": "Yangi yil kechasida fonus sababli uyda yong'in chiqdi",
+      "summary": "Ehtiyotsizlik va ko'r-ko'rona taqlid qilish oqibatida Yangi yil kuni xonadonlardan birida yong'in sodir bo'ldi.",
+      "norm_title": "yangi yil kechasida fonus sababli uyda yongin chiqdi",
+      "topic_key": "yangi-yil-yongin-fonus",
+      "stems": [
+        "yong",
+        "fonus",
+        "chiq",
+        "kecha",
+        "uyda"
+      ],
+      "posted_at": 1798809644.9434524
+    },
+    {
+      "title": "Oydin bozorida chiqindilar ko'payib ketdi",
+      "summary": "Yangi yil bayramidan so'ng \"Oydin\" bozori hududida chiqindilar o'z vaqtida tozalanmagani yig'ilib qolishiga sabab bo'ldi.",
+      "norm_title": "oydin bozorida chiqindilar kopayib ketdi",
+      "topic_key": "oydin-bozor-chiqindi",
+      "stems": [
+        "bozor",
+        "ket",
+        "oydin",
+        "chiqin",
+        "payib"
+      ],
+      "posted_at": 1798809684.9798925
+    },
+    {
+      "title": "Chimyon yo'lida vaqtincha bir tomonlama harakat joriy etiladi",
+      "summary": "Yangi yil bayrami munosabati bilan Bo'stonliq tumaniga boruvchi D006 avtomobil yo'lida tirbbandliklarning oldini olish maqsadida harakat bir tomonlama qilib belgilanadi.",
+      "norm_title": "chimyon yolida vaqtincha bir tomonlama harakat joriy etiladi",
+      "topic_key": "chimyon-yoli-harakat",
+      "stems": [
+        "bir",
+        "joriy",
+        "vaqtincha",
+        "chimyon",
+        "tomonlama",
+        "harakat",
+        "lida"
+      ],
+      "posted_at": 1798809698.4591951
+    },
+    {
+      "title": "Obodonlashtirish xodimlari bayramdan keyin shaharni tozalashmoqda",
+      "summary": "Olmaliq shahar Obodonlashtirish boshqarmasi navbatchi brigadasi ko'cha va xiyobonlarni bayram chiqindilaridan tozalab, hududlarga sarishtalik kiritmoqda.",
+      "norm_title": "obodonlashtirish xodimlari bayramdan keyin shaharni tozalashmoqda",
+      "topic_key": "olmaliq-obodonlashtirish-tozalik",
+      "stems": [
+        "bayram",
+        "keyin",
+        "obodonlash",
+        "xodim",
+        "tozalash"
+      ],
+      "posted_at": 1798809928.8246806
+    },
+    {
+      "title": "Bayram kunlari xodimlarni ishga jalb qilish taqiqlangani eslatildi",
+      "summary": "O'zbekistonda 4 yanvargacha bayram kunlari xodimlarni ishga jalb qilish qonunan taqiqlangan. Istisno holatlarda esa ish haqi kamida 2 baravar miqdorda to'lanishi shart.",
+      "norm_title": "bayram kunlari xodimlarni ishga jalb qilish taqiqlangani eslatildi",
+      "topic_key": "bayramda-ishlash-taqiqlangani",
+      "stems": [
+        "ish",
+        "eslatil",
+        "kun",
+        "bayram",
+        "taqiqlan",
+        "jalb",
+        "xodim"
+      ],
+      "posted_at": 1798810121.9574947
     }
   ]
 }
