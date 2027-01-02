@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87782,
+    "olmaliqhayoti": 87783,
     "ao_agmk": 51588,
-    "olmaliqshaharpressa": 14705,
-    "olmaliq": 45211
+    "olmaliqshaharpressa": 14711,
+    "olmaliq": 45212
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -1414,38 +1414,13 @@
     "ao_agmk:51587": 1798904736.1067972,
     "ao_agmk:51588": 1798904736.1172805,
     "olmaliq:45210": 1798904745.1249197,
-    "olmaliq:45211": 1798904785.6660757
+    "olmaliq:45211": 1798904785.6660757,
+    "olmaliqhayoti:87783": 1798921086.2318304,
+    "olmaliqshaharpressa:14706": 1798921102.2268472,
+    "olmaliqshaharpressa:14711": 1798921137.8644435,
+    "olmaliq:45212": 1798921149.136033
   },
   "posted_articles": [
-    {
-      "title": "Olmaliqda Yangi yil qahramonlari uchun ro‘yxatdan o‘tish boshlandi",
-      "summary": "Shahar madaniyat bo‘limi bayram kunlari Qorbobo va Qorqiz libosida xizmat ko‘rsatuvchi ijodiy guruhlarni bepul ro‘yxatdan o‘tkazib, maxsus guvohnoma berishini ma'lum qildi.",
-      "norm_title": "olmaliqda yangi yil qahramonlari uchun royxatdan otish boshlandi",
-      "topic_key": "yangi-yil-qahramonlari-royxat",
-      "stems": [
-        "tish",
-        "yxat",
-        "qahramon"
-      ],
-      "posted_at": 1797450457.7088282
-    },
-    {
-      "title": "Prezident Shavkat Mirziyoyevning Tramp marshruti deklaratsiyasini imzolashdagi nutqi",
-      "summary": "Prezident Shavkat Mirziyoyev “Xalqaro tinchlik va farovonlik yo'lidagi Tramp marshruti” loyihasi bo'yicha qo'shma deklaratsiyani imzolash marosimida nutq so'zladi va AQSh Prezidenti Donald Tramp bu chiqishga o'z munosabatini bildirdi.",
-      "norm_title": "prezident shavkat mirziyoyevning tramp marshruti deklaratsiyasini imzolashdagi nutqi",
-      "topic_key": "mirziyoyev-tramp-marshruti",
-      "stems": [
-        "tramp",
-        "prezident",
-        "imzolash",
-        "marshrut",
-        "shavkat",
-        "mirziyoyev",
-        "deklaratsiya",
-        "nutq"
-      ],
-      "posted_at": 1797450518.1006806
-    },
     {
       "title": "Olmaliq shahri uchun 16-dekabr kungi namoz vaqtlari",
       "summary": "2026-yil 16-dekabr kuni Olmaliqda bomdod 06:13, peshin 12:19, asr 15:15, shom 17:00 va xufton 18:18 da o'qiladi.",
@@ -4336,6 +4311,36 @@
         "guruh"
       ],
       "posted_at": 1798904745.130493
+    },
+    {
+      "title": "Bo'ston MFYda elektr ta'minotini tiklash ishlari olib borilmoqda",
+      "summary": "Olmaliq shahar elektr tarmoqlari korxonasi tezkor brigadalari Bo'ston MFY 7/1-dahasida yuzaga kelgan elektr uzilishini bartaraf etish ishlarini olib bormoqda. Nosozlik to'liq bartaraf etilgach, elektr ta'minoti qayta tiklanadi.",
+      "norm_title": "boston mfyda elektr taminotini tiklash ishlari olib borilmoqda",
+      "topic_key": "boston-elektr-uzilish",
+      "stems": [
+        "bor",
+        "ston",
+        "elektr",
+        "mfy",
+        "minot",
+        "olib",
+        "tiklash",
+        "ish"
+      ],
+      "posted_at": 1798921102.230815
+    },
+    {
+      "title": "3-yanvar uchun Olmaliq shahri namoz vaqtlari",
+      "summary": "3-yanvar yakshanba kuni Olmaliq shahri bo'yicha namoz vaqtlari e'lon qilindi: Bomdod 06:19, Peshin 12:27, Asr 15:25, Shom 17:11, Xufton 18:28.",
+      "norm_title": "3yanvar uchun olmaliq shahri namoz vaqtlari",
+      "topic_key": "olmaliq-namoz-vaqtlari",
+      "stems": [
+        "yanvar",
+        "namoz",
+        "shahr",
+        "vaqt"
+      ],
+      "posted_at": 1798921149.1905277
     }
   ]
 }
