@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87777,
-    "ao_agmk": 51567,
-    "olmaliqshaharpressa": 14698,
-    "olmaliq": 45190
+    "olmaliqhayoti": 87780,
+    "ao_agmk": 51576,
+    "olmaliqshaharpressa": 14705,
+    "olmaliq": 45209
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -1391,52 +1391,25 @@
     "olmaliq:45180": 1798836992.0739148,
     "olmaliq:45189": 1798837025.4733071,
     "olmaliq:45190": 1798837060.7972116,
-    "olmaliqhayoti:87777": 1798854375.0716555
+    "olmaliqhayoti:87777": 1798854375.0716555,
+    "olmaliqhayoti:87778": 1798878803.5890803,
+    "olmaliqhayoti:87779": 1798878813.56533,
+    "olmaliqhayoti:87780": 1798878820.8396218,
+    "ao_agmk:51568": 1798878824.1629064,
+    "ao_agmk:51569": 1798878863.4641454,
+    "ao_agmk:51575": 1798878866.479928,
+    "ao_agmk:51576": 1798878866.489901,
+    "olmaliqshaharpressa:14703": 1798878909.0869884,
+    "olmaliqshaharpressa:14704": 1798878919.7794228,
+    "olmaliqshaharpressa:14705": 1798878925.5449495,
+    "olmaliq:45191": 1798878926.2285783,
+    "olmaliq:45192": 1798878936.4461749,
+    "olmaliq:45193": 1798878947.290794,
+    "olmaliq:45199": 1798878986.3829246,
+    "olmaliq:45208": 1798879019.9167948,
+    "olmaliq:45209": 1798879054.0954294
   },
   "posted_articles": [
-    {
-      "title": "Qishki ta'til 21-dekabrdan boshlanadi",
-      "summary": "Barcha ta'lim muassasalarida qishki ta'til 2026-yil 21-dekabrdan 2027-yil 17-yanvargacha etib belgilandi. Shuningdek, talaba va o'quvchilar uchun transport chiptalariga 50 foizlik chegirma joriy etiladi.",
-      "norm_title": "qishki tatil 21dekabrdan boshlanadi",
-      "topic_key": "qishki-tatil-chegirma",
-      "stems": [
-        "til",
-        "qishk",
-        "boshlan",
-        "dekabr"
-      ],
-      "posted_at": 1797450347.5449405
-    },
-    {
-      "title": "AGMK qishloq xo'jaligi xodimlari taqdirlandi",
-      "summary": "Kasb bayrami munosabati bilan Iste'mol mollari ishlab chiqarish boshqarmasi xodimlari uchun \"Dilkash\" restoranida tantanali tadbir tashkil etildi.",
-      "norm_title": "agmk qishloq xojaligi xodimlari taqdirlandi",
-      "topic_key": "agmk-qishloq-xojaligi-bayrami",
-      "stems": [
-        "taqdirlan",
-        "jalig",
-        "xodim",
-        "agmk",
-        "qishloq"
-      ],
-      "posted_at": 1797450358.3667486
-    },
-    {
-      "title": "Shavkat Mirziyoyev AQShdagi G20 sammitida ishtirok etdi",
-      "summary": "O'zbekiston Prezidenti Shavkat Mirziyoyev Mayamida o'tkazilgan G20 sammitining ochilishida qatnashdi va dunyo yetakchilari bilan bir safda, eng oldingi qatorda suratga tushdi.",
-      "norm_title": "shavkat mirziyoyev aqshdagi g20 sammitida ishtirok etdi",
-      "topic_key": "mirziyoyev-g20-sammiti",
-      "stems": [
-        "g20",
-        "sammit",
-        "aqsh",
-        "etd",
-        "shavkat",
-        "mirziyoyev",
-        "ishtirok"
-      ],
-      "posted_at": 1797450393.231468
-    },
     {
       "title": "AGMKda Yosh HR xodimi tanlovi e'lon qilindi",
       "summary": "Olmaliq KMKda 35 yoshgacha bo'lgan oliy ma'lumotli yoshlar o'rtasida HR xodimlari zaxirasini shakllantirish uchun tanlov o'tkaziladi. Arizalar 18-dekabrga qadar d.ganiev@agmk.uz pochtasi orqali qabul qilinadi.",
@@ -4315,6 +4288,45 @@
         "zbekiston"
       ],
       "posted_at": 1798854375.0753944
+    },
+    {
+      "title": "Dubay aeroportlarida reyslar kechiktirilmoqda",
+      "summary": "Yaqin Sharqdagi vaziyat sababli BAA havo hududi qisman yopildi va O‘zbekiston fuqarolari aeroportlarda qolib ketdi. Parvozlarni amalga oshiruvchi aviakompaniyalar reyslar jadvaliga o‘zgartirish kiritmoqda.",
+      "norm_title": "dubay aeroportlarida reyslar kechiktirilmoqda",
+      "topic_key": "dubay-reyslari-cheklov",
+      "stems": [
+        "aeroport",
+        "reys",
+        "dubay",
+        "kechik"
+      ],
+      "posted_at": 1798878813.5737398
+    },
+    {
+      "title": "Metallurg madaniyat saroyida Yangi yil ertak tomoshalari boshlandi",
+      "summary": "Olmaliqdagi \"Metallurg\" madaniyat saroyida \"Bek va Lolaning yangi yil sarguzashtlari\" nomli ertak tomoshalari o'tkazilmoqda. Seanslar 2-10-yanvar kunlari o'zbek va rus tillarida tashkil etiladi.",
+      "norm_title": "metallurg madaniyat saroyida yangi yil ertak tomoshalari boshlandi",
+      "topic_key": "metallurg-saroyi-yangi-yil",
+      "stems": [
+        "tomosha",
+        "metallurg",
+        "ertak",
+        "madaniyat",
+        "saroy"
+      ],
+      "posted_at": 1798878863.4709525
+    },
+    {
+      "title": "Is gazining xavfi haqida ogohlantirish",
+      "summary": "Is gazi ko'rinmas, hidsiz va o'ta xavfli gaz bo'lib, uning xavfsizlik qoidalariga rioya qilish muhimligi eslatildi.",
+      "norm_title": "is gazining xavfi haqida ogohlantirish",
+      "topic_key": "is-gazi-ogohlantirish",
+      "stems": [
+        "ogohlan",
+        "xavf",
+        "gaz"
+      ],
+      "posted_at": 1798878919.7858224
     }
   ]
 }
