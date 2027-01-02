@@ -1,6 +1,6 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87776,
+    "olmaliqhayoti": 87777,
     "ao_agmk": 51567,
     "olmaliqshaharpressa": 14698,
     "olmaliq": 45190
@@ -1390,24 +1390,10 @@
     "olmaliq:45179": 1798836955.095815,
     "olmaliq:45180": 1798836992.0739148,
     "olmaliq:45189": 1798837025.4733071,
-    "olmaliq:45190": 1798837060.7972116
+    "olmaliq:45190": 1798837060.7972116,
+    "olmaliqhayoti:87777": 1798854375.0716555
   },
   "posted_articles": [
-    {
-      "title": "Ayrim hududlarda elektr ta'minoti vaqtincha to'xtatildi",
-      "summary": "Havo tarmog'idagi kabel shikastlanishi sababli \"Ximgororodok\", \"Quyi terassa\" va \"Uzumbog'\" hududlarida nosozlik bartaraf etilgunga qadar elektr energiyasi o'chirildi.",
-      "norm_title": "ayrim hududlarda elektr taminoti vaqtincha toxtatildi",
-      "topic_key": "elektr-taminoti-uzilishi",
-      "stems": [
-        "xtatil",
-        "ayrim",
-        "elektr",
-        "minot",
-        "vaqtincha",
-        "hudud"
-      ],
-      "posted_at": 1797450271.1937702
-    },
     {
       "title": "Qishki ta'til 21-dekabrdan boshlanadi",
       "summary": "Barcha ta'lim muassasalarida qishki ta'til 2026-yil 21-dekabrdan 2027-yil 17-yanvargacha etib belgilandi. Shuningdek, talaba va o'quvchilar uchun transport chiptalariga 50 foizlik chegirma joriy etiladi.",
@@ -4316,6 +4302,19 @@
         "chaqaloq"
       ],
       "posted_at": 1798837025.4785564
+    },
+    {
+      "title": "2027 yildan O'zbekistonda nimalar o'zgaradi",
+      "summary": "2027 yil 1 yanvardan boshlab chiqindi va soliq tariflari o'zgaradi, nafaqa hamda pensiya tizimida yangiliklar joriy etilib, tibbiyot, ta'lim va tadbirkorlik sohalarida yangi tartiblar belgilanadi.",
+      "norm_title": "2027 yildan ozbekistonda nimalar ozgaradi",
+      "topic_key": "2027-yil-yangiliklari",
+      "stems": [
+        "zgar",
+        "nima",
+        "2027",
+        "zbekiston"
+      ],
+      "posted_at": 1798854375.0753944
     }
   ]
 }
