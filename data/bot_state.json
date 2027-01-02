@@ -1,9 +1,9 @@
 {
   "channel_pointers": {
-    "olmaliqhayoti": 87780,
-    "ao_agmk": 51576,
+    "olmaliqhayoti": 87782,
+    "ao_agmk": 51588,
     "olmaliqshaharpressa": 14705,
-    "olmaliq": 45209
+    "olmaliq": 45211
   },
   "processed_messages": {
     "olmaliqhayoti:86923": 1795928902.9814615,
@@ -1407,37 +1407,16 @@
     "olmaliq:45193": 1798878947.290794,
     "olmaliq:45199": 1798878986.3829246,
     "olmaliq:45208": 1798879019.9167948,
-    "olmaliq:45209": 1798879054.0954294
+    "olmaliq:45209": 1798879054.0954294,
+    "olmaliqhayoti:87781": 1798904684.7651784,
+    "olmaliqhayoti:87782": 1798904684.774217,
+    "ao_agmk:51577": 1798904733.092898,
+    "ao_agmk:51587": 1798904736.1067972,
+    "ao_agmk:51588": 1798904736.1172805,
+    "olmaliq:45210": 1798904745.1249197,
+    "olmaliq:45211": 1798904785.6660757
   },
   "posted_articles": [
-    {
-      "title": "AGMKda Yosh HR xodimi tanlovi e'lon qilindi",
-      "summary": "Olmaliq KMKda 35 yoshgacha bo'lgan oliy ma'lumotli yoshlar o'rtasida HR xodimlari zaxirasini shakllantirish uchun tanlov o'tkaziladi. Arizalar 18-dekabrga qadar d.ganiev@agmk.uz pochtasi orqali qabul qilinadi.",
-      "norm_title": "agmkda yosh hr xodimi tanlovi elon qilindi",
-      "topic_key": "agmk-yosh-hr-tanlovi",
-      "stems": [
-        "yosh",
-        "xodim",
-        "agmk",
-        "tanlov",
-        "lon"
-      ],
-      "posted_at": 1797450431.278267
-    },
-    {
-      "title": "Olmaliqda bola huquqlari qonuni ijrosi o'rganildi",
-      "summary": "Olmaliq shahar Kengashi raisi Doniyor Karimov va komissiya mas’ullari “Inson” ijtimoiy xizmatlar markazida bolalar huquqlari to'g'risidagi qonun ijrosini nazorat-tahlil qilishdi.",
-      "norm_title": "olmaliqda bola huquqlari qonuni ijrosi organildi",
-      "topic_key": "bola-huquqlari-inson-markazi",
-      "stems": [
-        "huquq",
-        "ijro",
-        "qonu",
-        "rganil",
-        "bola"
-      ],
-      "posted_at": 1797450450.821698
-    },
     {
       "title": "Olmaliqda Yangi yil qahramonlari uchun ro‘yxatdan o‘tish boshlandi",
       "summary": "Shahar madaniyat bo‘limi bayram kunlari Qorbobo va Qorqiz libosida xizmat ko‘rsatuvchi ijodiy guruhlarni bepul ro‘yxatdan o‘tkazib, maxsus guvohnoma berishini ma'lum qildi.",
@@ -4327,6 +4306,36 @@
         "gaz"
       ],
       "posted_at": 1798878919.7858224
+    },
+    {
+      "title": "28-sonli bog'chada Yangi yil bayram ertaliklari tashkil etildi",
+      "summary": "Olmaliqdagi 28-sonli \"Kamalak\" MTMda bolajonlar uchun rang-barang sahna ko'rinishlari, qo'shiq va raqslarga boy Yangi yil bayram ertaliklari o'tkazildi.",
+      "norm_title": "28sonli bogchada yangi yil bayram ertaliklari tashkil etildi",
+      "topic_key": "kamalak-bogcha-yangi-yil",
+      "stems": [
+        "cha",
+        "bayram",
+        "sonl",
+        "tashkil",
+        "erta",
+        "bog"
+      ],
+      "posted_at": 1798904733.0977602
+    },
+    {
+      "title": "Shahboz Navro'z guruhining solisti Shahboz vafot etdi",
+      "summary": "\"Shahboz Navro'z\" guruhi solisti Shahboz hayotdan ko'z yumdi. Marhumning oila a'zolari va yaqinlariga hamdardlik bildiramiz.",
+      "norm_title": "shahboz navroz guruhining solisti shahboz vafot etdi",
+      "topic_key": "shahboz-vafot-etdi",
+      "stems": [
+        "etd",
+        "shahboz",
+        "navro",
+        "vafot",
+        "solist",
+        "guruh"
+      ],
+      "posted_at": 1798904745.130493
     }
   ]
 }
